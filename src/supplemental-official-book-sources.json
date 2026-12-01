@@ -1,0 +1,94 @@
+{
+  "checkedOn": "2026-11-08",
+  "ethics": [
+    {
+      "url": "https://www.iep.edu.gr/wp-content/uploads/2026/09/E-Book_%CE%A4%CE%B5%CF%8D%CF%87%CE%BF%CF%82-1-%CE%91%CE%84-%CE%93%CF%85%CE%BC%CE%BD%CE%B1%CF%83%CE%AF%CE%BF%CF%85-1.pdf",
+      "title": "E-Book_Τεύχος 1 Α΄ Γυμνασίου",
+      "subject": "Ηθική",
+      "source": "https://www.iep.edu.gr/psifiakoi-fakeloi-ylikou/",
+      "status": "official-digital-material-volume-1; annual scope and chapter mapping pending",
+      "gradeLabel": "Α΄ Γυμνασίου",
+      "httpStatus": 200,
+      "available": true
+    },
+    {
+      "url": "https://www.iep.edu.gr/wp-content/uploads/2026/09/E-Book_%CE%A4%CE%B5%CF%8D%CF%87%CE%BF%CF%82-1-%CE%92%CE%84-%CE%93%CF%85%CE%BC%CE%BD%CE%B1%CF%83%CE%AF%CE%BF%CF%85-1.pdf",
+      "title": "E-Book_Τεύχος 1 Β΄ Γυμνασίου",
+      "subject": "Ηθική",
+      "source": "https://www.iep.edu.gr/psifiakoi-fakeloi-ylikou/",
+      "status": "official-digital-material-volume-1; annual scope and chapter mapping pending",
+      "gradeLabel": "Β΄ Γυμνασίου",
+      "httpStatus": 200,
+      "available": true
+    },
+    {
+      "url": "https://www.iep.edu.gr/wp-content/uploads/2026/09/E-Book_%CE%A4%CE%B5%CF%8D%CF%87%CE%BF%CF%82-1-%CE%93%CE%84-%CE%93%CF%85%CE%BC%CE%BD%CE%B1%CF%83%CE%AF%CE%BF%CF%85.pdf",
+      "title": "E-Book_Τεύχος 1 Γ΄ Γυμνασίου",
+      "subject": "Ηθική",
+      "source": "https://www.iep.edu.gr/psifiakoi-fakeloi-ylikou/",
+      "status": "official-digital-material-volume-1; annual scope and chapter mapping pending",
+      "gradeLabel": "Γ΄ Γυμνασίου",
+      "httpStatus": 200,
+      "available": true
+    },
+    {
+      "url": "https://www.iep.edu.gr/wp-content/uploads/2026/09/E-Book_%CE%A4%CE%B5%CF%8D%CF%87%CE%BF%CF%82-1-%CE%91%CE%84-%CE%9B%CF%85%CE%BA%CE%B5%CE%AF%CE%BF%CF%85.pdf",
+      "title": "E-Book_Τεύχος 1 Α΄ Λυκείου",
+      "subject": "Ηθική",
+      "source": "https://www.iep.edu.gr/psifiakoi-fakeloi-ylikou/",
+      "status": "official-digital-material-volume-1; annual scope and chapter mapping pending",
+      "gradeLabel": "Α΄ Λυκείου",
+      "httpStatus": 200,
+      "available": true
+    },
+    {
+      "url": "https://www.iep.edu.gr/wp-content/uploads/2026/09/E-Book_%CE%A4%CE%B5%CF%8D%CF%87%CE%BF%CF%82-1-%CE%92%CE%84-%CE%9B%CF%85%CE%BA%CE%B5%CE%AF%CE%BF%CF%85.pdf",
+      "title": "E-Book_Τεύχος 1 Β΄ Λυκείου",
+      "subject": "Ηθική",
+      "source": "https://www.iep.edu.gr/psifiakoi-fakeloi-ylikou/",
+      "status": "official-digital-material-volume-1; annual scope and chapter mapping pending",
+      "gradeLabel": "Β΄ Λυκείου",
+      "httpStatus": 200,
+      "available": true
+    },
+    {
+      "url": "https://www.iep.edu.gr/wp-content/uploads/2026/09/E-Book_%CE%A4%CE%B5%CF%8D%CF%87%CE%BF%CF%82-1-%CE%93%CE%84-%CE%9B%CF%85%CE%BA%CE%B5%CE%AF%CE%BF%CF%85.pdf",
+      "title": "E-Book_Τεύχος 1 Γ΄ Λυκείου",
+      "subject": "Ηθική",
+      "source": "https://www.iep.edu.gr/psifiakoi-fakeloi-ylikou/",
+      "status": "official-digital-material-volume-1; annual scope and chapter mapping pending",
+      "gradeLabel": "Γ΄ Λυκείου",
+      "httpStatus": 200,
+      "available": true
+    }
+  ],
+  "technology": [
+    {
+      "url": "https://old.ebooks.edu.gr/modules/document/file.php/DSGYM-C124/%CE%94%CE%B9%CE%B4%CE%B1%CE%BA%CF%84%CE%B9%CE%BA%CF%8C%20%CE%A0%CE%B1%CE%BA%CE%AD%CF%84%CE%BF/%CE%A5%CF%80%CE%BF%CF%83%CF%84%CE%B7%CF%81%CE%B9%CE%BA%CF%84%CE%B9%CE%BA%CF%8C%20%CE%A5%CE%BB%CE%B9%CE%BA%CF%8C/2209223-Texnologia_A-LYK_BM.pdf",
+      "title": "Τεχνολογία Α΄ Λυκείου",
+      "subject": "Τεχνολογία",
+      "gradeLabel": "Γ΄ Γυμνασίου",
+      "source": "https://old.ebooks.edu.gr/new/books-pdf.php?course=DSGYM-C124",
+      "status": "legacy-supporting-material, not a confirmed current-year main textbook",
+      "httpStatus": 200,
+      "available": true
+    }
+  ],
+  "otherResources": [
+    {
+      "subject": "Εργαστήρια Δεξιοτήτων",
+      "source": "https://www.iep.edu.gr/ergastiria-dexiotiton-2-2/",
+      "status": "official programme/resource hub; do not invent a single prescribed textbook"
+    },
+    {
+      "subject": "Ιταλικά",
+      "source": "https://www.iep.edu.gr/yli-kai-odigies-didaskalias-gymnasiou-gia-to-scholiko-etos-2026-2027/",
+      "status": "current language guidance located; actual class textbook choice unresolved"
+    },
+    {
+      "subject": "Τεχνολογία Γ΄ Γυμνασίου — new-book candidate",
+      "source": "https://ebooksdl.cti.gr/handle/20.500.14040/36911",
+      "status": "CTI repository search result located; record could not be opened for verification; current-year adoption unverified"
+    }
+  ]
+}

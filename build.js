@@ -138,6 +138,16 @@ for (const [key, lesson] of Object.entries(officialContent)) {
   const subject = grade?.subjects.find(item => item.id === subjectId);
   const section = subject?.books[Number(bookText)]?.sections[Number(sectionText)];
   if (!section) throw new Error(`official-lessons.json: άγνωστη διαδρομή ${key}`);
+  if (lesson.editorialStatus === 'source-checked') {
+    const review = lesson.sourceReview;
+    if (!review || review.key !== key || review.sourceUrl !== section.url || lesson.sourceUrl !== section.url ||
+        !/^https:\/\/www\.iep\.edu\.gr\//.test(review.guidanceUrl || '') ||
+        !review.guidanceDocument || !/^[a-f0-9]{64}$/.test(review.sourceSha256 || '') ||
+        !/^[a-f0-9]{64}$/.test(review.guidanceArchiveSha256 || '') ||
+        !['core','modified'].includes(review.syllabusStatus) || !review.scopeNote || !lesson.reviewNote) {
+      throw new Error(`${key}: ελλιπής ή λανθασμένη αντιστοίχιση επίσημης πηγής και ετήσιας ύλης`);
+    }
+  }
   for (const field of ["title", "summary", "vocab", "quiz", "exTitle", "ex"]) {
     if (!lesson[field]?.length) throw new Error(`official-lessons.json: ${key} θέλει ${field}`);
   }
@@ -160,6 +170,30 @@ for (const [key, lesson] of Object.entries(officialContent)) {
 }
 const { validateCurriculum } = require("./scripts/validate-curriculum");
 validateCurriculum(curriculum);
+// School structure is separate from the verified Gymnasium textbook import.
+const schoolLevels = JSON.parse(fs.readFileSync(path.join(__dirname, 'src', 'school-levels.json'), 'utf8'));
+const lyceumCatalogue = JSON.parse(fs.readFileSync(path.join(__dirname, 'src', 'lyceum-catalogue.json'), 'utf8'));
+const {validateLyceum} = require('./scripts/validate-lyceum');
+validateLyceum(lyceumCatalogue);
+const gradeIds = new Set(curriculum.grades.map(grade => grade.id));
+for (const grade of schoolLevels.grades) {
+  if (!/^[A-Z]+-[ABC]$/.test(grade.id) || gradeIds.has(grade.id) || !grade.label || !Array.isArray(grade.subjects)) throw new Error(`Invalid school grade: ${grade.id}`);
+  gradeIds.add(grade.id);
+  curriculum.grades.push({...grade, ...lyceumCatalogue.grades.find(item => item.id === grade.id)});
+}
+const assignedGrades = new Set();
+for (const level of schoolLevels.levels) {
+  for (const id of level.grades) {
+    const grade = curriculum.grades.find(grade => grade.id === id);
+    if (!grade || assignedGrades.has(id) || (grade.level && grade.level !== level.id)) throw new Error(`Invalid school level assignment: ${id}`);
+    grade.level = level.id;
+    assignedGrades.add(id);
+  }
+}
+if (assignedGrades.size !== gradeIds.size) throw new Error('Every grade needs a school level');
+curriculum.levels = schoolLevels.levels;
+const {createGuides,addExtraSubjects,packGuides} = require('./scripts/build-lesson-guides');
+addExtraSubjects(curriculum);
 // Τίτλοι και σειρά βιβλίων μόνο για την προβολή (shared-units.json → books). Οι δείκτες των βιβλίων μένουν ίδιοι.
 if (fs.existsSync(sharedFile)) {
   for (const [scope, o] of Object.entries(JSON.parse(fs.readFileSync(sharedFile, "utf8")).books || {})) {
@@ -195,7 +229,7 @@ if (fs.existsSync(pagesFile)) {
   const P = JSON.parse(fs.readFileSync(pagesFile, "utf8")), info = new RegExp(P.info, "i");
   for (const key of [...Object.keys(P.titles), ...P.lesson]) if (!sectionAt(key)) throw new Error(`book-pages.json: άγνωστη σελίδα ${key}`);
   for (const grade of curriculum.grades.filter(item => item.id === "A" || item.id === "B")) for (const subject of grade.subjects) subject.books.forEach((book, bi) => {
-    if (book.own) return;
+    if (book.own || (grade.id === "A" && subject.id !== "translated")) return;
     const scope = `${grade.id}/${subject.id}/${bi}`, head = P.head[scope] && new RegExp(P.head[scope]);
     if (P.reference.includes(scope)) book.reference = true;
     book.sections.forEach((sec, si) => {
@@ -207,6 +241,13 @@ if (fs.existsSync(pagesFile)) {
     });
   });
 }
+
+require("./scripts/normalize-ancient-pages.cjs")(curriculum);
+require("./scripts/normalize-biology-pages.cjs")(curriculum);
+require("./scripts/normalize-math-pages.cjs")(curriculum);
+require("./scripts/normalize-physics-pages.cjs")(curriculum);
+require("./scripts/normalize-language-pages.cjs")(curriculum);
+require("./scripts/normalize-translated-pages.cjs")(curriculum);
 
 // Πίνακες γραμματικής (κλίσεις, συζυγίες). Στα κείμενα μια λέξη γίνεται «κουμπί» γραμματικής με {{τύπος|κλειδί}}.
 const G = JSON.parse(fs.readFileSync(path.join(dir, "_grammar.json"), "utf8"));
@@ -305,7 +346,10 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith(".json") && !f.starts
   C[key] = data;
 }
 
-// Σε σελίδες που δεν είναι μαθήματα (Α΄ και Β΄) δεν μπαίνει περιεχόμενο. Ο τίτλος κάθε ενότητας της Β΄ (και της Οδύσσειας της Α΄) με κάρτες είναι ο τίτλος του βιβλίου.
+require("./scripts/append-translated-analysis.cjs")(C, officialContent, JSON.parse(fs.readFileSync(path.join(__dirname,"src/translated-analysis.json"),"utf8")), sectionAt);
+
+// Ο τίτλος κάθε ενότητας της Β΄ με κάρτες είναι ο τίτλος του βιβλίου. Σε σελίδες που δεν είναι μαθήματα δεν μπαίνει περιεχόμενο.
+
 for (const [key, unit] of [...Object.entries(officialContent), ...Object.entries(C)]) {
   if (!key.startsWith("A/") && !key.startsWith("B/")) continue;
   const { section } = sectionAt(key);
@@ -360,10 +404,12 @@ for (const mark of ["/*__DATA__*/", "/*__GRAMMAR__*/", "/*__TERMS__*/", "/*__ANC
   if (!template.includes(mark)) throw new Error(`Το template δεν έχει το ${mark}`);
 }
 const json = value => JSON.stringify(value).replace(/</g, "\\u003c");
+const lessonGuides=createGuides(curriculum,C,officialContent,explanations,Object.fromEntries(Object.entries(C).flatMap(([key,c])=>(c.also||[]).map(a=>[a,key]))));
 const catalogueJS = fs.readFileSync(path.join(__dirname,"src","catalogue.js"),"utf8")
   .replace("/*__CURRICULUM__*/", () => json(curriculum))
   .replace("/*__OFFICIAL_CONTENT__*/", () => json(officialContent))
   .replace("/*__EXPLANATIONS__*/", () => json(explanations))
+  .replace("/*__LESSON_GUIDES__*/", () => json(packGuides(lessonGuides)))
   .replace("/*__EUROPE_MAP__*/", () => usesMap ? fs.readFileSync(path.join(__dirname, "src", "europe-map.json"), "utf8").trim() : "null");
 const html = template.replace("/*__DATA__*/", () => json(C)).replace("/*__GRAMMAR__*/", () => json(G)).replace("/*__TERMS__*/", () => json(TERMS)).replace("/*__ANCIENT_TOC__*/", () => json(ANCIENT_TOC)).replace("/*__BOOK_HELP__*/", () => json(bookHelp)).replace("/*__TESTS__*/", () => json(tests))
   .replace("/*__CATALOGUE_JS__*/", () => catalogueJS)
@@ -373,11 +419,11 @@ const html = template.replace("/*__DATA__*/", () => json(C)).replace("/*__GRAMMA
   .replace("/*__PLAN_CSS__*/", () => fs.readFileSync(path.join(__dirname,"src","plan.css"),"utf8"))
   .replace("/*__PLAN_JS__*/", () => fs.readFileSync(path.join(__dirname,"src","plan.js"),"utf8"))
   .replace("/*__TOUR_CSS__*/", () => fs.readFileSync(path.join(__dirname,"src","tour.css"),"utf8"))
+  .replace("/*__INTERFACE_CSS__*/", () => fs.readFileSync(path.join(__dirname,"src","interface.css"),"utf8"))
   .replace("/*__TOUR_JS__*/", () => fs.readFileSync(path.join(__dirname,"src","tour.js"),"utf8"));
 
 // Έλεγχος ότι κάθε <script> της σελίδας είναι συντακτικά σωστό
 for (const s of html.split("<script>").slice(1)) new Function(s.split("</script>")[0]);
 
 fs.writeFileSync(path.join(__dirname, "index.html"), html);
-require("./scripts/build-local-app")(html, __dirname);
 console.log(`OK: ${Object.keys(officialContent).length + Object.keys(C).length} μαθήματα (${Object.keys(C).length} με κάρτες από το content/), ${Object.keys(G).length} πίνακες γραμματικής -> index.html (${html.length} bytes)`);

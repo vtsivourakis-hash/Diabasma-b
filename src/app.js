@@ -1,11 +1,11 @@
-/* Local app and installation controls. No account or remote storage. */
+/* Local app and installation controls. */
 let installPrompt = null;
 const appDialog = document.querySelector('#app-download');
 const installButton = document.querySelector('#app-install');
 const installed = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 function updateInstall(){
   installButton.hidden = !installPrompt || installed() || location.protocol === 'file:';
-  document.querySelector('#app-mode').textContent = location.protocol === 'file:' ? 'Τοπική δοκιμαστική εφαρμογή' : installed() ? 'Εγκατεστημένη εφαρμογή' : 'Δοκιμαστική έκδοση';
+  document.querySelector('.app-download').hidden = location.protocol === 'file:';
 }
 window.addEventListener('beforeinstallprompt', e => {e.preventDefault();installPrompt = e;updateInstall();});
 window.addEventListener('appinstalled', () => {installPrompt = null;updateInstall();appDialog.close();});
@@ -14,7 +14,11 @@ installButton.onclick = async () => {
   const prompt = installPrompt;installPrompt = null;updateInstall();
   try {await prompt.prompt();await prompt.userChoice;} catch(e) {document.querySelector('#app-install-status').textContent = 'Δοκίμασε από το μενού του browser: Εγκατάσταση εφαρμογής.';}
 };
-document.querySelector('#app-open').onclick = () => {updateInstall();appDialog.showModal();};
+document.querySelector('#app-open').onclick = () => {document.querySelector('.utility-menu').open=false;updateInstall();appDialog.showModal();};
+const utilityMenu=document.querySelector('.utility-menu');
+document.addEventListener('click',event=>{if(!utilityMenu.contains(event.target))utilityMenu.open=false;});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&utilityMenu.open){utilityMenu.open=false;utilityMenu.querySelector('summary').focus();}});
+window.addEventListener('hashchange',()=>{utilityMenu.open=false;});
 document.querySelector('#app-close').onclick = () => appDialog.close();
 appDialog.addEventListener('click', e => {if(e.target === appDialog) appDialog.close();});
 document.querySelector('#app-back').onclick = () => {
@@ -27,7 +31,7 @@ document.querySelector('#app-search').onclick = () => {
 };
 const appTrail = [];
 function updateAppNavigation(){
-  const hash = location.hash || '#class/' + selectedGrade;
+  const hash = location.hash || '#tomorrow';
   if(appTrail[appTrail.length-2] === hash) appTrail.pop();
   else if(appTrail[appTrail.length-1] !== hash) appTrail.push(hash);
   document.querySelector('#app-back').disabled = appTrail.length < 2;
@@ -35,11 +39,16 @@ function updateAppNavigation(){
   document.querySelector('#app-location').textContent = heading ? heading.textContent : getGrade(selectedGrade).label;
   const isLesson = /^#lesson\//.test(hash);
   if(isLesson && heading) store.set('diab-last-lesson', {hash,title:heading.textContent});
+  const last = store.get('diab-last-lesson', null), resume = document.querySelector('#app-resume');
+  const valid = last && typeof last.hash === 'string' && /^#lesson\/(?:[ABC]|(?:GEL|EPAL)-[ABC])\/[a-z][a-z0-9-]*\/\d+\/\d+$/.test(last.hash) && typeof last.title === 'string';
+  resume.hidden = !valid || last.hash === hash;
+  if(valid){resume.href = last.hash;resume.textContent = 'Συνέχισε: ' + last.title;}
 }
 // Το τελευταίο μάθημα (#lesson/…) που άνοιξε ο μαθητής, για το «Συνέχισε» στο «Αύριο». Μόνο έγκυρες διαδρομές.
 function lastLesson(){
   const last = store.get('diab-last-lesson', null);
   return last && typeof last.hash === 'string' && /^#lesson\/[ABC]\/[a-z-]+\/\d+\/\d+$/.test(last.hash) && typeof last.title === 'string' ? last : null;
+
 }
 window.addEventListener('hashchange', updateAppNavigation);
 updateInstall();
@@ -102,6 +111,7 @@ function sayText(t, lang = 'el'){
   } else t = t.replace(/_{2,}/g, ' … ').replace(/[•▲→←✓✕]|\p{Extended_Pictographic}/gu, ' ');
   return t.replace(/\s+/g, ' ').replace(/^[\s,.;:·–—-]+/, '').trim();
 }
+
 
 /* Το κείμενο που φαίνεται, ως κομμάτια κειμένου της σελίδας (για να φωτίζεται) και λίγα δικά μας (τα γράμματα των απαντήσεων). */
 function currentReadingPieces(){
@@ -197,7 +207,10 @@ function updatePlayer(){
   play.innerHTML = paused ? VP_PLAY : VP_PAUSE;
   play.setAttribute('aria-label', paused ? 'Συνέχισε' : 'Παύση');
   player.querySelector('.vp-v').textContent = SPEEDS[voicePrefs().speed][0];
-  voiceButton.textContent = reading ? '⏹ Διακοπή' : '🔊 Άκουσε';
+  voiceButton.innerHTML = reading
+    ? '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1"/></svg><span>Διακοπή</span>'
+    : '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10v4h3l4 3V7l-4 3H5zM16 9c1 1 1 5 0 6M19 7c2 3 2 7 0 10"/></svg><span>Ακρόαση</span>';
+
   voiceButton.setAttribute('aria-pressed', String(reading));
   voiceButton.setAttribute('aria-label', reading ? 'Σταμάτησε την ανάγνωση' : 'Διάβασε το τρέχον περιεχόμενο δυνατά');
 }
@@ -330,3 +343,22 @@ new MutationObserver(() => {
   {subtree:true, childList:true, characterData:true, attributes:true, attributeFilter:['hidden']});
 window.addEventListener('hashchange', () => {if(reading) stopReading();autoRead();});
 window.addEventListener('pagehide', stopReading);
+
+/* Christmas is opt-in and does not change the saved light/dark mode. */
+(()=>{
+ const root=document.documentElement, button=document.getElementById('christmasbtn');
+ if(!button)return;
+ function updateChristmas(){
+  const enabled=root.dataset.christmas==='on';
+  button.setAttribute('aria-pressed',String(enabled));
+  const label=enabled?'Απενεργοποίηση χριστουγεννιάτικου θέματος':'Ενεργοποίηση χριστουγεννιάτικου θέματος';
+  button.setAttribute('aria-label',label);button.title=label;
+ }
+ button.addEventListener('click',()=>{
+  const enabled=root.dataset.christmas!=='on';
+  if(enabled)root.dataset.christmas='on';else delete root.dataset.christmas;
+  try{localStorage.setItem('diab-christmas',enabled?'on':'off');}catch(e){}
+  updateChristmas();
+ });
+ updateChristmas();
+})();

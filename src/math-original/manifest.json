@@ -1,0 +1,1696 @@
+{
+  "canonicalUnits": 45,
+  "mappings": [
+    {
+      "key": "A/math/0/7",
+      "title": "Α.1 Ανακεφαλαίωση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA1_6.html"
+    },
+    {
+      "key": "A/math/0/8",
+      "title": "Α.1 Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA1_7.html"
+    },
+    {
+      "key": "A/math/0/16",
+      "title": "Α.2 Ανακεφαλαίωση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA2_7.html"
+    },
+    {
+      "key": "A/math/0/23",
+      "title": "Α3. Ανακεφαλαίωση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA3_6.html"
+    },
+    {
+      "key": "A/math/0/24",
+      "title": "Α3. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA3_7.html"
+    },
+    {
+      "key": "A/math/0/29",
+      "title": "Α4. Ανακεφαλαίωση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA4_4.html"
+    },
+    {
+      "key": "A/math/0/33",
+      "title": "Α5. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA5_3.html"
+    },
+    {
+      "key": "A/math/0/41",
+      "title": "Α6. Ανακεφαλαίωση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA6_7.html"
+    },
+    {
+      "key": "A/math/0/42",
+      "title": "Α6. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA6_8.html"
+    },
+    {
+      "key": "A/math/0/54",
+      "title": "Α7. Ανακεφαλαίωση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA7_11.html"
+    },
+    {
+      "key": "A/math/0/55",
+      "title": "Α7. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA7_12.html"
+    },
+    {
+      "key": "A/math/0/70",
+      "title": "Β1. Ανακεφαλαίωση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexB1_14.html"
+    },
+    {
+      "key": "A/math/0/71",
+      "title": "Β1. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexB1_15.html"
+    },
+    {
+      "key": "A/math/0/84",
+      "title": "Β3. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexB3_5.html"
+    },
+    {
+      "key": "B/math/0/4",
+      "title": "Α1.3: Επίλυση Τύπων",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexA1_3.html"
+    },
+    {
+      "key": "B/math/0/6",
+      "title": "Α1.5: Ανισώσεις α΄ βαθμού",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexA1_5.html"
+    },
+    {
+      "key": "B/math/0/7",
+      "title": "Α1: Επανάληψη",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexAepan_1.html"
+    },
+    {
+      "key": "B/math/0/12",
+      "title": "Α2: Επανάληψη",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexAepan_2.html"
+    },
+    {
+      "key": "B/math/0/19",
+      "title": "Α3: Επανάληψη",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexAepan_3.html"
+    },
+    {
+      "key": "B/math/0/23",
+      "title": "Α4.3: Κατανομή συχνοτήτων και σχετικών συχνοτήτων",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexA4_3.html"
+    },
+    {
+      "key": "B/math/0/24",
+      "title": "Α4.4: Ομαδοποίηση παρατηρήσεων",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexA4_4.html"
+    },
+    {
+      "key": "B/math/0/26",
+      "title": "Α4: Επανάληψη",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexAepan_4.html"
+    },
+    {
+      "key": "B/math/0/32",
+      "title": "Β1: Επανάληψη",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexBepan_1.html"
+    },
+    {
+      "key": "B/math/0/36",
+      "title": "Β2.3: Μεταβολές ημιτόνου, συνημιτόνου και εφαπτομένης",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB2_3.html"
+    },
+    {
+      "key": "B/math/0/37",
+      "title": "Β2.4: Οι τριγωνομετρικοί αριθμοί των γωνιών 30°, 45° και 60°",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB2_4.html"
+    },
+    {
+      "key": "B/math/0/38",
+      "title": "Β2.5: Η έννοια του διανύσματος",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB2_5.html"
+    },
+    {
+      "key": "B/math/0/39",
+      "title": "Β2.6: Άθροισμα και διαφορά διανυσμάτων",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB2_6.html"
+    },
+    {
+      "key": "B/math/0/40",
+      "title": "Β2.7: Ανάλυση διανύσματος σε δύο κάθετες συνιστώσες",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB2_7.html"
+    },
+    {
+      "key": "B/math/0/41",
+      "title": "Β2: Επανάληψη",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexBepan_2.html"
+    },
+    {
+      "key": "B/math/0/46",
+      "title": "Β3.4: Μήκος τόξου",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB3_4.html"
+    },
+    {
+      "key": "B/math/0/48",
+      "title": "Β3.6: Εμβαδόν κυκλικού τομέα",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB3_6.html"
+    },
+    {
+      "key": "B/math/0/49",
+      "title": "Β3: Επανάληψη",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexBepan_3.html"
+    },
+    {
+      "key": "B/math/0/51",
+      "title": "Β4.1: Ευθείες και επίπεδα στο χώρο",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB4_1.html"
+    },
+    {
+      "key": "B/math/0/55",
+      "title": "Β4.5: Ο κώνος και τα στοιχεία του",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB4_5.html"
+    },
+    {
+      "key": "B/math/0/57",
+      "title": "Β4.7: Γεωγραφικές συντεταγμένες",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB4_7.html"
+    },
+    {
+      "key": "B/math/0/58",
+      "title": "Β4: Επανάληψη",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexBepan_4.html"
+    },
+    {
+      "key": "C/math/0/1",
+      "title": "1.1 Πράξεις με πραγματικούς αριθμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA1_1.html"
+    },
+    {
+      "key": "C/math/0/7",
+      "title": "1.7 Διαίρεση πολυωνύμων",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA1_7.html"
+    },
+    {
+      "key": "C/math/0/11",
+      "title": "2.1 Η εξίσωση αx + β = 0",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA2_1.html"
+    },
+    {
+      "key": "C/math/0/14",
+      "title": "2.4 Κλασματικές εξισώσεις",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA2_4.html"
+    },
+    {
+      "key": "C/math/0/19",
+      "title": "4.1 Η συνάρτηση y = αx2 με α ≠ 0",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA4_1.html"
+    },
+    {
+      "key": "C/math/0/20",
+      "title": "4.2 H συνάρτηση y = αx 2 + βx + γ με α ≠ 0",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA4_2.html"
+    },
+    {
+      "key": "C/math/0/27",
+      "title": "1.4 Ομοιοθεσία",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexB1_4.html"
+    },
+    {
+      "key": "C/math/0/29",
+      "title": "1.6 Λόγος εμβαδών ομοίων σχημάτων",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexB1_6.html"
+    },
+    {
+      "key": "C/math/0/33",
+      "title": "2.4 Νόμος των ημιτόνων - Νόμος των συνημιτόνων",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexB2_4.html"
+    }
+  ],
+  "pageRoles": [
+    {
+      "key": "A/math/0/0",
+      "role": "info",
+      "title": "Εισαγωγή-Περιεχόμενα",
+      "full": false
+    },
+    {
+      "key": "A/math/0/1",
+      "role": "head",
+      "title": "Α1. Φυσικοί Αριθμοί",
+      "full": false
+    },
+    {
+      "key": "A/math/0/2",
+      "role": "lesson",
+      "title": "Α1.1. Φυσικοί αριθμοί - Διάταξη Φυσικών - Στρογγυλοποίηση",
+      "full": true
+    },
+    {
+      "key": "A/math/0/3",
+      "role": "lesson",
+      "title": "Α1.2. Πρόσθεση, αφαίρεση και πολλαπλασιασμός φυσικών αριθμών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/4",
+      "role": "lesson",
+      "title": "Α1.3. Δυνάμεις φυσικών αριθμών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/5",
+      "role": "lesson",
+      "title": "Α1.4. Ευκλείδεια διαίρεση - Διαιρετότητα",
+      "full": true
+    },
+    {
+      "key": "A/math/0/6",
+      "role": "lesson",
+      "title": "Α1.5. Χαρακτήρες διαιρετότητας - ΜΚΔ - ΕΚΠ - Ανάλυση αριθμού σε γινόμενο πρώτων παραγόντων",
+      "full": true
+    },
+    {
+      "key": "A/math/0/7",
+      "role": "lesson",
+      "title": "Α.1 Ανακεφαλαίωση",
+      "full": false
+    },
+    {
+      "key": "A/math/0/8",
+      "role": "lesson",
+      "title": "Α.1 Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "full": false
+    },
+    {
+      "key": "A/math/0/9",
+      "role": "head",
+      "title": "Α2. Κλάσματα",
+      "full": false
+    },
+    {
+      "key": "A/math/0/10",
+      "role": "lesson",
+      "title": "Α2.1. Η έννοια του κλάσματος",
+      "full": true
+    },
+    {
+      "key": "A/math/0/11",
+      "role": "lesson",
+      "title": "Α2.2. Ισοδύναμα κλάσματα",
+      "full": true
+    },
+    {
+      "key": "A/math/0/12",
+      "role": "lesson",
+      "title": "Α2.3. Σύγκριση κλασμάτων",
+      "full": true
+    },
+    {
+      "key": "A/math/0/13",
+      "role": "lesson",
+      "title": "Α2.4. Πρόσθεση και Αφαίρεση κλασμάτων",
+      "full": true
+    },
+    {
+      "key": "A/math/0/14",
+      "role": "lesson",
+      "title": "Α2.5. Πολλαπλασιασμός κλασμάτων",
+      "full": true
+    },
+    {
+      "key": "A/math/0/15",
+      "role": "lesson",
+      "title": "Α2.6. Διαίρεση κλασμάτων",
+      "full": true
+    },
+    {
+      "key": "A/math/0/16",
+      "role": "lesson",
+      "title": "Α.2 Ανακεφαλαίωση",
+      "full": false
+    },
+    {
+      "key": "A/math/0/17",
+      "role": "head",
+      "title": "Α3. Δεκαδικοί αριθμοί",
+      "full": false
+    },
+    {
+      "key": "A/math/0/18",
+      "role": "lesson",
+      "title": "Α3.1. Δεκαδικά κλάσματα - Δεκαδικοί αριθμοί - Διάταξη δεκαδικών αριθμών - Στρογγυλοποίηση",
+      "full": true
+    },
+    {
+      "key": "A/math/0/19",
+      "role": "lesson",
+      "title": "Α3.2. Πράξεις με δεκαδικούς αριθμούς - Δυνάμεις με βάση δεκαδικό αριθμό",
+      "full": true
+    },
+    {
+      "key": "A/math/0/20",
+      "role": "lesson",
+      "title": "Α3.3. Υπολογισμοί με τη βοήθεια υπολογιστή τσέπης",
+      "full": true
+    },
+    {
+      "key": "A/math/0/21",
+      "role": "lesson",
+      "title": "Α3.4. Τυποποιημένη μορφή μεγάλων αριθμών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/22",
+      "role": "lesson",
+      "title": "Α3.5. Μονάδες μέτρησης",
+      "full": true
+    },
+    {
+      "key": "A/math/0/23",
+      "role": "lesson",
+      "title": "Α3. Ανακεφαλαίωση",
+      "full": false
+    },
+    {
+      "key": "A/math/0/24",
+      "role": "lesson",
+      "title": "Α3. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "full": false
+    },
+    {
+      "key": "A/math/0/25",
+      "role": "head",
+      "title": "Α4. Εξισώσεις και προβλήματα",
+      "full": false
+    },
+    {
+      "key": "A/math/0/26",
+      "role": "lesson",
+      "title": "Α4.1. Η έννοια της εξίσωσης - Οι εξισώσεις: α + x = β, ...",
+      "full": true
+    },
+    {
+      "key": "A/math/0/27",
+      "role": "lesson",
+      "title": "Α4.2. Επίλυση προβλημάτων",
+      "full": true
+    },
+    {
+      "key": "A/math/0/28",
+      "role": "lesson",
+      "title": "Α4.3. Παραδείγματα επίλυσης προβλημάτων",
+      "full": true
+    },
+    {
+      "key": "A/math/0/29",
+      "role": "lesson",
+      "title": "Α4. Ανακεφαλαίωση",
+      "full": false
+    },
+    {
+      "key": "A/math/0/30",
+      "role": "head",
+      "title": "Α5. Ποσοστά",
+      "full": false
+    },
+    {
+      "key": "A/math/0/31",
+      "role": "lesson",
+      "title": "Α5.1. Ποσοστά",
+      "full": true
+    },
+    {
+      "key": "A/math/0/32",
+      "role": "lesson",
+      "title": "Α5.2. Προβλήματα με ποσοστά",
+      "full": true
+    },
+    {
+      "key": "A/math/0/33",
+      "role": "lesson",
+      "title": "Α5. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "full": false
+    },
+    {
+      "key": "A/math/0/34",
+      "role": "head",
+      "title": "Α6. Ανάλογα ποσά & αντιστρόφως ανάλογα ποσά",
+      "full": false
+    },
+    {
+      "key": "A/math/0/35",
+      "role": "lesson",
+      "title": "Α6.1. Παράσταση σημείων στο επίπεδο",
+      "full": true
+    },
+    {
+      "key": "A/math/0/36",
+      "role": "lesson",
+      "title": "Α6.2. Λόγος δύο αριθμών – Αναλογία",
+      "full": true
+    },
+    {
+      "key": "A/math/0/37",
+      "role": "lesson",
+      "title": "Α6.3. Ανάλογα ποσά - Ιδιότητες ανάλογων ποσών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/38",
+      "role": "lesson",
+      "title": "Α6.4. Γραφική παράσταση σχέσης αναλογίας",
+      "full": true
+    },
+    {
+      "key": "A/math/0/39",
+      "role": "lesson",
+      "title": "Α6.5. Προβλήματα αναλογιών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/40",
+      "role": "lesson",
+      "title": "Α6.6. Αντιστρόφως ανάλογα ποσά",
+      "full": true
+    },
+    {
+      "key": "A/math/0/41",
+      "role": "lesson",
+      "title": "Α6. Ανακεφαλαίωση",
+      "full": false
+    },
+    {
+      "key": "A/math/0/42",
+      "role": "lesson",
+      "title": "Α6. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "full": false
+    },
+    {
+      "key": "A/math/0/43",
+      "role": "head",
+      "title": "Α7. Θετικοί και Αρνητικοί Αριθμοί",
+      "full": false
+    },
+    {
+      "key": "A/math/0/44",
+      "role": "lesson",
+      "title": "Α7.1. Θετικοί και Αρνητικοί Αριθμοί (Ρητοί αριθμοί) - H ευθεία των ρητών - Τετμημένη σημείου",
+      "full": true
+    },
+    {
+      "key": "A/math/0/45",
+      "role": "lesson",
+      "title": "Α7.2. Απόλυτη τιμή ρητού - Αντίθετοι ρητοί - Σύγκριση ρητών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/46",
+      "role": "lesson",
+      "title": "Α7.3. Πρόσθεση ρητών αριθμών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/47",
+      "role": "lesson",
+      "title": "Α7.4. Αφαίρεση ρητών αριθμών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/48",
+      "role": "lesson",
+      "title": "Α7.5 Πολλαπλασιασμός ρητών αριθμών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/49",
+      "role": "lesson",
+      "title": "Α7.6. Διαίρεση ρητών αριθμών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/50",
+      "role": "lesson",
+      "title": "Α7.7. Δεκαδική μορφή ρητών αριθμών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/51",
+      "role": "lesson",
+      "title": "Α7.8. Δυνάμεις ρητών αριθμών με εκθέτη φυσικό",
+      "full": true
+    },
+    {
+      "key": "A/math/0/52",
+      "role": "lesson",
+      "title": "Α7.9. Δυνάμεις ρητών αριθμών με εκθέτη ακέραιο",
+      "full": true
+    },
+    {
+      "key": "A/math/0/53",
+      "role": "lesson",
+      "title": "Α7.10. Τυποποιημένη μορφή μεγάλων και μικρών αριθμών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/54",
+      "role": "lesson",
+      "title": "Α7. Ανακεφαλαίωση",
+      "full": false
+    },
+    {
+      "key": "A/math/0/55",
+      "role": "lesson",
+      "title": "Α7. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "full": false
+    },
+    {
+      "key": "A/math/0/56",
+      "role": "head",
+      "title": "Β1. Βασικές γεωμετρικές έννοιες",
+      "full": false
+    },
+    {
+      "key": "A/math/0/57",
+      "role": "lesson",
+      "title": "Β1.1. Σημείο – Ευθύγραμμο τμήμα – Ευθεία – Ημιευθεία –Επίπεδο – Ημιεπίπεδο",
+      "full": true
+    },
+    {
+      "key": "A/math/0/58",
+      "role": "lesson",
+      "title": "Β1.2. Γωνία – Γραμμή – Επίπεδα σχήματα – Ευθύγραμμα σχήματα –Ίσα σχήματα",
+      "full": true
+    },
+    {
+      "key": "A/math/0/59",
+      "role": "lesson",
+      "title": "Β1.3. Μέτρηση, σύγκριση και ισότητα ευθυγράμμων τμημάτων –Απόσταση σημείων – Μέσο ευθύγραμμου τμήματος",
+      "full": true
+    },
+    {
+      "key": "A/math/0/60",
+      "role": "lesson",
+      "title": "Β1.4. Πρόσθεση και αφαίρεση ευθυγράμμων τμημάτων",
+      "full": true
+    },
+    {
+      "key": "A/math/0/61",
+      "role": "lesson",
+      "title": "Β1.5. Μέτρηση, σύγκριση και ισότητα γωνιών – Διχοτόμος γωνίας",
+      "full": true
+    },
+    {
+      "key": "A/math/0/62",
+      "role": "lesson",
+      "title": "Β1.6. Είδη γωνιών – Κάθετες ευθείες",
+      "full": true
+    },
+    {
+      "key": "A/math/0/63",
+      "role": "lesson",
+      "title": "Β1.7. Εφεξής και διαδοχικές γωνίες – Άθροισμα γωνιών",
+      "full": true
+    },
+    {
+      "key": "A/math/0/64",
+      "role": "lesson",
+      "title": "Β1.8. Παραπληρωματικές και Συμπληρωματικές γωνίες – Κατά κορυφήν γωνίες",
+      "full": true
+    },
+    {
+      "key": "A/math/0/65",
+      "role": "lesson",
+      "title": "Β1.9. Θέσεις ευθειών στο επίπεδο",
+      "full": true
+    },
+    {
+      "key": "A/math/0/66",
+      "role": "lesson",
+      "title": "Β1.10. Απόσταση σημείου από ευθεία - Απόσταση παραλλήλων",
+      "full": true
+    },
+    {
+      "key": "A/math/0/67",
+      "role": "lesson",
+      "title": "Β1.11. Κύκλος και στοιχεία του κύκλου",
+      "full": true
+    },
+    {
+      "key": "A/math/0/68",
+      "role": "lesson",
+      "title": "Β1.12. Επίκεντρη γωνία – Σχέση επίκεντρης γωνίας και τουαντίστοιχου τόξου – Μέτρηση τόξου",
+      "full": true
+    },
+    {
+      "key": "A/math/0/69",
+      "role": "lesson",
+      "title": "Β1.13. Θέσεις ευθείας και κύκλου",
+      "full": true
+    },
+    {
+      "key": "A/math/0/70",
+      "role": "lesson",
+      "title": "Β1. Ανακεφαλαίωση",
+      "full": false
+    },
+    {
+      "key": "A/math/0/71",
+      "role": "lesson",
+      "title": "Β1. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "full": false
+    },
+    {
+      "key": "A/math/0/72",
+      "role": "head",
+      "title": "Β2. Συμμετρία",
+      "full": false
+    },
+    {
+      "key": "A/math/0/73",
+      "role": "lesson",
+      "title": "Β2.1. Συμμετρία ως προς άξονα",
+      "full": true
+    },
+    {
+      "key": "A/math/0/74",
+      "role": "lesson",
+      "title": "Β2.2. Άξονας συμμετρίας",
+      "full": true
+    },
+    {
+      "key": "A/math/0/75",
+      "role": "lesson",
+      "title": "Β2.3. Μεσοκάθετος ευθυγράμμου τμήματος",
+      "full": true
+    },
+    {
+      "key": "A/math/0/76",
+      "role": "lesson",
+      "title": "Β2.4. Συμμετρία ως προς σημείο",
+      "full": true
+    },
+    {
+      "key": "A/math/0/77",
+      "role": "lesson",
+      "title": "Β2.5. Κέντρο συμμετρίας",
+      "full": true
+    },
+    {
+      "key": "A/math/0/78",
+      "role": "lesson",
+      "title": "Β2.6. Παράλληλες ευθείες που τέμνονται από μια άλλη ευθεία",
+      "full": true
+    },
+    {
+      "key": "A/math/0/79",
+      "role": "head",
+      "title": "Β3. Τρίγωνα - Παραλληλόγραμμα - Τραπέζια",
+      "full": false
+    },
+    {
+      "key": "A/math/0/80",
+      "role": "lesson",
+      "title": "Β3.1. Στοιχεία τριγώνου - Είδη τριγώνων",
+      "full": true
+    },
+    {
+      "key": "A/math/0/81",
+      "role": "lesson",
+      "title": "Β3.2. Άθροισμα γωνιών τριγώνου - Ιδιότητες ισοσκελούς τριγώνου",
+      "full": true
+    },
+    {
+      "key": "A/math/0/82",
+      "role": "lesson",
+      "title": "Β3.3. Παραλληλόγραμμο - Ορθογώνιο - Ρόμβος - Τετράγωνο - Τραπέζιο - Ισοσκελές τραπέζιο",
+      "full": true
+    },
+    {
+      "key": "A/math/0/83",
+      "role": "lesson",
+      "title": "Β3.4. Ιδιότητες Παραλληλογράμμου - Ορθογωνίου - Ρόμβου - Τετραγώνου - Τραπεζίου - Ισοσκελούς τραπεζίου",
+      "full": true
+    },
+    {
+      "key": "A/math/0/84",
+      "role": "lesson",
+      "title": "Β3. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "full": false
+    },
+    {
+      "key": "B/math/0/0",
+      "role": "info",
+      "title": "Περιεχόμενα",
+      "full": false
+    },
+    {
+      "key": "B/math/0/1",
+      "role": "head",
+      "title": "ΜΕΡΟΣ Α - ΚΕΦΑΛΑΙΟ 1ο - Εξισώσεις, Ανισώσεις",
+      "full": false
+    },
+    {
+      "key": "B/math/0/2",
+      "role": "lesson",
+      "title": "Α1.1: Η έννοια της μεταβλητής - Αλγεβρικές παραστάσεις",
+      "full": true
+    },
+    {
+      "key": "B/math/0/3",
+      "role": "lesson",
+      "title": "Α1.2: Εξισώσεις α΄ βαθμού",
+      "full": true
+    },
+    {
+      "key": "B/math/0/4",
+      "role": "lesson",
+      "title": "Α1.3: Επίλυση Τύπων",
+      "full": false
+    },
+    {
+      "key": "B/math/0/5",
+      "role": "lesson",
+      "title": "Α1.4: Επίλυση προβλημάτων με τη χρήση εξισώσεων",
+      "full": true
+    },
+    {
+      "key": "B/math/0/6",
+      "role": "lesson",
+      "title": "Α1.5: Ανισώσεις α΄ βαθμού",
+      "full": false
+    },
+    {
+      "key": "B/math/0/7",
+      "role": "lesson",
+      "title": "Α1: Επανάληψη",
+      "full": false
+    },
+    {
+      "key": "B/math/0/8",
+      "role": "head",
+      "title": "ΜΕΡΟΣ Α - ΚΕΦΑΛΑΙΟ 2ο - Πραγματικοί αριθμοί",
+      "full": false
+    },
+    {
+      "key": "B/math/0/9",
+      "role": "lesson",
+      "title": "Α2.1: Τετραγωνική ρίζα θετικού αριθμού",
+      "full": true
+    },
+    {
+      "key": "B/math/0/10",
+      "role": "lesson",
+      "title": "Α2.2: Άρρητοι αριθμοί-Πραγματικοί αριθμοί",
+      "full": true
+    },
+    {
+      "key": "B/math/0/11",
+      "role": "lesson",
+      "title": "Α2.3: Προβλήματα",
+      "full": true
+    },
+    {
+      "key": "B/math/0/12",
+      "role": "lesson",
+      "title": "Α2: Επανάληψη",
+      "full": false
+    },
+    {
+      "key": "B/math/0/13",
+      "role": "head",
+      "title": "ΜΕΡΟΣ Α - ΚΕΦΑΛΑΙΟ 3ο - Συναρτήσεις",
+      "full": false
+    },
+    {
+      "key": "B/math/0/14",
+      "role": "lesson",
+      "title": "Α3.1: Η έννοια της συνάρτησης",
+      "full": true
+    },
+    {
+      "key": "B/math/0/15",
+      "role": "lesson",
+      "title": "Α3.2: Καρτεσιανές συντεταγμένες - Γραφική παράσταση συνάρτησης",
+      "full": true
+    },
+    {
+      "key": "B/math/0/16",
+      "role": "lesson",
+      "title": "Α3.3: Η συνάρτηση y = αx",
+      "full": true
+    },
+    {
+      "key": "B/math/0/17",
+      "role": "lesson",
+      "title": "Α3.4: Η συνάρτηση y = αx + β",
+      "full": true
+    },
+    {
+      "key": "B/math/0/18",
+      "role": "lesson",
+      "title": "Α3.5: Η συνάρτηση y=α/x - Η υπερβολή",
+      "full": true
+    },
+    {
+      "key": "B/math/0/19",
+      "role": "lesson",
+      "title": "Α3: Επανάληψη",
+      "full": false
+    },
+    {
+      "key": "B/math/0/20",
+      "role": "head",
+      "title": "ΜΕΡΟΣ Α - ΚΕΦΑΛΑΙΟ 4ο - Περιγραφική Στατιστική",
+      "full": false
+    },
+    {
+      "key": "B/math/0/21",
+      "role": "lesson",
+      "title": "Α4.1: Βασικές έννοιες της Στατιστικής: Πληθυσμός – Δείγμα",
+      "full": true
+    },
+    {
+      "key": "B/math/0/22",
+      "role": "lesson",
+      "title": "Α4.2: Γραφικές παραστάσεις",
+      "full": true
+    },
+    {
+      "key": "B/math/0/23",
+      "role": "lesson",
+      "title": "Α4.3: Κατανομή συχνοτήτων και σχετικών συχνοτήτων",
+      "full": false
+    },
+    {
+      "key": "B/math/0/24",
+      "role": "lesson",
+      "title": "Α4.4: Ομαδοποίηση παρατηρήσεων",
+      "full": false
+    },
+    {
+      "key": "B/math/0/25",
+      "role": "lesson",
+      "title": "Α4.5: Μέση τιμή - Διάμεσος",
+      "full": true
+    },
+    {
+      "key": "B/math/0/26",
+      "role": "lesson",
+      "title": "Α4: Επανάληψη",
+      "full": false
+    },
+    {
+      "key": "B/math/0/27",
+      "role": "head",
+      "title": "ΜΕΡΟΣ Β - ΚΕΦΑΛΑΙΟ 1ο - Εμβαδά Επίπεδων Σχημάτων",
+      "full": false
+    },
+    {
+      "key": "B/math/0/28",
+      "role": "lesson",
+      "title": "Β1.1: Εμβαδόν επίπεδης επιφάνειας",
+      "full": true
+    },
+    {
+      "key": "B/math/0/29",
+      "role": "lesson",
+      "title": "Β1.2: Μονάδες μέτρησης επιφανειών",
+      "full": true
+    },
+    {
+      "key": "B/math/0/30",
+      "role": "lesson",
+      "title": "Β1.3: Εμβαδά επίπεδων σχημάτων",
+      "full": true
+    },
+    {
+      "key": "B/math/0/31",
+      "role": "lesson",
+      "title": "Β1.4: Πυθαγόρειο θεώρημα",
+      "full": true
+    },
+    {
+      "key": "B/math/0/32",
+      "role": "lesson",
+      "title": "Β1: Επανάληψη",
+      "full": false
+    },
+    {
+      "key": "B/math/0/33",
+      "role": "head",
+      "title": "ΜΕΡΟΣ Β - ΚΕΦΑΛΑΙΟ 2ο - Τριγωνομετρία, Διανύσματα",
+      "full": false
+    },
+    {
+      "key": "B/math/0/34",
+      "role": "lesson",
+      "title": "Β2.1: Εφαπτομένη οξείας γωνίας",
+      "full": true
+    },
+    {
+      "key": "B/math/0/35",
+      "role": "lesson",
+      "title": "Β2.2: Ημίτονο και συνημίτονο οξείας γωνίας",
+      "full": true
+    },
+    {
+      "key": "B/math/0/36",
+      "role": "lesson",
+      "title": "Β2.3: Μεταβολές ημιτόνου, συνημιτόνου και εφαπτομένης",
+      "full": false
+    },
+    {
+      "key": "B/math/0/37",
+      "role": "lesson",
+      "title": "Β2.4: Οι τριγωνομετρικοί αριθμοί των γωνιών 30°, 45° και 60°",
+      "full": false
+    },
+    {
+      "key": "B/math/0/38",
+      "role": "lesson",
+      "title": "Β2.5: Η έννοια του διανύσματος",
+      "full": false
+    },
+    {
+      "key": "B/math/0/39",
+      "role": "lesson",
+      "title": "Β2.6: Άθροισμα και διαφορά διανυσμάτων",
+      "full": false
+    },
+    {
+      "key": "B/math/0/40",
+      "role": "lesson",
+      "title": "Β2.7: Ανάλυση διανύσματος σε δύο κάθετες συνιστώσες",
+      "full": false
+    },
+    {
+      "key": "B/math/0/41",
+      "role": "lesson",
+      "title": "Β2: Επανάληψη",
+      "full": false
+    },
+    {
+      "key": "B/math/0/42",
+      "role": "head",
+      "title": "ΜΕΡΟΣ Β - ΚΕΦΑΛΑΙΟ 3ο - Μέτρηση Κύκλου",
+      "full": false
+    },
+    {
+      "key": "B/math/0/43",
+      "role": "lesson",
+      "title": "Β3.1: Εγγεγραμμένες γωνίες",
+      "full": true
+    },
+    {
+      "key": "B/math/0/44",
+      "role": "lesson",
+      "title": "Β3.2: Κανονικά πολύγωνα",
+      "full": true
+    },
+    {
+      "key": "B/math/0/45",
+      "role": "lesson",
+      "title": "Β3.3: Μήκος κύκλου",
+      "full": true
+    },
+    {
+      "key": "B/math/0/46",
+      "role": "lesson",
+      "title": "Β3.4: Μήκος τόξου",
+      "full": false
+    },
+    {
+      "key": "B/math/0/47",
+      "role": "lesson",
+      "title": "Β3.5: Εμβαδόν κυκλικού δίσκου",
+      "full": true
+    },
+    {
+      "key": "B/math/0/48",
+      "role": "lesson",
+      "title": "Β3.6: Εμβαδόν κυκλικού τομέα",
+      "full": false
+    },
+    {
+      "key": "B/math/0/49",
+      "role": "lesson",
+      "title": "Β3: Επανάληψη",
+      "full": false
+    },
+    {
+      "key": "B/math/0/50",
+      "role": "head",
+      "title": "ΜΕΡΟΣ Β - ΚΕΦΑΛΑΙΟ 4ο - Γεωμετρικά Στερεά, Μέτρηση Στερεών",
+      "full": false
+    },
+    {
+      "key": "B/math/0/51",
+      "role": "lesson",
+      "title": "Β4.1: Ευθείες και επίπεδα στο χώρο",
+      "full": false
+    },
+    {
+      "key": "B/math/0/52",
+      "role": "lesson",
+      "title": "Β4.2: Στοιχεία και εμβαδόν πρίσματος και κυλίνδρου",
+      "full": true
+    },
+    {
+      "key": "B/math/0/53",
+      "role": "lesson",
+      "title": "Β4.3: Όγκος πρίσματος και κυλίνδρου",
+      "full": true
+    },
+    {
+      "key": "B/math/0/54",
+      "role": "lesson",
+      "title": "Β4.4: Η πυραμίδα και τα στοιχεία της",
+      "full": true
+    },
+    {
+      "key": "B/math/0/55",
+      "role": "lesson",
+      "title": "Β4.5: Ο κώνος και τα στοιχεία του",
+      "full": false
+    },
+    {
+      "key": "B/math/0/56",
+      "role": "lesson",
+      "title": "Β4.6: Η σφαίρα και τα στοιχεία της",
+      "full": true
+    },
+    {
+      "key": "B/math/0/57",
+      "role": "lesson",
+      "title": "Β4.7: Γεωγραφικές συντεταγμένες",
+      "full": false
+    },
+    {
+      "key": "B/math/0/58",
+      "role": "lesson",
+      "title": "Β4: Επανάληψη",
+      "full": false
+    },
+    {
+      "key": "B/math/0/59",
+      "role": "info",
+      "title": "Απαντήσεις",
+      "full": false
+    },
+    {
+      "key": "B/math/0/60",
+      "role": "info",
+      "title": "Ευρετήριο όρων",
+      "full": false
+    },
+    {
+      "key": "B/math/0/61",
+      "role": "info",
+      "title": "Βιβλιογραφία",
+      "full": false
+    },
+    {
+      "key": "B/math/0/62",
+      "role": "info",
+      "title": "Πίνακας Τριγωνομετρικών αριθμών",
+      "full": false
+    },
+    {
+      "key": "C/math/0/0",
+      "role": "info",
+      "title": "Πρόλογος-Περιεχόμενα",
+      "full": false
+    },
+    {
+      "key": "C/math/0/1",
+      "role": "lesson",
+      "title": "1.1 Πράξεις με πραγματικούς αριθμούς",
+      "full": false
+    },
+    {
+      "key": "C/math/0/2",
+      "role": "lesson",
+      "title": "1.2 Μονώνυμα - Πράξεις με μονώνυμα",
+      "full": true
+    },
+    {
+      "key": "C/math/0/3",
+      "role": "lesson",
+      "title": "1.3 Πολυώνυμα - Πρόσθεση και Αφαίρεση πολυωνύμων",
+      "full": true
+    },
+    {
+      "key": "C/math/0/4",
+      "role": "lesson",
+      "title": "1.4 Πολλαπλασιασμός πολυωνύμων",
+      "full": true
+    },
+    {
+      "key": "C/math/0/5",
+      "role": "lesson",
+      "title": "1.5 Αξιοσημείωτες ταυτότητες",
+      "full": true
+    },
+    {
+      "key": "C/math/0/6",
+      "role": "lesson",
+      "title": "1.6 Παραγοντοποίηση αλγεβρικών παραστάσεων",
+      "full": true
+    },
+    {
+      "key": "C/math/0/7",
+      "role": "lesson",
+      "title": "1.7 Διαίρεση πολυωνύμων",
+      "full": false
+    },
+    {
+      "key": "C/math/0/8",
+      "role": "lesson",
+      "title": "1.8 Ε.Κ.Π και Μ.Κ.Δ ακεραίων αλγεβρικών παραστάσεων",
+      "full": true
+    },
+    {
+      "key": "C/math/0/9",
+      "role": "lesson",
+      "title": "1.9 Ρητές αλγεβρικές παραστάσεις",
+      "full": true
+    },
+    {
+      "key": "C/math/0/10",
+      "role": "lesson",
+      "title": "1.10 Πράξεις ρητών παραστάσεων",
+      "full": true
+    },
+    {
+      "key": "C/math/0/11",
+      "role": "lesson",
+      "title": "2.1 Η εξίσωση αx + β = 0",
+      "full": false
+    },
+    {
+      "key": "C/math/0/12",
+      "role": "lesson",
+      "title": "2.2 Εξισώσεις δευτέρου βαθμού",
+      "full": true
+    },
+    {
+      "key": "C/math/0/13",
+      "role": "lesson",
+      "title": "2.3 Προβλήματα εξισώσεων δευτέρου βαθμού",
+      "full": true
+    },
+    {
+      "key": "C/math/0/14",
+      "role": "lesson",
+      "title": "2.4 Κλασματικές εξισώσεις",
+      "full": false
+    },
+    {
+      "key": "C/math/0/15",
+      "role": "lesson",
+      "title": "2.5 Ανισότητες - Ανισώσεις με έναν άγνωστο",
+      "full": true
+    },
+    {
+      "key": "C/math/0/16",
+      "role": "lesson",
+      "title": "3.1 Η έννοια της γραμμικής εξίσωσης",
+      "full": true
+    },
+    {
+      "key": "C/math/0/17",
+      "role": "lesson",
+      "title": "3.2 Η έννοια του γραμμικού συστήματος και η γραφική επίλυσή του",
+      "full": true
+    },
+    {
+      "key": "C/math/0/18",
+      "role": "lesson",
+      "title": "3.3 Αλγεβρική επίλυση γραμμικού συστήματος",
+      "full": true
+    },
+    {
+      "key": "C/math/0/19",
+      "role": "lesson",
+      "title": "4.1 Η συνάρτηση y = αx2 με α ≠ 0",
+      "full": false
+    },
+    {
+      "key": "C/math/0/20",
+      "role": "lesson",
+      "title": "4.2 H συνάρτηση y = αx 2 + βx + γ με α ≠ 0",
+      "full": false
+    },
+    {
+      "key": "C/math/0/21",
+      "role": "lesson",
+      "title": "5.1 Σύνολα",
+      "full": true
+    },
+    {
+      "key": "C/math/0/22",
+      "role": "lesson",
+      "title": "5.2 Δειγματικός χώρος - Ενδεχόμενα",
+      "full": true
+    },
+    {
+      "key": "C/math/0/23",
+      "role": "lesson",
+      "title": "5.3 Έννοια της πιθανότητας",
+      "full": true
+    },
+    {
+      "key": "C/math/0/24",
+      "role": "lesson",
+      "title": "1.1 Ισότητα τριγώνων",
+      "full": true
+    },
+    {
+      "key": "C/math/0/25",
+      "role": "lesson",
+      "title": "1.2 Λόγος ευθυγράμμων τμημάτων",
+      "full": true
+    },
+    {
+      "key": "C/math/0/26",
+      "role": "lesson",
+      "title": "1.3 Θεώρημα του Θαλή",
+      "full": true
+    },
+    {
+      "key": "C/math/0/27",
+      "role": "lesson",
+      "title": "1.4 Ομοιοθεσία",
+      "full": false
+    },
+    {
+      "key": "C/math/0/28",
+      "role": "lesson",
+      "title": "1.5 Ομοιότητα",
+      "full": true
+    },
+    {
+      "key": "C/math/0/29",
+      "role": "lesson",
+      "title": "1.6 Λόγος εμβαδών ομοίων σχημάτων",
+      "full": false
+    },
+    {
+      "key": "C/math/0/30",
+      "role": "lesson",
+      "title": "2.1 Τριγωνομετρικοί αριθμοί γωνίας με 0º ≤ω ≤ 180º",
+      "full": true
+    },
+    {
+      "key": "C/math/0/31",
+      "role": "lesson",
+      "title": "2.2 Τριγωνομετρικοί αριθμοί παραπληρωματικών γωνιών",
+      "full": true
+    },
+    {
+      "key": "C/math/0/32",
+      "role": "lesson",
+      "title": "2.3 Σχέσεις μεταξύ τριγωνομετρικών αριθμών μιας γωνίας",
+      "full": true
+    },
+    {
+      "key": "C/math/0/33",
+      "role": "lesson",
+      "title": "2.4 Νόμος των ημιτόνων - Νόμος των συνημιτόνων",
+      "full": false
+    },
+    {
+      "key": "C/math/0/34",
+      "role": "info",
+      "title": "Ευρετήριο όρων - Ονομάτων",
+      "full": false
+    },
+    {
+      "key": "C/math/0/35",
+      "role": "info",
+      "title": "Απαντήσεις-Υποδείξεις των προτεινόμενων ασκήσεων και προβλημάτων",
+      "full": false
+    }
+  ],
+  "sources": [
+    {
+      "key": "A/math/0/7",
+      "title": "Α.1 Ανακεφαλαίωση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA1_6.html",
+      "sourceFile": "A-math-0-7.txt",
+      "sha256": "53332f9b8b3716acc7bb6ace5691404958097434776987104e92752a862bdd49"
+    },
+    {
+      "key": "A/math/0/8",
+      "title": "Α.1 Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA1_7.html",
+      "sourceFile": "A-math-0-8.txt",
+      "sha256": "5ca699cbf9f3dc652aa7fac92ab4ce59a0a2a9504ec0ddf9421d783332f33fb0"
+    },
+    {
+      "key": "A/math/0/16",
+      "title": "Α.2 Ανακεφαλαίωση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA2_7.html",
+      "sourceFile": "A-math-0-16.txt",
+      "sha256": "fc4bea115c7e274bb6b56a9c4489338aa1d6f7db12a0b5e623913d72b8bc68a3"
+    },
+    {
+      "key": "A/math/0/23",
+      "title": "Α3. Ανακεφαλαίωση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA3_6.html",
+      "sourceFile": "A-math-0-23.txt",
+      "sha256": "3f8c6c8a7a96d374fa47061c1858f3bfd07780beed351af6bca30b3abc31e7aa"
+    },
+    {
+      "key": "A/math/0/24",
+      "title": "Α3. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA3_7.html",
+      "sourceFile": "A-math-0-24.txt",
+      "sha256": "84b05be95cdbc81564ae219d700d1544118a1b6f43687f7b812a93b48bc9b720"
+    },
+    {
+      "key": "A/math/0/29",
+      "title": "Α4. Ανακεφαλαίωση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA4_4.html",
+      "sourceFile": "A-math-0-29.txt",
+      "sha256": "f4d51fd650ca0355f9b12283854a7eae12033d9aca814054613c844af1346441"
+    },
+    {
+      "key": "A/math/0/33",
+      "title": "Α5. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA5_3.html",
+      "sourceFile": "A-math-0-33.txt",
+      "sha256": "85e9b52cb0239618fd3aac0c2b7733806b61fd1a9878a599b97b7ec3ec9f5055"
+    },
+    {
+      "key": "A/math/0/41",
+      "title": "Α6. Ανακεφαλαίωση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA6_7.html",
+      "sourceFile": "A-math-0-41.txt",
+      "sha256": "5ca2b8226432e3455e0e9ce49cb2a1ccfd503bc5133de0373961453c5455c709"
+    },
+    {
+      "key": "A/math/0/42",
+      "title": "Α6. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA6_8.html",
+      "sourceFile": "A-math-0-42.txt",
+      "sha256": "5f3717d65960b438489398f13d0582b95cefe6dde576a819f0c823af9407cf14"
+    },
+    {
+      "key": "A/math/0/54",
+      "title": "Α7. Ανακεφαλαίωση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA7_11.html",
+      "sourceFile": "A-math-0-54.txt",
+      "sha256": "8ffccd7b50ddc6853873f6b9c3e2913b3017eb16916d479e622a8ca4113be917"
+    },
+    {
+      "key": "A/math/0/55",
+      "title": "Α7. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexA7_12.html",
+      "sourceFile": "A-math-0-55.txt",
+      "sha256": "b8d4b775b79852a191aaa39cf38f28ff66fcd9fecb73ffa7be5862afaa9c218a"
+    },
+    {
+      "key": "A/math/0/70",
+      "title": "Β1. Ανακεφαλαίωση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexB1_14.html",
+      "sourceFile": "A-math-0-70.txt",
+      "sha256": "b8b402943078af53a04d7c42bb1981c6d177b863247d7db58950913a145b3242"
+    },
+    {
+      "key": "A/math/0/71",
+      "title": "Β1. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexB1_15.html",
+      "sourceFile": "A-math-0-71.txt",
+      "sha256": "7715f173b1841e9d074f9a83407688b58e03d8708bed8bf3ab1e32f0103d3392"
+    },
+    {
+      "key": "A/math/0/84",
+      "title": "Β3. Επαναληπτικές Ερωτήσεις Αυτοαξιολόγησης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2748/Mathimatika_A-Gymnasiou_html-empl/indexB3_5.html",
+      "sourceFile": "A-math-0-84.txt",
+      "sha256": "7cf0113c91ded79c6e56951474164b7e76e7cbd2fe113d4c5a24526afbcd7f6b"
+    },
+    {
+      "key": "B/math/0/4",
+      "title": "Α1.3: Επίλυση Τύπων",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexA1_3.html",
+      "sourceFile": "B-math-0-4.txt",
+      "sha256": "13f28358d71994938e7f73c1e11d1ac464bdcfd10ff5a1612c070be42b39a76b"
+    },
+    {
+      "key": "B/math/0/6",
+      "title": "Α1.5: Ανισώσεις α΄ βαθμού",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexA1_5.html",
+      "sourceFile": "B-math-0-6.txt",
+      "sha256": "7f69cddaf3d06ef7dfa17febe02b9e748aed9fb1588aa0cf6908ca770053df50"
+    },
+    {
+      "key": "B/math/0/7",
+      "title": "Α1: Επανάληψη",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexAepan_1.html",
+      "sourceFile": "B-math-0-7.txt",
+      "sha256": "88b216a77bf882b15dbd6224f000b3f78d7035a7d92e015bfa14127624218d84"
+    },
+    {
+      "key": "B/math/0/12",
+      "title": "Α2: Επανάληψη",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexAepan_2.html",
+      "sourceFile": "B-math-0-12.txt",
+      "sha256": "17f26279bd5a29898d5901be4224e11caf9b182e88bed6097c7e22b1a2ef6273"
+    },
+    {
+      "key": "B/math/0/19",
+      "title": "Α3: Επανάληψη",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexAepan_3.html",
+      "sourceFile": "B-math-0-19.txt",
+      "sha256": "d222bb0569461b29cfa15e71a750fa41a830655cbbe6703375d9b79d6cf0fe9a"
+    },
+    {
+      "key": "B/math/0/23",
+      "title": "Α4.3: Κατανομή συχνοτήτων και σχετικών συχνοτήτων",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexA4_3.html",
+      "sourceFile": "B-math-0-23.txt",
+      "sha256": "3f431fca8608f1c2c168d1cc7350ced5840550cad6e09c2927600894a2186f84"
+    },
+    {
+      "key": "B/math/0/24",
+      "title": "Α4.4: Ομαδοποίηση παρατηρήσεων",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexA4_4.html",
+      "sourceFile": "B-math-0-24.txt",
+      "sha256": "64639aca7b855b489e617e9264912a7a7ff62258f3298cfad3d258054c0b289d"
+    },
+    {
+      "key": "B/math/0/26",
+      "title": "Α4: Επανάληψη",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexAepan_4.html",
+      "sourceFile": "B-math-0-26.txt",
+      "sha256": "2a628b681ca7043ca135298d649402fe1f48a6580ffddeeab87a0d724def26de"
+    },
+    {
+      "key": "B/math/0/32",
+      "title": "Β1: Επανάληψη",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexBepan_1.html",
+      "sourceFile": "B-math-0-32.txt",
+      "sha256": "e10dd955387565b429dcca22299ad4107942de2b9dfb77e71d937c065ce02fe6"
+    },
+    {
+      "key": "B/math/0/36",
+      "title": "Β2.3: Μεταβολές ημιτόνου, συνημιτόνου και εφαπτομένης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB2_3.html",
+      "sourceFile": "B-math-0-36.txt",
+      "sha256": "5b7bb457fb079c80ac6357bdbfc93adbdde234b0354f67935b0909b663393bd4"
+    },
+    {
+      "key": "B/math/0/37",
+      "title": "Β2.4: Οι τριγωνομετρικοί αριθμοί των γωνιών 30°, 45° και 60°",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB2_4.html",
+      "sourceFile": "B-math-0-37.txt",
+      "sha256": "cd0359b8a0ef53f4b7c04f1dfdcf65653858a1bfaee01553f15795eb905886ec"
+    },
+    {
+      "key": "B/math/0/38",
+      "title": "Β2.5: Η έννοια του διανύσματος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB2_5.html",
+      "sourceFile": "B-math-0-38.txt",
+      "sha256": "e74f5b58482c18fd2df0d6f0b4169b464169d348370cbff905c00743239c9274"
+    },
+    {
+      "key": "B/math/0/39",
+      "title": "Β2.6: Άθροισμα και διαφορά διανυσμάτων",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB2_6.html",
+      "sourceFile": "B-math-0-39.txt",
+      "sha256": "49d3ed42232da1a3a5931c1c8efc09a7624d1dd34c912350604e01946ae66256"
+    },
+    {
+      "key": "B/math/0/40",
+      "title": "Β2.7: Ανάλυση διανύσματος σε δύο κάθετες συνιστώσες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB2_7.html",
+      "sourceFile": "B-math-0-40.txt",
+      "sha256": "d584a48090bf0bcaec1cac058be5e850a4cc474223d292790f1abdd13b74d3d1"
+    },
+    {
+      "key": "B/math/0/41",
+      "title": "Β2: Επανάληψη",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexBepan_2.html",
+      "sourceFile": "B-math-0-41.txt",
+      "sha256": "0508250dfd29add5aa72861163745b479feef471d350399769f14546eba2f8ee"
+    },
+    {
+      "key": "B/math/0/46",
+      "title": "Β3.4: Μήκος τόξου",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB3_4.html",
+      "sourceFile": "B-math-0-46.txt",
+      "sha256": "3fc58efea7fcc82b28c2c99741a00d44c12a828598bcf8c31e6cfefacb58253a"
+    },
+    {
+      "key": "B/math/0/48",
+      "title": "Β3.6: Εμβαδόν κυκλικού τομέα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB3_6.html",
+      "sourceFile": "B-math-0-48.txt",
+      "sha256": "727cdf730ad30c6d15334db7937e48c039413719427b4df98d1264ac873d3ad6"
+    },
+    {
+      "key": "B/math/0/49",
+      "title": "Β3: Επανάληψη",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexBepan_3.html",
+      "sourceFile": "B-math-0-49.txt",
+      "sha256": "12233b208ed36bcda552462bf8801e942f47fd308b0d6a61e1bf6a9b074cc15f"
+    },
+    {
+      "key": "B/math/0/51",
+      "title": "Β4.1: Ευθείες και επίπεδα στο χώρο",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB4_1.html",
+      "sourceFile": "B-math-0-51.txt",
+      "sha256": "9501879ab883d33b428dbf8784c60416cfc594d1ea48dd13721b0060b801c319"
+    },
+    {
+      "key": "B/math/0/55",
+      "title": "Β4.5: Ο κώνος και τα στοιχεία του",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB4_5.html",
+      "sourceFile": "B-math-0-55.txt",
+      "sha256": "587a9b8a72de784567361ce7be2b0e10593d2880df3e47943ebb322468294a02"
+    },
+    {
+      "key": "B/math/0/57",
+      "title": "Β4.7: Γεωγραφικές συντεταγμένες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexB4_7.html",
+      "sourceFile": "B-math-0-57.txt",
+      "sha256": "31f1c78b21524f6588ec47c1b0f3c29ce23521b681acb64da141459c8a73e279"
+    },
+    {
+      "key": "B/math/0/58",
+      "title": "Β4: Επανάληψη",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2196/Mathimatika_B-Gymnasiou_html-empl/indexBepan_4.html",
+      "sourceFile": "B-math-0-58.txt",
+      "sha256": "38718fa593c3989eac541844f147454ad1cd8d24adbfc41d10beac445b9edf43"
+    },
+    {
+      "key": "C/math/0/1",
+      "title": "1.1 Πράξεις με πραγματικούς αριθμούς",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA1_1.html",
+      "sourceFile": "C-math-0-1.txt",
+      "sha256": "0e1a17ff003cc463d19716dc3548415cc8750f09fb7951e7a57d5f1972b77c1e"
+    },
+    {
+      "key": "C/math/0/7",
+      "title": "1.7 Διαίρεση πολυωνύμων",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA1_7.html",
+      "sourceFile": "C-math-0-7.txt",
+      "sha256": "7276da3e9ae3f70f4ad97b3dd00207a375b2f404574a45a285b332d97d2f1fb3"
+    },
+    {
+      "key": "C/math/0/11",
+      "title": "2.1 Η εξίσωση αx + β = 0",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA2_1.html",
+      "sourceFile": "C-math-0-11.txt",
+      "sha256": "5cbf90ffb677f219389bc90666b8f4ac714e0dac4a7230f3c69131ebc1770746"
+    },
+    {
+      "key": "C/math/0/14",
+      "title": "2.4 Κλασματικές εξισώσεις",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA2_4.html",
+      "sourceFile": "C-math-0-14.txt",
+      "sha256": "8970336cc46de11dbccdeb25de4f9cc5fdb3c05783c1b5198d47e10f5a4d3900"
+    },
+    {
+      "key": "C/math/0/19",
+      "title": "4.1 Η συνάρτηση y = αx2 με α ≠ 0",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA4_1.html",
+      "sourceFile": "C-math-0-19.txt",
+      "sha256": "90af8fbd9580d75f351c01d5f1b5c89f673d4d75ea2c79ddcd96e9fcfb63da4d"
+    },
+    {
+      "key": "C/math/0/20",
+      "title": "4.2 H συνάρτηση y = αx 2 + βx + γ με α ≠ 0",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexA4_2.html",
+      "sourceFile": "C-math-0-20.txt",
+      "sha256": "65156e653430ef73cefe6dff15aa86e3fb1c2e9d2d1a15762b3b5ff5cc0a1510"
+    },
+    {
+      "key": "C/math/0/27",
+      "title": "1.4 Ομοιοθεσία",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexB1_4.html",
+      "sourceFile": "C-math-0-27.txt",
+      "sha256": "6f0e96546508001e058f8532729efbf124f8c053c365e94d2d7ce7fd685e5577"
+    },
+    {
+      "key": "C/math/0/29",
+      "title": "1.6 Λόγος εμβαδών ομοίων σχημάτων",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexB1_6.html",
+      "sourceFile": "C-math-0-29.txt",
+      "sha256": "301ef42000cbcae5603b504a0805fbc2f781f6bcb87e90e8df516b506e94d28e"
+    },
+    {
+      "key": "C/math/0/33",
+      "title": "2.4 Νόμος των ημιτόνων - Νόμος των συνημιτόνων",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2212/Mathimatika_G-Gymnasiou_html-empl/indexB2_4.html",
+      "sourceFile": "C-math-0-33.txt",
+      "sha256": "3a70443ac6684f8286738f320891fff22abde61ae5863833bdfb722cf657fdb5"
+    }
+  ],
+  "protocol": "Independent original explanations, examples, numerical questions and worked solutions. Official books checked for scope and mathematical rules; no copied illustrations or exercise statements.",
+  "originalityScreen": {
+    "method": "Normalized exact 12-word sequences across new authored prose compared with corresponding extracted official chapter text",
+    "matches": [],
+    "limitation": "A prose screening tool; not legal clearance or a complete test for close paraphrase or content held in images."
+  },
+  "counts": {
+    "cards": 288,
+    "vocab": 241,
+    "quiz": 467,
+    "worked": 228
+  },
+  "independentReview": {
+    "A": "14 revision units; 137 independently checked correct answers plus conceptual review.",
+    "B": "Algebra, inequalities, frequency/grouping, vector orientation, trig domains, units and geometry assumptions checked; revision calculations separately reviewed.",
+    "C": "All nine units independently reviewed; roots/rationalization, interval extrema and lambda=1 homothety exception added in response to review."
+  },
+  "replacedDrafts": [
+    {
+      "version": "Diabasma-b",
+      "file": "official-lessons-c-math-real-numbers.json",
+      "key": "C/math/0/1",
+      "status": "draft",
+      "entries": 1
+    },
+    {
+      "version": "Diabasma-public",
+      "file": "official-lessons-c-math-real-numbers.json",
+      "key": "C/math/0/1",
+      "status": "draft",
+      "entries": 1
+    }
+  ],
+  "titleCorrections": [
+    {
+      "key": "C/math/0/19",
+      "title": "4.1 Η συνάρτηση y = αx² με α ≠ 0"
+    },
+    {
+      "key": "C/math/0/20",
+      "title": "4.2 Η συνάρτηση y = αx² + βx + γ με α ≠ 0"
+    }
+  ]
+}

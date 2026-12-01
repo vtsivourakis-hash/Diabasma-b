@@ -83,4 +83,4 @@ async function main() {
   console.log(`Imported ${grades.length} grades, ${grades.reduce((n,g)=>n+g.subjects.length,0)} subject entries, ${books.length} books/resources, ${books.reduce((n,b)=>n+b.sections.length,0)} section links.`);
 }
 if (require.main === module) main().catch(e=>{console.error(e);process.exitCode=1;});
-module.exports = {parseContents};
+module.exports = {parseContents, apiUrl};

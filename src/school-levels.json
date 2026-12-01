@@ -1,0 +1,15 @@
+{
+  "levels": [
+    {"id":"gymnasium", "label":"Γυμνάσιο", "grades":["A","B","C"]},
+    {"id":"gel", "label":"Γενικό Λύκειο (ΓΕΛ)", "grades":["GEL-A","GEL-B","GEL-C"]},
+    {"id":"epal", "label":"Επαγγελματικό Λύκειο (ΕΠΑΛ)", "grades":["EPAL-A","EPAL-B","EPAL-C"]}
+  ],
+  "grades": [
+    {"id":"GEL-A", "label":"Α΄ ΓΕΛ", "level":"gel", "status":"preparing", "subjects":[]},
+    {"id":"GEL-B", "label":"Β΄ ΓΕΛ", "level":"gel", "status":"preparing", "subjects":[]},
+    {"id":"GEL-C", "label":"Γ΄ ΓΕΛ", "level":"gel", "status":"preparing", "subjects":[]},
+    {"id":"EPAL-A", "label":"Α΄ ΕΠΑΛ", "level":"epal", "status":"preparing", "subjects":[]},
+    {"id":"EPAL-B", "label":"Β΄ ΕΠΑΛ", "level":"epal", "status":"preparing", "subjects":[]},
+    {"id":"EPAL-C", "label":"Γ΄ ΕΠΑΛ", "level":"epal", "status":"preparing", "subjects":[]}
+  ]
+}

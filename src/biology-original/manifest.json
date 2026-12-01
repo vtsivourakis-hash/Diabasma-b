@@ -1,0 +1,868 @@
+{
+  "authoredCanonical": 44,
+  "newRoutes": 83,
+  "mappings": [
+    {
+      "key": "A/biology/0/1",
+      "canonical": "A/biology/0/1",
+      "title": "1.1 Τα χαρακτηριστικά των οργανισμών",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_1.html"
+    },
+    {
+      "key": "A/biology/0/2",
+      "canonical": "A/biology/0/2",
+      "title": "1.2 Κύτταρο: η μονάδα της ζωής",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_2.html"
+    },
+    {
+      "key": "A/biology/0/3",
+      "canonical": "A/biology/0/3",
+      "title": "1.3 Η οργάνωση των πολυκύτταρων οργανισμών",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_3.html"
+    },
+    {
+      "key": "A/biology/0/4",
+      "canonical": "A/biology/0/4",
+      "title": "1.4 Αλληλεπιδράσεις και προσαρμογές",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_4.html"
+    },
+    {
+      "key": "A/biology/0/5",
+      "canonical": "A/biology/0/5",
+      "title": "2.1 Η παραγωγή θρεπτικών ουσιών στα φυτά – Η φωτοσύνθεση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_1.html"
+    },
+    {
+      "key": "A/biology/0/6",
+      "canonical": "A/biology/0/6",
+      "title": "2.2 Η πρόσληψη ουσιών και η πέψη στους μονοκύτταρους οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_2.html"
+    },
+    {
+      "key": "A/biology/0/7",
+      "canonical": "A/biology/0/7",
+      "title": "2.3 Η πρόσληψη ουσιών και η πέψη στους ζωικούς οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_3.html"
+    },
+    {
+      "key": "A/biology/0/8",
+      "canonical": "A/biology/0/8",
+      "title": "2.4 Η πρόσληψη ουσιών και η πέψη στον άνθρωπο",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_4.html"
+    },
+    {
+      "key": "A/biology/0/9",
+      "canonical": "A/biology/0/9",
+      "title": "3.1 Η μεταφορά και η αποβολή ουσιών στους μονοκύτταρους οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_1.html"
+    },
+    {
+      "key": "A/biology/0/10",
+      "canonical": "A/biology/0/10",
+      "title": "3.2 Η μεταφορά και η αποβολή ουσιών στα φυτά",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_2.html"
+    },
+    {
+      "key": "A/biology/0/11",
+      "canonical": "A/biology/0/11",
+      "title": "3.3 Η μεταφορά και η αποβολή ουσιών στους ζωικούς οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_3.html"
+    },
+    {
+      "key": "A/biology/0/12",
+      "canonical": "A/biology/0/12",
+      "title": "3.4 Η μεταφορά και η αποβολή ουσιών στον άνθρωπο",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_4.html"
+    },
+    {
+      "key": "A/biology/0/13",
+      "canonical": "A/biology/0/13",
+      "title": "4.1 Η αναπνοή στους μονοκύτταρους οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_1.html"
+    },
+    {
+      "key": "A/biology/0/14",
+      "canonical": "A/biology/0/14",
+      "title": "4.2 Η αναπνοή στα φυτά",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_2.html"
+    },
+    {
+      "key": "A/biology/0/15",
+      "canonical": "A/biology/0/15",
+      "title": "4.3 Η αναπνοή στους ζωικούς οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_3.html"
+    },
+    {
+      "key": "A/biology/0/16",
+      "canonical": "A/biology/0/16",
+      "title": "4.4.Η αναπνοή στον άνθρωπο",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_4.html"
+    },
+    {
+      "key": "A/biology/0/25",
+      "canonical": "A/biology/0/25",
+      "title": "7.1 Η ερεθιστικότητα στους μονοκύτταρους οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_1.html"
+    },
+    {
+      "key": "A/biology/0/26",
+      "canonical": "A/biology/0/26",
+      "title": "7.2 Η ερεθιστικότητα στα φυτά",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_2.html"
+    },
+    {
+      "key": "A/biology/0/27",
+      "canonical": "A/biology/0/27",
+      "title": "7.3 Η ερεθιστικότητα στους ζωικούς οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_3.html"
+    },
+    {
+      "key": "A/biology/0/28",
+      "canonical": "A/biology/0/28",
+      "title": "7.4 Το νευρικό σύστημα του ανθρώπου",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_4.html"
+    },
+    {
+      "key": "B/biology/0/1",
+      "canonical": "B/biology/0/1",
+      "title": "1.1 Τα μόρια της ζωής",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index1_1.html"
+    },
+    {
+      "key": "B/biology/0/3",
+      "canonical": "B/biology/0/3",
+      "title": "1.3 Τα επίπεδα οργάνωσης της ζωής",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index1_3.html"
+    },
+    {
+      "key": "B/biology/0/4",
+      "canonical": "B/biology/0/4",
+      "title": "2.1 Ισορροπία στα βιολογικά συστήματα",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_1.html"
+    },
+    {
+      "key": "B/biology/0/5",
+      "canonical": "B/biology/0/5",
+      "title": "2.2 Οργάνωση και λειτουργίες του οικοσυστήματος – Ο ρόλος της ενέργειας",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_2.html"
+    },
+    {
+      "key": "B/biology/0/6",
+      "canonical": "B/biology/0/6",
+      "title": "2.3 Η ανακύκλωση της ύλης σε ένα οικοσύστημα",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_3.html"
+    },
+    {
+      "key": "B/biology/0/7",
+      "canonical": "B/biology/0/7",
+      "title": "2.4 Παρεμβάσεις του ανθρώπου στο περιβάλλον",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_4.html"
+    },
+    {
+      "key": "B/biology/0/8",
+      "canonical": "B/biology/0/8",
+      "title": "3.1 Άνθρωπος και ενέργεια",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index3_1.html"
+    },
+    {
+      "key": "B/biology/0/9",
+      "canonical": "B/biology/0/9",
+      "title": "3.2 Ένζυμα και μεταβολισμός",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index3_2.html"
+    },
+    {
+      "key": "B/biology/0/14",
+      "canonical": "B/biology/0/14",
+      "title": "5.1 Το γενετικό υλικό οργανώνεται σε χρωμοσώματα",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_1.html"
+    },
+    {
+      "key": "B/biology/0/15",
+      "canonical": "B/biology/0/15",
+      "title": "5.2 Η ροή της γενετικής πληροφορίας",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_2.html"
+    },
+    {
+      "key": "B/biology/0/16",
+      "canonical": "B/biology/0/16",
+      "title": "5.3 Αλληλόμορφα",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_3.html"
+    },
+    {
+      "key": "B/biology/0/17",
+      "canonical": "B/biology/0/17",
+      "title": "5.4 Κυτταρική διαίρεση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_4.html"
+    },
+    {
+      "key": "B/biology/0/18",
+      "canonical": "B/biology/0/18",
+      "title": "5.5 Κληρονομικότητα",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_5.html"
+    },
+    {
+      "key": "B/biology/0/19",
+      "canonical": "B/biology/0/19",
+      "title": "5.6 Μεταλλάξεις",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_6.html"
+    },
+    {
+      "key": "B/biology/0/20",
+      "canonical": "B/biology/0/20",
+      "title": "6.1 Εφαρμογές της βιοτεχνολογίας",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index6_1.html"
+    },
+    {
+      "key": "B/biology/0/21",
+      "canonical": "B/biology/0/21",
+      "title": "6.2 Γενετική μηχανική και βιοτεχνολογία",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index6_2.html"
+    },
+    {
+      "key": "B/biology/0/22",
+      "canonical": "B/biology/0/22",
+      "title": "6.3 Προβληματισμοί από την αξιοποίηση των επιτευγμάτων της γενετικής–Βιοηθική",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index6_3.html"
+    },
+    {
+      "key": "B/biology/0/23",
+      "canonical": "B/biology/0/23",
+      "title": "7.1 Η εξέλιξη και οι «μαρτυρίες» της",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index7_1.html"
+    },
+    {
+      "key": "B/biology/0/24",
+      "canonical": "B/biology/0/24",
+      "title": "7.2 Η εξέλιξη του ανθρώπου",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index7_2.html"
+    },
+    {
+      "key": "B/biology/1/1",
+      "canonical": "A/biology/0/1",
+      "title": "1.1 Τα χαρακτηριστικά των οργανισμών",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_1.html"
+    },
+    {
+      "key": "B/biology/1/2",
+      "canonical": "A/biology/0/2",
+      "title": "1.2 Κύτταρο: η μονάδα της ζωής",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_2.html"
+    },
+    {
+      "key": "B/biology/1/3",
+      "canonical": "A/biology/0/3",
+      "title": "1.3 Η οργάνωση των πολυκύτταρων οργανισμών",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_3.html"
+    },
+    {
+      "key": "B/biology/1/4",
+      "canonical": "A/biology/0/4",
+      "title": "1.4 Αλληλεπιδράσεις και προσαρμογές",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_4.html"
+    },
+    {
+      "key": "B/biology/1/5",
+      "canonical": "A/biology/0/5",
+      "title": "2.1 Η παραγωγή θρεπτικών ουσιών στα φυτά – Η φωτοσύνθεση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_1.html"
+    },
+    {
+      "key": "B/biology/1/6",
+      "canonical": "A/biology/0/6",
+      "title": "2.2 Η πρόσληψη ουσιών και η πέψη στους μονοκύτταρους οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_2.html"
+    },
+    {
+      "key": "B/biology/1/7",
+      "canonical": "A/biology/0/7",
+      "title": "2.3 Η πρόσληψη ουσιών και η πέψη στους ζωικούς οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_3.html"
+    },
+    {
+      "key": "B/biology/1/8",
+      "canonical": "A/biology/0/8",
+      "title": "2.4 Η πρόσληψη ουσιών και η πέψη στον άνθρωπο",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_4.html"
+    },
+    {
+      "key": "B/biology/1/9",
+      "canonical": "A/biology/0/9",
+      "title": "3.1 Η μεταφορά και η αποβολή ουσιών στους μονοκύτταρους οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_1.html"
+    },
+    {
+      "key": "B/biology/1/10",
+      "canonical": "A/biology/0/10",
+      "title": "3.2 Η μεταφορά και η αποβολή ουσιών στα φυτά",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_2.html"
+    },
+    {
+      "key": "B/biology/1/11",
+      "canonical": "A/biology/0/11",
+      "title": "3.3 Η μεταφορά και η αποβολή ουσιών στους ζωικούς οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_3.html"
+    },
+    {
+      "key": "B/biology/1/12",
+      "canonical": "A/biology/0/12",
+      "title": "3.4 Η μεταφορά και η αποβολή ουσιών στον άνθρωπο",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_4.html"
+    },
+    {
+      "key": "B/biology/1/13",
+      "canonical": "A/biology/0/13",
+      "title": "4.1 Η αναπνοή στους μονοκύτταρους οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_1.html"
+    },
+    {
+      "key": "B/biology/1/14",
+      "canonical": "A/biology/0/14",
+      "title": "4.2 Η αναπνοή στα φυτά",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_2.html"
+    },
+    {
+      "key": "B/biology/1/15",
+      "canonical": "A/biology/0/15",
+      "title": "4.3 Η αναπνοή στους ζωικούς οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_3.html"
+    },
+    {
+      "key": "B/biology/1/16",
+      "canonical": "A/biology/0/16",
+      "title": "4.4.Η αναπνοή στον άνθρωπο",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_4.html"
+    },
+    {
+      "key": "B/biology/1/25",
+      "canonical": "A/biology/0/25",
+      "title": "7.1 Η ερεθιστικότητα στους μονοκύτταρους οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_1.html"
+    },
+    {
+      "key": "B/biology/1/26",
+      "canonical": "A/biology/0/26",
+      "title": "7.2 Η ερεθιστικότητα στα φυτά",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_2.html"
+    },
+    {
+      "key": "B/biology/1/27",
+      "canonical": "A/biology/0/27",
+      "title": "7.3 Η ερεθιστικότητα στους ζωικούς οργανισμούς",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_3.html"
+    },
+    {
+      "key": "B/biology/1/28",
+      "canonical": "A/biology/0/28",
+      "title": "7.4 Το νευρικό σύστημα του ανθρώπου",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_4.html"
+    },
+    {
+      "key": "C/biology/0/1",
+      "canonical": "B/biology/0/1",
+      "title": "1.1 Τα μόρια της ζωής",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index1_1.html"
+    },
+    {
+      "key": "C/biology/0/2",
+      "canonical": "C/biology/0/2",
+      "title": "1.2 Κύτταρο: η μονάδα της ζωής",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index1_2.html"
+    },
+    {
+      "key": "C/biology/0/3",
+      "canonical": "B/biology/0/3",
+      "title": "1.3 Τα επίπεδα οργάνωσης της ζωής",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index1_3.html"
+    },
+    {
+      "key": "C/biology/0/4",
+      "canonical": "B/biology/0/4",
+      "title": "2.1 Ισορροπία στα βιολογικά συστήματα",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_1.html"
+    },
+    {
+      "key": "C/biology/0/5",
+      "canonical": "B/biology/0/5",
+      "title": "2.2 Οργάνωση και λειτουργίες του οικοσυστήματος – Ο ρόλος της ενέργειας",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_2.html"
+    },
+    {
+      "key": "C/biology/0/6",
+      "canonical": "B/biology/0/6",
+      "title": "2.3 Η ανακύκλωση της ύλης σε ένα οικοσύστημα",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_3.html"
+    },
+    {
+      "key": "C/biology/0/7",
+      "canonical": "B/biology/0/7",
+      "title": "2.4 Παρεμβάσεις του ανθρώπου στο περιβάλλον",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_4.html"
+    },
+    {
+      "key": "C/biology/0/8",
+      "canonical": "B/biology/0/8",
+      "title": "3.1 Άνθρωπος και ενέργεια",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index3_1.html"
+    },
+    {
+      "key": "C/biology/0/9",
+      "canonical": "B/biology/0/9",
+      "title": "3.2 Ένζυμα και μεταβολισμός",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index3_2.html"
+    },
+    {
+      "key": "C/biology/0/10",
+      "canonical": "C/biology/0/10",
+      "title": "4.1 Ομοιόσταση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index4_1.html"
+    },
+    {
+      "key": "C/biology/0/11",
+      "canonical": "C/biology/0/11",
+      "title": "4.2 Ασθένειες",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index4_2.html"
+    },
+    {
+      "key": "C/biology/0/12",
+      "canonical": "C/biology/0/12",
+      "title": "4.3 Αμυντικοί μηχανισμοί του ανθρώπινου οργανισμού",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index4_3.html"
+    },
+    {
+      "key": "C/biology/0/13",
+      "canonical": "C/biology/0/13",
+      "title": "4.4 Τρόπος ζωής και ασθένειες",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index4_4.html"
+    },
+    {
+      "key": "C/biology/0/14",
+      "canonical": "B/biology/0/14",
+      "title": "5.1 Το γενετικό υλικό οργανώνεται σε χρωμοσώματα",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_1.html"
+    },
+    {
+      "key": "C/biology/0/15",
+      "canonical": "B/biology/0/15",
+      "title": "5.2 Η ροή της γενετικής πληροφορίας",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_2.html"
+    },
+    {
+      "key": "C/biology/0/16",
+      "canonical": "B/biology/0/16",
+      "title": "5.3 Αλληλόμορφα",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_3.html"
+    },
+    {
+      "key": "C/biology/0/17",
+      "canonical": "B/biology/0/17",
+      "title": "5.4 Κυτταρική διαίρεση",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_4.html"
+    },
+    {
+      "key": "C/biology/0/18",
+      "canonical": "B/biology/0/18",
+      "title": "5.5 Κληρονομικότητα",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_5.html"
+    },
+    {
+      "key": "C/biology/0/19",
+      "canonical": "B/biology/0/19",
+      "title": "5.6 Μεταλλάξεις",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_6.html"
+    },
+    {
+      "key": "C/biology/0/20",
+      "canonical": "B/biology/0/20",
+      "title": "6.1 Εφαρμογές της βιοτεχνολογίας",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index6_1.html"
+    },
+    {
+      "key": "C/biology/0/21",
+      "canonical": "B/biology/0/21",
+      "title": "6.2 Γενετική μηχανική και βιοτεχνολογία",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index6_2.html"
+    },
+    {
+      "key": "C/biology/0/22",
+      "canonical": "B/biology/0/22",
+      "title": "6.3 Προβληματισμοί από την αξιοποίηση των επιτευγμάτων της γενετικής–Βιοηθική",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index6_3.html"
+    },
+    {
+      "key": "C/biology/0/23",
+      "canonical": "B/biology/0/23",
+      "title": "7.1 H εξέλιξη και οι «μαρτυρίες» της",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index7_1.html"
+    },
+    {
+      "key": "C/biology/0/24",
+      "canonical": "B/biology/0/24",
+      "title": "7.2 H εξέλιξη του ανθρώπου",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index7_2.html"
+    }
+  ],
+  "sources": [
+    {
+      "key": "A/biology/0/1",
+      "title": "1.1 Τα χαρακτηριστικά των οργανισμών",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_1.html",
+      "sourceFile": "A-biology-0-1.txt",
+      "sha256": "3235172c690a63c4320213acb9452965217751f70f1fa704523e009abe9a8f8f"
+    },
+    {
+      "key": "A/biology/0/2",
+      "title": "1.2 Κύτταρο: η μονάδα της ζωής",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_2.html",
+      "sourceFile": "A-biology-0-2.txt",
+      "sha256": "b83b9004730f3bc187e628c10d4e0df4d6e599b89f99a7017516b80b15036aa0"
+    },
+    {
+      "key": "A/biology/0/3",
+      "title": "1.3 Η οργάνωση των πολυκύτταρων οργανισμών",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_3.html",
+      "sourceFile": "A-biology-0-3.txt",
+      "sha256": "798c82702a3a2fd5204704cecca549557604cd95e1c878e0379c0728a24d5eeb"
+    },
+    {
+      "key": "A/biology/0/4",
+      "title": "1.4 Αλληλεπιδράσεις και προσαρμογές",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index1_4.html",
+      "sourceFile": "A-biology-0-4.txt",
+      "sha256": "671c7501a771159fb5384df5abe1bccef9fb8dd924ed0c0e5c92a44ee9983c3a"
+    },
+    {
+      "key": "A/biology/0/5",
+      "title": "2.1 Η παραγωγή θρεπτικών ουσιών στα φυτά – Η φωτοσύνθεση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_1.html",
+      "sourceFile": "A-biology-0-5.txt",
+      "sha256": "8af1964c3a19a5e3e2f1aa828fdae2b9cf1990aadb7e07b0cb095805c7ed06ab"
+    },
+    {
+      "key": "A/biology/0/6",
+      "title": "2.2 Η πρόσληψη ουσιών και η πέψη στους μονοκύτταρους οργανισμούς",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_2.html",
+      "sourceFile": "A-biology-0-6.txt",
+      "sha256": "a1aa0c3cd96fd707c13c547047b04e261d3a93f21c05b1903a48fbc1610139fa"
+    },
+    {
+      "key": "A/biology/0/7",
+      "title": "2.3 Η πρόσληψη ουσιών και η πέψη στους ζωικούς οργανισμούς",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_3.html",
+      "sourceFile": "A-biology-0-7.txt",
+      "sha256": "bd41bb8c67f3cc6fc8fe8048fac2774fd4cedfc3602a7546df0741f40d6986b6"
+    },
+    {
+      "key": "A/biology/0/8",
+      "title": "2.4 Η πρόσληψη ουσιών και η πέψη στον άνθρωπο",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index2_4.html",
+      "sourceFile": "A-biology-0-8.txt",
+      "sha256": "6b973873b6d63f62344d4deb8663111f97d24482155fb0381b03dc3722af8a85"
+    },
+    {
+      "key": "A/biology/0/9",
+      "title": "3.1 Η μεταφορά και η αποβολή ουσιών στους μονοκύτταρους οργανισμούς",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_1.html",
+      "sourceFile": "A-biology-0-9.txt",
+      "sha256": "f02115727aece419cf52c5f8515109df9b06a43459a51e3e31b74b4141fcf612"
+    },
+    {
+      "key": "A/biology/0/10",
+      "title": "3.2 Η μεταφορά και η αποβολή ουσιών στα φυτά",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_2.html",
+      "sourceFile": "A-biology-0-10.txt",
+      "sha256": "c84e6af15b6f436615d69761386ce31e05072d66fb7404c3e3bc9753b4f84c9e"
+    },
+    {
+      "key": "A/biology/0/11",
+      "title": "3.3 Η μεταφορά και η αποβολή ουσιών στους ζωικούς οργανισμούς",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_3.html",
+      "sourceFile": "A-biology-0-11.txt",
+      "sha256": "1f48da7ff49fd078d59f1694df4b7bb225a944263ca256b34e1ff48afe1ed0a3"
+    },
+    {
+      "key": "A/biology/0/12",
+      "title": "3.4 Η μεταφορά και η αποβολή ουσιών στον άνθρωπο",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index3_4.html",
+      "sourceFile": "A-biology-0-12.txt",
+      "sha256": "edbcefb8b7dd090acd986370a2064c34d678774acde38f277140d47550f5bc32"
+    },
+    {
+      "key": "A/biology/0/13",
+      "title": "4.1 Η αναπνοή στους μονοκύτταρους οργανισμούς",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_1.html",
+      "sourceFile": "A-biology-0-13.txt",
+      "sha256": "de34877843e77c5fcbded181c7f6b3987226e05eccee63a9f4290801980335f3"
+    },
+    {
+      "key": "A/biology/0/14",
+      "title": "4.2 Η αναπνοή στα φυτά",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_2.html",
+      "sourceFile": "A-biology-0-14.txt",
+      "sha256": "03eccf43e669b1b695c61f5cd013d89f55937d796a489f63604549f57e46179f"
+    },
+    {
+      "key": "A/biology/0/15",
+      "title": "4.3 Η αναπνοή στους ζωικούς οργανισμούς",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_3.html",
+      "sourceFile": "A-biology-0-15.txt",
+      "sha256": "7a01abae5def1a20d03db302c0cc7658521dd2500ef24b53c030b0052958d70a"
+    },
+    {
+      "key": "A/biology/0/16",
+      "title": "4.4.Η αναπνοή στον άνθρωπο",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index4_4.html",
+      "sourceFile": "A-biology-0-16.txt",
+      "sha256": "fcd8db548342ad2a862808a6df8077a6892a58d7638cac9a490f2f41a455367d"
+    },
+    {
+      "key": "A/biology/0/25",
+      "title": "7.1 Η ερεθιστικότητα στους μονοκύτταρους οργανισμούς",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_1.html",
+      "sourceFile": "A-biology-0-25.txt",
+      "sha256": "3330910005dfea89b7da7378a544ff0641d4333d49002463f4cd6bb9a63d5ba4"
+    },
+    {
+      "key": "A/biology/0/26",
+      "title": "7.2 Η ερεθιστικότητα στα φυτά",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_2.html",
+      "sourceFile": "A-biology-0-26.txt",
+      "sha256": "3a60c14a0a5e23bcb58b79f4813d8424b2cd1ec7bcad3157d76a0d7b2d1abc59"
+    },
+    {
+      "key": "A/biology/0/27",
+      "title": "7.3 Η ερεθιστικότητα στους ζωικούς οργανισμούς",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_3.html",
+      "sourceFile": "A-biology-0-27.txt",
+      "sha256": "0bc5668f9b0244ca08ce1cf293ca13dd3a5c62606fd83343f983a115b6370383"
+    },
+    {
+      "key": "A/biology/0/28",
+      "title": "7.4 Το νευρικό σύστημα του ανθρώπου",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2250/Biologia_A-Gymnasiou_html-empl/index7_4.html",
+      "sourceFile": "A-biology-0-28.txt",
+      "sha256": "6b76688c2c65a4c664bd87f9227203244e7ff4edfca555238d7ec456b4d892a7"
+    },
+    {
+      "key": "B/biology/0/1",
+      "title": "1.1 Τα μόρια της ζωής",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index1_1.html",
+      "sourceFile": "B-biology-0-1.txt",
+      "sha256": "56d89ed495d8e65f657d37f1252461f57f767720f0e727f5eff0f04a993e5396"
+    },
+    {
+      "key": "B/biology/0/3",
+      "title": "1.3 Τα επίπεδα οργάνωσης της ζωής",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index1_3.html",
+      "sourceFile": "B-biology-0-3.txt",
+      "sha256": "a758471b239908a14e3d97e0337f27ca22aa80461eb594bd8fe8baf2cf7f6325"
+    },
+    {
+      "key": "B/biology/0/4",
+      "title": "2.1 Ισορροπία στα βιολογικά συστήματα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_1.html",
+      "sourceFile": "B-biology-0-4.txt",
+      "sha256": "e970edf005c57f32f6af602f36a30756ba5802fe24f91e53c825595a6361ec41"
+    },
+    {
+      "key": "B/biology/0/5",
+      "title": "2.2 Οργάνωση και λειτουργίες του οικοσυστήματος – Ο ρόλος της ενέργειας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_2.html",
+      "sourceFile": "B-biology-0-5.txt",
+      "sha256": "0732c492f6fc57cec99d837b896b2ca3962da837209617abe2deb62afc3dbfa8"
+    },
+    {
+      "key": "B/biology/0/6",
+      "title": "2.3 Η ανακύκλωση της ύλης σε ένα οικοσύστημα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_3.html",
+      "sourceFile": "B-biology-0-6.txt",
+      "sha256": "aecf5ec6b7bd5c9db2c4b3138814c2a160a1d5a9713563a1011c67b0ba711c2f"
+    },
+    {
+      "key": "B/biology/0/7",
+      "title": "2.4 Παρεμβάσεις του ανθρώπου στο περιβάλλον",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index2_4.html",
+      "sourceFile": "B-biology-0-7.txt",
+      "sha256": "9896fbf23ac6660c8d05e3666d2e9b08965489e1a63ccf17f08f27098b1a413f"
+    },
+    {
+      "key": "B/biology/0/8",
+      "title": "3.1 Άνθρωπος και ενέργεια",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index3_1.html",
+      "sourceFile": "B-biology-0-8.txt",
+      "sha256": "74e64cc0cc406a54c9572cc1b1b9497f330050b9fdba4e742dbcb4cd4fb59df3"
+    },
+    {
+      "key": "B/biology/0/9",
+      "title": "3.2 Ένζυμα και μεταβολισμός",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index3_2.html",
+      "sourceFile": "B-biology-0-9.txt",
+      "sha256": "bcaff3de384f5b67d3e99e3dfba8c74d4be0a8ebf99c058065a7a894fd0c5037"
+    },
+    {
+      "key": "B/biology/0/14",
+      "title": "5.1 Το γενετικό υλικό οργανώνεται σε χρωμοσώματα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_1.html",
+      "sourceFile": "B-biology-0-14.txt",
+      "sha256": "4392dc3b5a6398397d25dd94668c2aca2d1da7fa4701817a612753826528a177"
+    },
+    {
+      "key": "B/biology/0/15",
+      "title": "5.2 Η ροή της γενετικής πληροφορίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_2.html",
+      "sourceFile": "B-biology-0-15.txt",
+      "sha256": "18b09fc5e102d7fc24706b2966ef56b322ca6d432692b8730f160bdd74ca7e89"
+    },
+    {
+      "key": "B/biology/0/16",
+      "title": "5.3 Αλληλόμορφα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_3.html",
+      "sourceFile": "B-biology-0-16.txt",
+      "sha256": "549358f4ec180d17530a20760a7b2373b9677e1ce33423baf0cfe840e494081d"
+    },
+    {
+      "key": "B/biology/0/17",
+      "title": "5.4 Κυτταρική διαίρεση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_4.html",
+      "sourceFile": "B-biology-0-17.txt",
+      "sha256": "8bf548e43a080abca40ceec8ccd43512c5a34c39c760595896e7963118d75204"
+    },
+    {
+      "key": "B/biology/0/18",
+      "title": "5.5 Κληρονομικότητα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_5.html",
+      "sourceFile": "B-biology-0-18.txt",
+      "sha256": "a849ed65c5c21191d6891dae8b1b370d606e6dabe5c6a514d94588a932f15877"
+    },
+    {
+      "key": "B/biology/0/19",
+      "title": "5.6 Μεταλλάξεις",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index5_6.html",
+      "sourceFile": "B-biology-0-19.txt",
+      "sha256": "accd232ddb5471fedfffdb3bfd870ad9b765aa6ba484c23265b7025fa084290a"
+    },
+    {
+      "key": "B/biology/0/20",
+      "title": "6.1 Εφαρμογές της βιοτεχνολογίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index6_1.html",
+      "sourceFile": "B-biology-0-20.txt",
+      "sha256": "5ca7253a13a9e8f03978858472eb9693c3158499256368d5eb7fe8766c5bec3e"
+    },
+    {
+      "key": "B/biology/0/21",
+      "title": "6.2 Γενετική μηχανική και βιοτεχνολογία",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index6_2.html",
+      "sourceFile": "B-biology-0-21.txt",
+      "sha256": "5460c42224f6d6b08dd829c2b4107e84a1290cba1be383eea6bf5061b1255fec"
+    },
+    {
+      "key": "B/biology/0/22",
+      "title": "6.3 Προβληματισμοί από την αξιοποίηση των επιτευγμάτων της γενετικής–Βιοηθική",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index6_3.html",
+      "sourceFile": "B-biology-0-22.txt",
+      "sha256": "04124206f611c3f7abc3390039d7ffa784aaba43392f1e6ac44c989043b64afc"
+    },
+    {
+      "key": "B/biology/0/23",
+      "title": "7.1 Η εξέλιξη και οι «μαρτυρίες» της",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index7_1.html",
+      "sourceFile": "B-biology-0-23.txt",
+      "sha256": "24ce261efbd81ac606ae6b5d61324d60048a2b84e99f155e3f565622f9227e66"
+    },
+    {
+      "key": "B/biology/0/24",
+      "title": "7.2 Η εξέλιξη του ανθρώπου",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index7_2.html",
+      "sourceFile": "B-biology-0-24.txt",
+      "sha256": "354659f1724994d97f06e148fa68425e421a038c85925b427478070628a546f9"
+    },
+    {
+      "key": "C/biology/0/2",
+      "title": "1.2 Κύτταρο: η μονάδα της ζωής",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index1_2.html",
+      "sourceFile": "C-biology-0-2.txt",
+      "sha256": "22c32bff3a226ad08ae1beedb82705b856e0dcc8cc977be44f0b1e5097dd7956"
+    },
+    {
+      "key": "C/biology/0/10",
+      "title": "4.1 Ομοιόσταση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index4_1.html",
+      "sourceFile": "C-biology-0-10.txt",
+      "sha256": "64408c6557ee2b300c4e59e9caffe08a93978b0752315eb6e20f90bb8f89a1b0"
+    },
+    {
+      "key": "C/biology/0/11",
+      "title": "4.2 Ασθένειες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index4_2.html",
+      "sourceFile": "C-biology-0-11.txt",
+      "sha256": "fbf0d835e39c92f40e72dcb92173f9137aefa3c76a3a4f26be91bd7b41d288bf"
+    },
+    {
+      "key": "C/biology/0/12",
+      "title": "4.3 Αμυντικοί μηχανισμοί του ανθρώπινου οργανισμού",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index4_3.html",
+      "sourceFile": "C-biology-0-12.txt",
+      "sha256": "81fee8a294eef6240cae3c662f96ec5b47902e7417357de23a5ffbecece09e02"
+    },
+    {
+      "key": "C/biology/0/13",
+      "title": "4.4 Τρόπος ζωής και ασθένειες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2210/Biologia_B-G-Gymnasiou_html-empl/index4_4.html",
+      "sourceFile": "C-biology-0-13.txt",
+      "sha256": "acb8886cf257c512eba04357d4b5f5e6a5fce4bc3bafddadcae246f19a784696"
+    }
+  ],
+  "protocol": "Original independently authored prose, examples, quizzes and worked questions. Official textbook used for scope and facts; no copied illustrations or exercise statements.",
+  "originalityScreen": {
+    "method": "Normalized exact 12-word sequences across authored prose/questions/answers compared with each corresponding official chapter",
+    "matches": [],
+    "limitation": "A screening tool, not proof of legal clearance or absence of all close paraphrase."
+  },
+  "protectedOlderTextReview": [
+    {
+      "existingKey": "B/biology/0/10",
+      "arr": "summary",
+      "index": 4,
+      "field": "def",
+      "status": "Existing full lesson preserved; fresh original counterpart written for C."
+    },
+    {
+      "existingKey": "B/biology/0/10",
+      "arr": "summary",
+      "index": 7,
+      "field": "def",
+      "status": "Existing full lesson preserved; fresh original counterpart written for C."
+    },
+    {
+      "existingKey": "B/biology/0/11",
+      "arr": "summary",
+      "index": 3,
+      "field": "def",
+      "status": "Existing full lesson preserved; fresh original counterpart written for C."
+    },
+    {
+      "existingKey": "B/biology/0/13",
+      "arr": "summary",
+      "index": 5,
+      "field": "def",
+      "status": "Existing full lesson preserved; fresh original counterpart written for C."
+    },
+    {
+      "existingKey": "B/biology/0/13",
+      "arr": "summary",
+      "index": 6,
+      "field": "def",
+      "status": "Existing full lesson preserved; fresh original counterpart written for C."
+    }
+  ],
+  "counts": {
+    "cards": 283,
+    "quiz": 464,
+    "worked": 229
+  },
+  "glossaryEntries": 209,
+  "supplementaryFactChecks": [
+    "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination",
+    "https://www.cdc.gov/antibiotic-use/about/index.html",
+    "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+  ]
+}

@@ -27,7 +27,13 @@ function validateCurriculum(catalogue) {
         assert.equal(new Set(b.sections.map(x=>x.url)).size,b.sections.length);
         for(const section of b.sections) {
           assert.ok(section.title);safeUrl(section.url);
-          assert.ok(b.formats.some(f=>f.kind==='html' && section.url.startsWith(f.url)),`Section outside book: ${section.url}`);
+          const sectionUrl = new URL(section.url);
+          const inBook = b.formats.some(format => {
+            if (format.kind === 'html') return section.url.startsWith(format.url);
+            if (format.kind !== 'pdf' || !/^#page=[1-9][0-9]*$/.test(sectionUrl.hash)) return false;
+            return section.url.slice(0, -sectionUrl.hash.length) === format.url;
+          });
+          assert.ok(inBook, `Section outside book: ${section.url}`);
         }
       }
     }

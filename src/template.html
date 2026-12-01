@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Διάβασμα · Α΄, Β΄, Γ΄ Γυμνασίου</title>
-<meta name="description" content="Όλα τα μαθήματα του δημόσιου Γυμνασίου: επίσημα βιβλία, ενότητες και υλικό για Α΄, Β΄ και Γ΄ τάξη.">
+<title>Διάβασμα · Γυμνάσιο, ΓΕΛ & ΕΠΑΛ</title>
+<meta name="description" content="Μελέτη για το Γυμνάσιο, με νέες τάξεις Γενικού και Επαγγελματικού Λυκείου υπό προετοιμασία.">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#0B0A12">
+<meta name="theme-color" content="#11131b">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <meta name="apple-mobile-web-app-title" content="Διάβασμα">
 <script>/* Σκούρο θέμα από προεπιλογή. Αν ο χρήστης διάλεξε φωτεινό, το θυμόμαστε μόνο σε αυτή τη συσκευή. */
-try { if(localStorage.getItem("diab-theme") === "light") document.documentElement.dataset.theme = "light"; } catch(e){}</script>
+try { if(localStorage.getItem("diab-theme") === "light") document.documentElement.dataset.theme = "light"; } catch(e){}
+try { if(localStorage.getItem("diab-christmas") === "on") document.documentElement.dataset.christmas = "on"; } catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@700;800&family=Literata:ital,opsz,wght@0,7..72,400;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
@@ -226,7 +227,6 @@ a.item::after{content:"";flex:0 0 auto;width:8px;height:8px;border-top:2px solid
 .sol li{margin:0 0 6px}
 .ans{margin:10px 0 0;font-weight:800;color:var(--ok)}
 .ans span{background:linear-gradient(transparent 62%,var(--mark) 62%);color:var(--text);padding:0 2px}
-.sendlink{margin-top:20px}
 
 /* Χρονόμετρο */
 .timer{text-align:center}
@@ -242,19 +242,6 @@ a.item::after{content:"";flex:0 0 auto;width:8px;height:8px;border-top:2px solid
 #tmsg{min-height:1.5em;margin:4px 0 0;font-weight:700;color:var(--ok)}
 .streak{display:flex;align-items:center;justify-content:center;gap:8px;width:fit-content;max-width:100%;margin:14px auto 0;padding:7px 12px;border-radius:10px;background:var(--card2);font-size:13.5px;font-weight:600;color:var(--text)}
 .streak b{font-size:16px}
-
-/* Αποστολή */
-.form label{display:block;font-weight:700;font-size:14.5px;margin:14px 0 6px}
-.form select,.form textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card2)}
-.form textarea{min-height:76px;resize:vertical}
-.rules{margin:10px 0 0;padding:12px 14px;border-radius:12px;background:var(--card2);box-shadow:inset 3px 0 0 var(--accent);font-size:15px}
-.rules p{margin:0 0 6px}.rules p:last-child{margin:0}
-.pick{display:flex;align-items:center;justify-content:center;min-height:120px;border:1.5px dashed var(--line);border-radius:16px;background:var(--card2);cursor:pointer;text-align:center;padding:14px;font-weight:700;color:var(--text)}
-.pick input{position:absolute;opacity:0;width:1px;height:1px}
-.preview{display:block;max-width:100%;max-height:260px;margin:10px auto 0;border-radius:12px}
-#ts{margin-top:14px;min-height:65px}
-.status{margin:12px 0 0;font-weight:700}
-.status.ok{color:var(--ok)}.status.no{color:var(--red)}
 
 /* Σχολείο: τι κάνω, τι δεν κάνω */
 .faq .note{margin:0 0 16px;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line);box-shadow:inset 3px 0 0 var(--accent);font-size:15px}
@@ -326,7 +313,7 @@ dialog#gsheet[open]{animation:sheetUp .28s cubic-bezier(.2,.8,.2,1)}
 .gt td{font-weight:500}
 .glink{display:block;margin:16px 0 0;padding:12px 14px;border-radius:12px;border:1px solid var(--line);text-align:center;font-weight:700;text-decoration:none;color:var(--text)}
 
-/* Εξάσκηση */
+/* Δημιουργία quiz */
 .pseg{margin-bottom:18px}
 .seg a{flex:1;display:block;padding:10px 4px;border-radius:10px;text-align:center;text-decoration:none;font-family:'Inter Tight','Inter',sans-serif;font-weight:700;font-size:14.5px;letter-spacing:-.01em;color:var(--muted)}
 .seg a[aria-current="page"]{background:var(--text);color:var(--paper)}
@@ -467,38 +454,46 @@ footer p{margin:0 0 6px}
 /*__APP_CSS__*/
 /*__PLAN_CSS__*/
 /*__TOUR_CSS__*/
+/*__INTERFACE_CSS__*/
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Μετάβαση στο περιεχόμενο</a>
 <div class="wrap">
   <header>
-    <span class="logo" aria-hidden="true">Β΄</span>
+    <a class="brand-mark" href="#tomorrow" aria-label="Διάβασμα · Αρχική"><span class="logo" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/></svg></span></a>
     <div class="ttl"><h1>Διάβασμα</h1>
-    <p class="lede">Α΄ · Β΄ · Γ΄ Γυμνασίου</p></div>
+    <p class="lede">Οργάνωση, μελέτη και εξάσκηση</p></div>
     <button class="themebtn" id="themebtn" aria-label="Φωτεινό θέμα"></button>
+    <button class="themebtn" id="christmasbtn" type="button" aria-label="Ενεργοποίηση χριστουγεννιάτικου θέματος" aria-pressed="false"><svg viewBox="0 0 24 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2 4h-4l2-4Zm0 4-6 7h3l-5 7h6v5h4v-5h6l-5-7h3L12 6Z"/><path d="m8 14 7 3M9 10l5 2"/></svg></button>
+    <details class="utility-menu"><summary aria-label="Περισσότερα εργαλεία"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></summary><div class="utility-popover"><span>Εργαλεία</span><a href="#calendar">Ημερολόγιο</a><a href="#schedule">Εβδομαδιαίο πρόγραμμα</a><a href="#school">Βοήθεια & ξενάγηση</a><button id="app-open" type="button">Εγκατάσταση εφαρμογής</button></div></details>
   </header>
+  <div class="christmas-greeting" aria-label="Χριστουγεννιάτικο θέμα"><svg viewBox="0 0 24 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2 4h-4l2-4Zm0 4-6 7h3l-5 7h6v5h4v-5h6l-5-7h3L12 6Z"/><path d="m8 14 7 3M9 10l5 2"/></svg><span>Καλές γιορτές · Λίγη μελέτη, πολλή μαγεία.</span><svg viewBox="0 0 24 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2 4h-4l2-4Zm0 4-6 7h3l-5 7h6v5h4v-5h6l-5-7h3L12 6Z"/><path d="m8 14 7 3M9 10l5 2"/></svg></div>
 
   <nav class="tabs" aria-label="Κύρια πλοήγηση">
+    <a class="sidebar-brand" href="#tomorrow"><span class="logo" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/></svg></span><span>Διάβασμα<small>Ένα βήμα κάθε μέρα.</small></span></a>
+    <span class="nav-caption">Πλοήγηση</span>
     <a class="tab" href="#tomorrow" data-p="tomorrow"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9.5 15l2 2 3.5-3.5"/></svg></span><span class="lb">Αύριο</span></a>
     <a class="tab" id="classes-tab" href="#class/B" data-p="class"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/></svg></span><span class="lb">Μαθήματα</span></a>
-    <a class="tab" href="#practice" data-p="practice"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/></svg></span><span class="lb">Εξάσκηση</span></a>
-    <a class="tab" href="#school" data-p="school"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M10 21v-5h4v5"/></svg></span><span class="lb">Σχολείο</span></a>
+    <a class="tab" href="#practice" data-p="practice"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/></svg></span><span class="lb">Δημιουργία quiz</span></a>
+    <span class="tab coming-soon" aria-disabled="true"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span class="lb">Σύντομα</span></span>
     <a class="tab" href="#sources" data-p="sources"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/></svg></span><span class="lb">Πηγές</span></a>
+    <div class="sidebar-bottom"><a href="#calendar">Ημερολόγιο</a><a href="#schedule">Εβδομαδιαίο πρόγραμμα</a><a href="#school">Βοήθεια & ξενάγηση</a><p>Λίγο κάθε μέρα.<br>Με τον δικό σου ρυθμό.</p></div>
   </nav>
 
-<nav class="app-toolbar" aria-label="Γρήγορη πλοήγηση"><button class="app-tool" id="app-back" type="button" aria-label="Πίσω">←</button><span class="app-location" id="app-location"></span><button class="app-tool" id="app-voice" type="button" aria-pressed="false" aria-label="Διάβασε το τρέχον περιεχόμενο δυνατά">🔊 Άκουσε</button><button class="app-tool" id="app-search" type="button">Αναζήτηση</button><a class="app-tool" href="#timer" aria-label="Χρονόμετρο μελέτης">25΄</a></nav>
-  <div class="app-download" hidden><div><strong>Το Διάβασμα ως εφαρμογή</strong><p>Δοκιμαστική έκδοση · δικό της παράθυρο, εύκολη πλοήγηση.</p></div><button class="app-tool" id="app-open" type="button">Λήψη app</button></div>
-  <dialog class="app-dialog" id="app-download" aria-labelledby="app-dialog-title"><button class="app-tool app-dialog-close" id="app-close" type="button" aria-label="Κλείσιμο">✕</button><span class="ref" id="app-mode">Δοκιμαστική έκδοση</span><h2 id="app-dialog-title">Το διάβασμά σου, σε δικό του παράθυρο.</h2><p>Αρχική, πίσω, αναζήτηση και χρονόμετρο με ένα πάτημα. Συνέχισε από την τελευταία ενότητα που άνοιξες.</p><a class="btn" href="downloads/Diabasma-test-windows.zip" download>Λήψη για Windows · δοκιμαστική</a><ol><li>Κατέβασε και αποσυμπίεσε το ZIP σε έναν φάκελο.</li><li>Άνοιξε το <b>Start-Diabasma.cmd</b>. Χρειάζεται Microsoft Edge ή Google Chrome και ανοίγει σε ξεχωριστό παράθυρο.</li><li>Οι ενσωματωμένες ενότητες δουλεύουν χωρίς internet. Τα εξωτερικά βιβλία χρειάζονται σύνδεση ή δικό σου PDF.</li></ol><button class="btn ghost" id="app-install" type="button" hidden>Εγκατάσταση σε αυτή τη συσκευή</button><p id="app-install-status" role="status"></p><details><summary>Κινητό ή άλλος υπολογιστής</summary><p>Άνοιξε το site και διάλεξε «Εγκατάσταση εφαρμογής» από το μενού του browser. Σε iPhone/iPad: Safari → Κοινή χρήση → Προσθήκη στην οθόνη Αφετηρίας.</p></details><p>Η τοπική έκδοση είναι ένα δοκιμαστικό στιγμιότυπο. Για νέο υλικό κατέβασε ξανά το ZIP. Η πρόοδος μένει στη συσκευή και δεν μεταφέρεται αυτόματα από το site.</p></dialog>
+<nav class="app-toolbar" aria-label="Γρήγορη πλοήγηση"><button class="app-tool icon-tool" id="app-back" type="button" aria-label="Πίσω"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><a class="app-tool" id="app-home" href="#tomorrow">Αρχική</a><span class="app-location" id="app-location"></span><button class="app-tool" id="app-voice" type="button" aria-pressed="false" aria-label="Διάβασε το τρέχον περιεχόμενο δυνατά"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10v4h3l4 3V7l-4 3H5zM16 9c1 1 1 5 0 6M19 7c2 3 2 7 0 10"/></svg><span>Ακρόαση</span></button><button class="app-tool" id="app-search" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg><span>Αναζήτηση</span></button><a class="app-tool timer-tool" href="#timer" aria-label="Χρονόμετρο μελέτης"><span>25′</span></a></nav>
+  <a id="app-resume" class="app-resume" hidden></a>
+  <div class="app-download" hidden></div>
+  <dialog class="app-dialog" id="app-download" aria-labelledby="app-dialog-title"><button class="app-tool app-dialog-close" id="app-close" type="button" aria-label="Κλείσιμο">✕</button><h2 id="app-dialog-title">Το διάβασμά σου, σε δικό του παράθυρο.</h2><p>Αρχική, πίσω, αναζήτηση και χρονόμετρο με ένα πάτημα. Συνέχισε από την τελευταία ενότητα που άνοιξες.</p><button class="btn ghost" id="app-install" type="button" hidden>Εγκατάσταση σε αυτή τη συσκευή</button><p id="app-install-status" role="status"></p><details><summary>Κινητό ή άλλος υπολογιστής</summary><p>Άνοιξε το site και διάλεξε «Εγκατάσταση εφαρμογής» από το μενού του browser. Σε iPhone/iPad: Safari → Κοινή χρήση → Προσθήκη στην οθόνη Αφετηρίας.</p></details><p>Η πρόοδος αποθηκεύεται στη συσκευή σου.</p></dialog>
 
-  <nav class="seg grade-nav" id="grade-nav" aria-label="Επιλογή τάξης"></nav>
+  <nav class="seg grade-nav" id="grade-nav" aria-label="Επιλογή βαθμίδας ή τάξης"></nav>
+
   <div class="app-player" id="app-player" role="group" aria-label="Ανάγνωση" hidden><button class="vp-btn" type="button" data-vp="back" aria-label="Προηγούμενη πρόταση"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 5 9 12l10 7z"/></svg></button><button class="vp-btn vp-play" type="button" data-vp="play" aria-label="Παύση"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button><button class="vp-btn" type="button" data-vp="next" aria-label="Επόμενη πρόταση"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 5l10 7-10 7z"/></svg></button><button class="vp-btn vp-speed" type="button" data-vp="speed"><span class="voice-status">Ταχύτητα: </span><span class="vp-v">Κανονικά</span></button><button class="vp-btn" type="button" data-vp="set" aria-label="Ρυθμίσεις φωνής"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/></svg><svg class="vp-dots" viewBox="0 0 24 24" aria-hidden="true"><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button><button class="vp-btn" type="button" data-vp="stop" aria-label="Σταμάτα την ανάγνωση"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
   <dialog class="app-dialog" id="app-voice-set" aria-labelledby="app-voice-title"><button class="app-tool app-dialog-close" data-vs-close type="button" aria-label="Κλείσιμο">✕</button><h2 id="app-voice-title">Ρυθμίσεις φωνής</h2><p class="vs-label" id="app-voice-speed">Ταχύτητα</p><div class="vs-speeds" role="group" aria-labelledby="app-voice-speed"><button class="app-tool" type="button" data-vs-speed="0">Αργά</button><button class="app-tool" type="button" data-vs-speed="1">Κανονικά</button><button class="app-tool" type="button" data-vs-speed="2">Γρήγορα</button></div><label class="vs-label">Φωνή<select id="app-voice-pick" class="vs-pick"></select></label><p id="app-voice-none" hidden>Δεν βρέθηκε ελληνική φωνή σε αυτή τη συσκευή. Μπορείς να προσθέσεις μία από τις ρυθμίσεις της συσκευής (Προσβασιμότητα ή Γλώσσα).</p><label class="vs-check"><input type="checkbox" id="app-voice-auto"> Διάβαζε κάθε κάρτα μόλις ανοίγει</label><button class="btn" id="app-voice-try" type="button">Δοκίμασε τη φωνή</button><p>Η πρόταση που ακούς φωτίζεται. Με τα κουμπιά πάνω πας στην προηγούμενη ή στην επόμενη πρόταση. Οι ρυθμίσεις μένουν μόνο σε αυτή τη συσκευή.</p></dialog>
   <p id="app-voice-status" class="voice-status" role="status" aria-live="polite"></p><main id="main-content" tabindex="-1">
     <section class="panel" id="plan" hidden></section>
     <section class="panel" id="catalogue"></section>
     <section class="panel" id="sources" hidden></section>
-    <section class="panel" id="send" hidden></section>
     <section class="panel faq" id="school" hidden>
       <div class="hero catalogue-hero"><span class="ref">Για όλες τις τάξεις του Γυμνασίου</span><h2 class="ct">Η καθημερινότητα στο σχολείο</h2><p>Μικρές συνήθειες που βοηθούν στο διάβασμα και στη συνεργασία.</p></div>
       <button class="btn" type="button" data-tour-start>Ξενάγηση: πώς δουλεύει η σελίδα</button>
@@ -513,24 +508,28 @@ footer p{margin:0 0 6px}
       <p>Μια δωρεάν, ανεξάρτητη σελίδα μελέτης για μαθητές Γυμνασίου. Δεν είναι επίσημη υπηρεσία του Υπουργείου ή κάποιου σχολείου. Τη χρησιμοποιείς για να διαβάζεις και να κάνεις επανάληψη.</p>
       <h3>2. Το βιβλίο και ο καθηγητής έχουν τον τελευταίο λόγο</h3>
       <p>Γράφουμε τις περιλήψεις, τις ερωτήσεις και τις λύσεις με προσοχή, αλλά μπορεί να υπάρχουν λάθη. Αν κάτι εδώ διαφέρει από το βιβλίο ή από ό,τι είπε ο καθηγητής στην τάξη, ισχύει το βιβλίο και ο καθηγητής. Η σελίδα δεν αντικαθιστά το μάθημα.</p>
-      <h3>3. Τα βιβλία</h3>
-      <p>Τα σχολικά βιβλία ανήκουν στους εκδότες και στους συγγραφείς τους. Εδώ δεν τα αντιγράφουμε. Δίνουμε μόνο συνδέσμους προς την επίσημη ιστοσελίδα τους (ebooks.edu.gr) και γράφουμε δικές μας εξηγήσεις.</p>
-      <h3>4. Το περιεχόμενο της σελίδας</h3>
-      <p>Οι περιλήψεις, οι κάρτες, οι ερωτήσεις, οι λυμένες ασκήσεις, τα κόλπα και τα σχήματα της σελίδας είναι δική μας δουλειά. Μπορείς να τα χρησιμοποιείς ελεύθερα για το δικό σου διάβασμα και να στέλνεις τον σύνδεσμο της σελίδας σε φίλους. Δεν επιτρέπεται να τα αντιγράψεις, να τα δημοσιεύσεις αλλού ή να τα πουλήσεις χωρίς άδεια.</p>
+      <h3>3. Εξωτερικές πηγές και φορείς</h3>
+      <p><a href="https://ebooks.edu.gr/ebooks/v2/class-main.jsp">Διαδραστικά Σχολικά Βιβλία — ebooks.edu.gr</a> (και old.ebooks.edu.gr): επίσημο αποθετήριο σχολικών βιβλίων του Υπουργείου Παιδείας, Θρησκευμάτων και Αθλητισμού. Ανάπτυξη και λειτουργία: Ινστιτούτο Τεχνολογίας Υπολογιστών και Εκδόσεων «Διόφαντος» (ΙΤΥΕ). Οι δημιουργοί και οι δικαιούχοι κάθε βιβλίου και επιμέρους έργου αναφέρονται στην αντίστοιχη έκδοση.</p>
+      <p><a href="https://www.iep.edu.gr/">iep.edu.gr και www2.iep.edu.gr</a>: Ινστιτούτο Εκπαιδευτικής Πολιτικής (ΙΕΠ), φορέας των συνδεδεμένων ιστοσελίδων με οδηγίες διδασκαλίας και εκπαιδευτικό υλικό.</p>
+      <p><a href="https://www.minedu.gov.gr/">minedu.gov.gr</a>: Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού, φορέας της επίσημης ιστοσελίδας με αποφάσεις και ανακοινώσεις.</p>
+      <p>Για το περιεχόμενο των εξωτερικών πηγών εφαρμόζονται τα δικαιώματα, οι όροι και οι άδειες των αντίστοιχων δικαιούχων. Η παραπομπή σε μια πηγή αποτελεί αναφορά προέλευσης.</p>
+      <h3>4. Πνευματικά δικαιώματα και επιτρεπόμενη χρήση</h3>
+      <p>Το πρωτότυπο περιεχόμενο που δημιουργείται για το Διάβασμα —όπως οι εξηγήσεις, οι κάρτες, τα κουίζ, οι λυμένες ασκήσεις και τα σχήματα— και η πρωτότυπη οργάνωση και σχεδίαση της σελίδας προστατεύονται στον βαθμό που πληρούν τις προϋποθέσεις της νομοθεσίας περί πνευματικής ιδιοκτησίας. Τα δικαιώματα ανήκουν στους αντίστοιχους δημιουργούς ή άλλους νόμιμους δικαιούχους.</p>
+      <p>Μπορείς να μελετάς δωρεάν, να κρατάς προσωπικές σημειώσεις, να αποθηκεύεις ή να εκτυπώνεις υλικό για τη δική σου μη εμπορική μελέτη και να χρησιμοποιείς τις λειτουργίες εκτός σύνδεσης της σελίδας. Μπορείς επίσης να μοιράζεσαι συνδέσμους προς τη σελίδα και τα μαθήματά της.</p>
+      <p>Οι παρακάτω περιορισμοί αφορούν μόνο το προστατευόμενο πρωτότυπο υλικό του Διαβάσματος. Πέρα από την άδεια προσωπικής μελέτης και τις χρήσεις που επιτρέπει ο νόμος ή τυχόν ειδική άδεια του συγκεκριμένου υλικού, δεν επιτρέπονται χωρίς προηγούμενη άδεια του δικαιούχου η αναδημοσίευση, η διανομή, η πώληση, η ενσωμάτωση προστατευόμενου υλικού σε άλλη υπηρεσία ή η μαζική αντιγραφή του για τους παραπάνω σκοπούς. Δεν επιτρέπεται η παρουσίασή του ως δικής σου δημιουργίας ούτε η αφαίρεση αναφορών δημιουργού από αντίγραφα που επιτρέπεται να κάνεις. Η απλή αναφορά «πηγή: Διάβασμα» δεν αντικαθιστά την απαιτούμενη άδεια.</p>
+      <p>Η χρήση διέπεται επίσης από τις εφαρμοστέες νόμιμες εξαιρέσεις και περιορισμούς, τα υποχρεωτικά δικαιώματα των χρηστών και τυχόν ισχύουσες ειδικές άδειες.</p>
       <h3>5. Τα δεδομένα σου</h3>
-      <p>Δεν υπάρχουν λογαριασμοί, διαφημίσεις ή cookies, και δεν μετράμε τι κάνεις. Ό,τι αποθηκεύεται (το πλάνο σου, οι απαντήσεις σου, τα δικά σου «κόλπα») μένει μόνο στη συσκευή σου και δεν το βλέπει κανείς άλλος. Για να τα σβήσεις, διάγραψε τα δεδομένα της σελίδας από τις ρυθμίσεις του browser.</p>
+      <p>Το πρόγραμμα, η πρόοδός σου και οι ρυθμίσεις αποθηκεύονται στον browser σου. Μπορείς να τα διαγράψεις από τις ρυθμίσεις του browser.</p>
       <h3>6. Εξωτερικές υπηρεσίες</h3>
-      <p>Τα γράμματα (γραμματοσειρές) φορτώνονται από το Google Fonts. Όταν πατάς έναν σύνδεσμο προς ένα βιβλίο, πηγαίνεις στην επίσημη ιστοσελίδα των βιβλίων, που έχει τους δικούς της όρους.</p>
-      <h3>7. Αποστολή σημειώσεων</h3>
-      <p>Όταν ενεργοποιηθεί, θα μπορείς, αν θέλεις, να στείλεις μια φωτογραφία με τις σημειώσεις σου. Τη βλέπει μόνο ο εκπρόσωπος της τάξης, για να βελτιώσει τη σελίδα, και δεν δημοσιεύεται. Μη στέλνεις σελίδες του βιβλίου, πρόσωπα, ονόματα ή άλλα προσωπικά στοιχεία. Για την προστασία από ανεπιθύμητες αποστολές χρησιμοποιείται τότε το Cloudflare Turnstile.</p>
-      <h3>8. Αλλαγές</h3>
+      <p>Τα γράμματα (γραμματοσειρές) φορτώνονται από την υπηρεσία <a href="https://developers.google.com/fonts">Google Fonts της Google</a> (fonts.googleapis.com και fonts.gstatic.com), οπότε ο browser συνδέεται με την Google και της διαβιβάζει τεχνικά στοιχεία, όπως τη διεύθυνση IP. Ο πάροχος φιλοξενίας μπορεί επίσης να επεξεργάζεται τεχνικά στοιχεία πρόσβασης σύμφωνα με τη δική του πολιτική απορρήτου. Όταν πατάς έναν σύνδεσμο προς ένα βιβλίο, πηγαίνεις στην αντίστοιχη εξωτερική υπηρεσία, που έχει τους δικούς της όρους και πολιτική απορρήτου.</p>
+      <h3>7. Αλλαγές</h3>
       <p>Η σελίδα και αυτοί οι όροι μπορεί να αλλάξουν. Ό,τι ισχύει είναι πάντα γραμμένο εδώ.</p>
-      <p class="terms-date">Τελευταία ενημέρωση: 30 Οκτωβρίου 2026</p>
+      <p class="terms-date">Τελευταία ενημέρωση: <time datetime="2026-12-02">2 Δεκεμβρίου 2026</time></p>
     </section>
     <section class="panel" id="practice" hidden></section>
     <section class="panel" id="schedule" hidden></section>
     <section class="panel" id="timer" hidden>
-      <nav class="seg pseg four" aria-label="Εξάσκηση"><a href="#practice">Διαγώνισμα</a><a href="#practice/mistakes">Τα λάθη μου</a><a href="#timer" aria-current="page">Χρονόμετρο</a><a href="#schedule">Πρόγραμμα</a></nav>
+      <nav class="seg pseg four" aria-label="Δημιουργία quiz"><a href="#practice">Δημιουργία quiz</a><a href="#practice/mistakes">Τα λάθη μου</a><a href="#timer" aria-current="page">Χρονόμετρο</a><a href="#schedule">Πρόγραμμα</a></nav>
       <div class="hero"><span class="ref">Μελέτη με διαλείμματα</span><h2 class="ct">Χρονόμετρο</h2>
         <p>25 λεπτά διάβασμα, 5 λεπτά διάλειμμα. Κλείσε τις ειδοποιήσεις και ξεκίνα.</p></div>
       <div class="sheet timer" id="tbox">
@@ -555,16 +554,14 @@ footer p{margin:0 0 6px}
   <dialog id="gsheet" aria-label="Πίνακας γραμματικής"><div class="gwrap"><button class="gclose" aria-label="Κλείσιμο">✕</button><div class="gbody"></div></div></dialog>
 
   <footer>
-    <p>Α΄, Β΄ και Γ΄ Γυμνασίου · <a href="#sources">Επίσημα βιβλία και πηγές</a></p>
-    <p><a href="#send">Στείλε τις σημειώσεις σου</a> για να γίνει η σελίδα καλύτερη.</p>
-    <p>Ανεξάρτητη σελίδα μελέτης. Δεν αποτελεί επίσημη υπηρεσία του Υπουργείου. <a href="#terms">Όροι χρήσης</a></p>
+    <p>Γυμνάσιο · ΓΕΛ · ΕΠΑΛ · <a href="#sources">Επίσημα βιβλία και πηγές</a></p>
+    <p>Ανεξάρτητη σελίδα μελέτης. Δεν αποτελεί επίσημη υπηρεσία του Υπουργείου. © 2026 Οι δικαιούχοι του πρωτότυπου υλικού · <a href="#terms">Όροι χρήσης και δικαιώματα</a></p>
   </footer>
 </div>
 
 <script>
 /* Ρυθμίσεις αποστολής σημειώσεων. Συμπληρώνονται μετά το στήσιμο του Cloudflare Worker (βλ. SETUP.md).
    Όσο είναι κενές, η σελίδα δείχνει ότι η αποστολή έρχεται σύντομα. */
-const UPLOAD = { endpoint: "", sitekey: "" };
 
 const C = /*__DATA__*/;
 /* Μια ενότητα του content/ μπορεί να καλύπτει κι άλλες ενότητες του ίδιου βιβλίου ("also"): ενότητα → κύρια ενότητα */
@@ -586,6 +583,11 @@ const plain = t => String(t).replace(/\{\{([^|}]+)\|[^}]+\}\}/g, "$1");
 const strip = t => plain(String(t || "")).replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 
 const $ = (s, r=document) => r.querySelector(s);
+const UI_ICONS = {
+  back:'<svg class="i nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>',
+  next:'<svg class="i nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>',
+  external:'<svg class="i nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>'
+};
 function shuffle(arr){ const a = arr.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 function esc(s){ return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 
@@ -597,29 +599,29 @@ function route(){
   let parts;
   try { parts = decodeURIComponent(location.hash.slice(1)).split("/").filter(Boolean); } catch(e){ parts = []; }
   let p = parts[0] || "tomorrow";
-  if(!["tomorrow","plan","study","prep","mock","class","course","lesson","sources","practice","timer","schedule","send","school","terms","check","calendar","day","test","build","les"].includes(p)) p = "class";
-  /* Κρυφές τάξεις (βλ. SHOWN_GRADES): οι διαδρομές τους οδηγούν στη Β΄ */
-  if((p === "class" || p === "course" || p === "lesson") && parts[1] && !SHOWN_GRADES.includes(parts[1])){ location.replace("#class/" + selectedGrade); return; }
-  if(p === "class" || p === "course" || p === "lesson") selectGrade(parts[1] || selectedGrade);
-  if(p === "send") selectGrade('B');
-  const panel = p === "class" || p === "course" || p === "lesson" ? "catalogue" : ["tomorrow","plan","study","prep","mock","check","calendar","day","test","build","les"].includes(p) ? "plan" : p;
+  if(!["tomorrow","plan","study","prep","mock","class","level","course","lesson","guide","sources","practice","timer","schedule","school","terms","check","calendar","day","test","build","les"].includes(p)) p = "class";
+  /* Άγνωστες τάξεις οδηγούν στην τρέχουσα επιλογή. */
+  if((p === "class" || p === "course" || p === "lesson" || p === "guide") && parts[1] && !SHOWN_GRADES.includes(parts[1])){ location.replace("#class/" + selectedGrade); return; }
+  if(p === "class" || p === "course" || p === "lesson" || p === "guide") selectGrade(parts[1] || selectedGrade);
+  const level = p === "level" ? schoolLevel(parts[1]) : null;
+  if(p === "level" && !level){ location.replace("#class/" + selectedGrade); return; }
+  const panel = p === "level" || p === "class" || p === "course" || p === "lesson" || p === "guide" ? "catalogue" : ["tomorrow","plan","study","prep","mock","check","calendar","day","test","build","les"].includes(p) ? "plan" : p;
   document.querySelectorAll(".panel").forEach(el => el.hidden = el.id !== panel);
-  renderGradeNav();
-  /* Η επιλογή τάξης φαίνεται μόνο στο «Αύριο» και στη σελίδα της τάξης */
-  $('#grade-nav').hidden = shownGrades().length < 2 || !["tomorrow", "class"].includes(p);
-  document.title = `Διάβασμα · ${getGrade(selectedGrade).label}`;
-  const activeTab = ["course","lesson","class","send"].includes(p) ? "class" : p === "timer" || p === "schedule" ? "practice" : panel === "plan" ? "tomorrow" : p;
+  renderGradeNav(level);
+  $('#grade-nav').hidden = shownGrades().length < 2;
+  document.title = `Διάβασμα · ${level?.label || getGrade(selectedGrade).label}`;
+  const activeTab = ["course","lesson","guide","class","level"].includes(p) ? "class" : p === "timer" || p === "schedule" ? "practice" : panel === "plan" ? "tomorrow" : p;
+
   document.querySelectorAll(".tab").forEach(t => {
     if(t.dataset.p === activeTab) t.setAttribute("aria-current","page"); else t.removeAttribute("aria-current");
   });
   if(panel === "plan") renderPlanRoute(p, parts);
-  else if(p === "class") renderCatalogue();
+  else if(p === "class" || p === "level") renderCatalogue(level);
   else if(p === "course") renderCourse(parts[1], parts[2]);
   else if(p === "lesson") renderOfficialLesson(parts[1], parts[2], +parts[3], +parts[4]);
+  else if(p === "guide") renderGuide(parts.slice(1));
   else if(p === "sources") renderSources();
-  else if(p === "send"){
-    renderSend(parts.slice(1).join("/"));
-  } else if(p === "schedule"){
+  else if(p === "schedule"){
     renderSchedule(parts);
   } else if(p === "practice"){
     renderPractice(parts[1] === "mistakes" ? "mistakes" : "exam");
@@ -713,7 +715,7 @@ function saveBest(key, g){ const b = store.get("diab-best", {}); if(!(b[key] >= 
 const unitData = key => C[key] || OFFICIAL_CONTENT[key];
 const unitHref = key => "#lesson/" + key;
 const unitText = (key, t) => C[key] ? rich(t) : esc(t);
-const unitTitle = key => C[key] ? C[key].title : esc(unitData(key).title);
+const unitTitle = key => C[key] ? unitData(key).title : esc(unitData(key).title);
 /* Ο αριθμός της ενότητας από το βιβλίο, π.χ. «Α1.1: …» → «Α1.1 · ». Κενό αν ο τίτλος ξεκινά ήδη με αυτόν τον αριθμό. */
 const unitNum = key => {
   if(!C[key]) return "";
@@ -723,6 +725,7 @@ const unitNum = key => {
   return t.startsWith(m[1]) && /^[\s:.·]/.test(t.slice(m[1].length)) ? "" : m[1] + " · ";
 };
 const unitItems = key => unitData(key).quiz.map((q, oi) => ({key, oi, xp:q.xp})).filter(x => !x.xp).map(({key, oi}) => ({key, oi}));
+
 /* Κάθε φορά οι ερωτήσεις και οι απαντήσεις τους έρχονται με άλλη σειρά */
 function newQuiz(items, mode){
   return { mode, qi:0, picked:{}, done:false, anim:"", t0:Date.now(), t1:null,
@@ -797,8 +800,8 @@ function bindQuiz(el, z, rerender, hooks){
 /* Το ← → του πληκτρολογίου κάνει ό,τι και το σύρσιμο */
 let keyNav = null;
 document.addEventListener("keydown", e => {
-  if(!keyNav || e.target.closest("input,textarea,select")) return;
-  if(e.key === "ArrowRight") keyNav(1); else if(e.key === "ArrowLeft") keyNav(-1);
+  if(!keyNav || e.defaultPrevented || e.target.closest("input,textarea,select,[contenteditable]") || document.querySelector('dialog[open],.map-full')) return;
+  if(e.key === "ArrowRight" || e.key === "ArrowLeft"){e.preventDefault();keyNav(e.key === "ArrowRight"?1:-1);}
 });
 /* Σύρσιμο δεξιά-αριστερά πάνω σε μια κάρτα. Το κάθετο σύρσιμο μένει για το scroll της σελίδας. */
 function swipe(card, go){
@@ -833,12 +836,12 @@ function swipe(card, go){
   card.addEventListener("pointercancel", () => { x0 = null; card.classList.remove("drag"); card.classList.add("snap"); card.style.transform = ""; });
 }
 function pager(prevOk, nextOk, mid){
-  return `<div class="pager"><button class="btn ghost" data-nav="-1" aria-label="Προηγούμενη"${prevOk ? "" : " disabled"}>←</button>
+  return `<div class="pager"><button class="btn ghost" data-nav="-1" aria-label="Προηγούμενη"${prevOk ? "" : " disabled"}>${UI_ICONS.back}</button>
     <div class="mid">${mid}</div>
-    <button class="btn" data-nav="1" aria-label="Επόμενη"${nextOk ? "" : " disabled"}>→</button></div>`;
+    <button class="btn" data-nav="1" aria-label="Επόμενη"${nextOk ? "" : " disabled"}>${UI_ICONS.next}</button></div>`;
 }
 function renderUnit(key){
-  const c = C[key], s = st(key), [g, sid, bi, si] = key.split("/"), lesson = officialLesson(g, sid, +bi, +si), el = $("#catalogue"), iliad = sid === "translated";
+  const base = C[key], c = unitData(key), s = st(key), [g, sid, bi, si] = key.split("/"), lesson = officialLesson(g, sid, +bi, +si), el = $("#catalogue"), iliad = sid === "translated";
   let body = "", go = null;
   if(s.view === "sum" && unitData(key)){
     /* Στα Αρχαία η «Περίληψη» ακολουθεί τον πίνακα περιεχομένων του βιβλίου: Α. Κείμενο, Β1., Β2., Γ1., Γ2. */
@@ -852,10 +855,10 @@ function renderUnit(key){
       ${pager(i > 0, !last, last ? `<button class="btn gold" data-go="quiz">Πάμε στο Quiz →</button>` : `← σύρε →`)}`;
     go = d => { const j = i + d; if(j < 0 || j >= n) return false; s.idx = j; s.anim = d > 0 ? "in-next" : "in-prev"; renderUnit(key); return true; };
   } else if(s.view === "voc"){
-    const n = c.vocab.length, i = Math.min(s.vi, n - 1), [w, m, d] = c.vocab[i], last = i === n - 1;
-    body = `<div class="prog"><div class="bar" role="img" aria-label="Λέξη ${i+1} από ${n}"><i style="width:${Math.round((i+1) / n * 100)}%"></i></div><span>${i+1}/${n}</span></div>
+    const n = c.vocab.length, i = Math.min(s.vi, n - 1), [w, m, d] = c.vocab[i], last = i === n - 1, analysisTerm=Number.isInteger(c.analysisVocabStart)&&i>=c.analysisVocabStart;
+    body = `${translatedVocabNav(key,c,i)}<div class="prog"><div class="bar" role="img" aria-label="Λέξη ${i+1} από ${n}"><i style="width:${Math.round((i+1) / n * 100)}%"></i></div><span>${i+1}/${n}</span></div>
       <div class="deck"><button class="vcard slide${s.vflip ? " back-side" : ""}${s.anim ? " " + s.anim : ""}" data-vflip aria-live="polite">${s.vflip
-        ? `<span class="tag">Σημαίνει</span><span class="vw" lang="grc">${w}</span><strong>${m}</strong>${d ? `<span class="vd"><b>Στα νέα ελληνικά</b>${d}</span>` : ""}`
+        ? `<span class="tag">Σημαίνει</span><span class="vw" lang="grc">${w}</span><strong>${m}</strong>${d ? `<span class="vd"><b>${analysisTerm?"Στο κείμενο":"Στα νέα ελληνικά"}</b>${d}</span>` : ""}`
         : `<span class="tag">Λέξη ${i+1} από ${n}</span><strong class="vw big" lang="grc">${w}</strong><span class="tap">Πάτα για τη σημασία</span>`}</button></div>
       ${pager(i > 0, !last, last ? `<button class="btn gold" data-go="quiz">Πάμε στο Quiz →</button>` : `← σύρε →`)}`;
     go = d => { const j = i + d; if(j < 0 || j >= n) return false; s.vi = j; s.vflip = false; s.anim = d > 0 ? "in-next" : "in-prev"; renderUnit(key); return true; };
@@ -881,14 +884,14 @@ function renderUnit(key){
   if(CALM.matches) body = body.replace(/ in-(next|prev)/g, "");
   keyNav = go;
   const views = (c.vocab ? [VIEWS[0], ["voc","Λέξεις"], VIEWS[1], VIEWS[2]] : [...VIEWS]).concat(BOOK_HELP[key] ? [["book","Βιβλίο"]] : []);
-  document.title = `${lesson.section.title} · ${lesson.gradeData.label} | Διάβασμα`;
-  el.innerHTML = `<a class="back" href="${courseHref(g, sid)}">← ${esc(lesson.subject.name)}</a>
+  document.title = `${c.title} · ${lesson.gradeData.label} | Διάβασμα`;
+  el.innerHTML = `<a class="back" href="${courseHref(g, sid)}">${UI_ICONS.back}${esc(lesson.subject.name)}</a>
     <div class="chap"><span class="ref ref-icon">${subjectIcon(sid, "small")}${lesson.gradeData.label} · ${esc(lesson.book.title)}</span><h2 class="ct">${c.title}</h2></div>
     <div class="book-actions official-lesson-actions">${external(lesson.section.url, "Άνοιξε αυτό το μάθημα στο επίσημο βιβλίο", "primary")}${external(CATALOGUE.guidanceUrl, "Ύλη και οδηγίες ΙΕΠ 2026–2027")}</div>
-    <div class="seg${views.length > 3 ? ["", " four", " five"][views.length - 3] : ""}">${views.map(([v,l]) => `<button data-go="${v}" aria-pressed="${s.view === v}">${l}</button>`).join("")}</div>${body}
-    <a class="btn ghost sendlink" href="#send/${key}">Έχεις καλές σημειώσεις; Στείλ' τες</a>`;
+    <div class="seg${views.length > 3 ? ["", " four", " five"][views.length - 3] : ""}">${views.map(([v,l]) => `<button data-go="${v}" aria-pressed="${s.view === v}">${l}</button>`).join("")}</div>${body}`;
 
   const top = () => { const r = $(".seg", el).getBoundingClientRect(); if(r.top < 0) window.scrollBy({top: r.top - 12}); };
+  if(s.view === "voc")bindTranslatedVocabNav(el,index=>{s.vi=index;s.vflip=false;renderUnit(key);top();});
   el.querySelectorAll("[data-go]").forEach(b => b.onclick = () => { s.view = b.dataset.go; s.fromBook = null; renderUnit(key); top(); });
   bindBookHelp(el, key, () => renderUnit(key), (t, from) => {
     if(unitData(key)){ openCardsFrom(key, t, s); return; }
@@ -943,9 +946,9 @@ window.addEventListener("popstate", e => {
   if(s && (s.from !== null || s.fromBook != null) && !(e.state && e.state.theory) && !$("#catalogue").hidden) backToEx(key);
 });
 
-/* Εξάσκηση: διάλεξε μάθημα και ύλη, κάνε «Επανάληψη» (όλη η θεωρία σε κάρτες) ή «Δοκιμαστικό»,
+/* Δημιουργία quiz: διάλεξε μάθημα και ύλη, κάνε «Επανάληψη» (όλη η θεωρία σε κάρτες) ή «Δοκιμαστικό»,
    και «Τα λάθη μου». Κάθε ενότητα έχει το κλειδί της ενότητας του βιβλίου, π.χ. "B/math/0/52". */
-const P = { sub:"exam", quiz:null, rev:null, keys:[], grade:null, wex:[], mkey:null, sel:new Set(store.get("diab-exam-sel", [])), subj:store.get("diab-exam-subj", null), n:10, wx:2 };
+const P = { sub:"exam", quiz:null, rev:null, keys:[], grade:null, wex:[], mkey:null, sel:new Set(store.get("diab-exam-sel", [])), subj:store.get("diab-exam-subj", null), n:10, wx:2, search:"", chapters:{} };
 const PART = { A:"Α", B:"Β", "Α":"Α", "Β":"Β" };
 /* Τίτλος κεφαλαίου από τα περιεχόμενα του βιβλίου, π.χ. «ΜΕΡΟΣ Β - ΚΕΦΑΛΑΙΟ 4ο - …» → «Β4. …» */
 function chapterHead(title){
@@ -1013,9 +1016,11 @@ function reviewView(){
 function renderPractice(sub){
   P.sub = sub;
   const el = $("#practice"), grade = getGrade(selectedGrade), groups = scopeGroups(selectedGrade);
-  const nav = `<nav class="seg pseg four" aria-label="Εξάσκηση"><a href="#practice"${sub === "exam" ? ' aria-current="page"' : ""}>Διαγώνισμα</a><a href="#practice/mistakes"${sub === "mistakes" ? ' aria-current="page"' : ""}>Τα λάθη μου</a><a href="#timer">Χρονόμετρο</a><a href="#schedule">Πρόγραμμα</a></nav>`;
+  const nav = `<nav class="seg pseg quiz-tabs" aria-label="Δημιουργία quiz"><a href="#practice"${sub === "exam" ? ' aria-current="page"' : ""}>Νέο δοκιμαστικό</a><a href="#practice/mistakes"${sub === "mistakes" ? ' aria-current="page"' : ""}>Τα λάθη μου</a></nav>`;
   if(sub === "exam" && !groups.length){
-    el.innerHTML = nav + `<div class="hero catalogue-hero"><span class="ref">${grade.label}</span><h2 class="ct">Εξάσκηση με το βιβλίο σου</h2><p>Για αυτή την τάξη δεν έχουμε ακόμη ενότητες με Quiz. Βρες τις ασκήσεις μέσα στα επίσημα σχολικά βιβλία.</p></div><div class="book-card"><a class="btn" href="#class/${selectedGrade}">Βιβλία ${grade.label}</a><a class="btn ghost" href="#timer">Άνοιξε το χρονόμετρο μελέτης</a></div>`;
+    el.innerHTML = nav + `<div class="hero catalogue-hero"><span class="ref">${grade.label}</span><h2 class="ct">Προετοιμασία με το βιβλίο σου</h2><p>Για αυτή την τάξη δεν έχουμε ακόμη ενότητες με Quiz. Βρες τις ασκήσεις μέσα στα επίσημα σχολικά βιβλία.</p></div><div class="book-card"><a class="btn" href="#class/${selectedGrade}">Βιβλία ${grade.label}</a><a class="btn ghost" href="#timer">Άνοιξε το χρονόμετρο μελέτης</a></div>`;
+    el.insertAdjacentHTML('afterbegin',`<label class="pl-field">Αλλαγή τάξης<select data-quiz-grade>${shownGrades().map(g=>`<option value="${g.id}"${g.id===selectedGrade?' selected':''}>${esc(g.label)}</option>`).join('')}</select></label>`);
+    el.querySelector('[data-quiz-grade]').onchange=event=>{selectGrade(event.target.value);renderGradeNav();P.search='';renderPractice(sub);};
     return;
   }
   /* Δοκιμαστικό ή επανάληψη άλλης τάξης δεν συνεχίζεται όταν αλλάζει η τάξη */
@@ -1035,18 +1040,26 @@ function renderPractice(sub){
   } else if(sub === "exam"){
     const nq = quizPool(chosen).length, ncards = chosen.reduce((a, k) => a + unitData(k).summary.length, 0);
     const opt = (name, val, list) => list.map(([v, l]) => `<button data-${name}="${v}" aria-pressed="${val === v}">${l}</button>`).join("");
-    body = `<div class="hero"><span class="ref">Εξάσκηση · ${grade.label}</span><h2 class="ct">Διαγώνισμα</h2><p>Διάλεξε μάθημα και την ύλη του διαγωνίσματος. Με την Επανάληψη ξαναδιαβάζεις όλη τη θεωρία. Με το Δοκιμαστικό γράφεις ένα τεστ για εξάσκηση.</p></div>
-      <section class="toc"><h3>Μάθημα</h3><div class="gchips">${groups.map(s => `<button class="gchip sel" data-subj="${s.id}" aria-pressed="${s === subj}">${esc(s.name)}</button>`).join("")}</div></section>
-      <section class="toc"><h3>Ύλη</h3>${subj.chapters.map((c, ci) => `<div class="gchips"><span class="glab">${esc(c.name)} <button class="linkbtn" data-chap="${ci}">${c.keys.every(x => P.sel.has(x)) ? "κανένα" : "όλο το κεφάλαιο"}</button></span>${c.keys.map(key => `<button class="gchip sel" data-sel="${key}" aria-pressed="${P.sel.has(key)}">${unitNum(key)}${unitTitle(key)}</button>`).join("")}</div>`).join("")}</section>
-      <section class="toc"><h3>Επανάληψη</h3><p class="pnote">Όλα τα θέματα της περίληψης των ενοτήτων που διάλεξες, ένα ένα.</p><button class="btn" data-px="rev"${chosen.length ? "" : " disabled"}>${chosen.length ? `Ξεκίνα την επανάληψη (${ncards} κάρτες)` : "Διάλεξε τουλάχιστον μία ενότητα"}</button></section>
-      <section class="toc"><h3>Δοκιμαστικό</h3>
-        <p class="pnote">Ερωτήσεις</p><div class="seg">${opt("pn", P.n, [[10, "10"], [20, "20"], [0, "Όλες"]])}</div>
-        <p class="pnote">Ασκήσεις για το τετράδιο</p><div class="seg">${opt("pw", P.wx, [[0, "Καμία"], [2, "2"], [3, "3"]])}</div>
-        <button class="btn" data-px="start"${nq ? "" : " disabled"}>${nq ? `Ξεκίνα το δοκιμαστικό (${P.n ? Math.min(P.n, nq) : nq} ερωτήσεις)` : "Διάλεξε τουλάχιστον μία ενότητα"}</button></section>`;
+    const requestedStep = location.hash.split('/')[1];
+    const step = requestedStep === 'options' && chosen.length ? 3 : requestedStep === 'units' || requestedStep === 'options' ? 2 : 1;
+    const steps = ['Μάθημα','Ύλη','Έναρξη'];
+    const summary = `<div class="quiz-selection-summary"><span>${esc(grade.label)} · ${esc(subj.name)}</span><strong>${chosen.length} ${chosen.length===1?'ενότητα':'ενότητες'} · ${nq} διαθέσιμες ερωτήσεις</strong></div>`;
+    body = `<div class="quiz-heading"><span class="ref">${esc(grade.label)}</span><h2 class="ct">Φτιάξε το δοκιμαστικό σου</h2><p class="pnote">Διάλεξε την ύλη σου και προετοιμάσου για το διαγώνισμα.</p></div>
+      <nav class="quiz-steps" aria-label="Βήματα δημιουργίας δοκιμαστικού">${steps.map((label,i)=>`<a href="#practice${i===1?'/units':i===2?'/options':''}" ${step===i+1?'aria-current="step"':''} ${i===2&&!chosen.length?'aria-disabled="true" tabindex="-1"':''}><span>${i+1}</span>${label}</a>`).join('')}</nav>`;
+    if(step===1){
+      body += `<section class="sheet quiz-setup"><h3>1. Ποιο μάθημα θέλεις να δουλέψεις;</h3><label class="pl-field">Τάξη<select data-quiz-grade>${shownGrades().map(g=>`<option value="${g.id}"${g.id===selectedGrade?' selected':''}>${esc(g.label)}</option>`).join('')}</select></label><label class="pl-field">Μάθημα<select data-quiz-subject>${groups.map(s=>`<option value="${s.id}"${s===subj?' selected':''}>${esc(s.name)}</option>`).join('')}</select></label><p class="pnote">${keys.length} διαθέσιμες ενότητες. Η επιλογή της ύλης γίνεται στο επόμενο βήμα.</p><a class="btn" href="#practice/units">Συνέχεια: διάλεξε ύλη →</a></section>`;
+    }else if(step===2){
+      body += `<section class="sheet quiz-setup"><h3>2. Τι περιλαμβάνει το διαγώνισμά σου;</h3>${summary}<label class="pl-field">Βρες ενότητα<input type="search" data-quiz-search value="${esc(P.search)}" placeholder="Τίτλος ή αριθμός ενότητας"></label><div class="quiz-scope-tools"><button class="linkbtn" data-scope="all">Επιλογή όλης της ύλης</button><button class="linkbtn" data-scope="none"${chosen.length?'':' disabled'}>Καθαρισμός επιλογής</button></div>
+      <div class="quiz-chapters">${subj.chapters.map((c,ci)=>`<details class="quiz-chapter" data-quiz-chapter="${ci}"${P.search||P.chapters[subj.id+'/'+ci]===true||P.chapters[subj.id+'/'+ci]!==false&&(ci===0||c.keys.some(k=>P.sel.has(k)))?' open':''}><summary><span>${esc(c.name)}</span><small>${c.keys.filter(k=>P.sel.has(k)).length}/${c.keys.length}</small></summary><div class="quiz-chapter-content"><button class="linkbtn" data-chap="${ci}">${c.keys.every(k=>P.sel.has(k))?'Αφαίρεση κεφαλαίου':'Επιλογή κεφαλαίου'}</button>${c.keys.map(key=>`<label class="quiz-unit" data-unit-title="${esc(normalizeSearch(unitNum(key)+unitTitle(key)))}"><input type="checkbox" data-sel="${key}"${P.sel.has(key)?' checked':''}><span>${unitNum(key)}${unitTitle(key)}</span></label>`).join('')}</div></details>`).join('')}</div><p class="pnote" data-quiz-no-results hidden>Δεν βρέθηκε ενότητα. Δοκίμασε άλλη λέξη ή αριθμό.</p>
+      <div class="quiz-setup-actions"><a class="back" href="#practice">← Αλλαγή μαθήματος</a>${chosen.length?'<a class="btn" href="#practice/options">Συνέχεια: ρυθμίσεις →</a>':'<button class="btn" disabled>Διάλεξε τουλάχιστον μία ενότητα</button>'}</div></section>`;
+    }else{
+      const nex=chosen.reduce((n,k)=>n+(unitData(k).ex||[]).length,0);
+      body += `<section class="sheet quiz-setup"><h3>3. Έτοιμος για το δοκιμαστικό;</h3>${summary}<a class="back" href="#practice/units">← Αλλαγή ύλης</a><fieldset class="quiz-setting"><legend>Πόσες ερωτήσεις;</legend><div class="seg">${opt('pn',P.n,[[10,'10'],[20,'20'],[0,'Όλες']])}</div><p class="pnote">Το δοκιμαστικό θα περιλαμβάνει ${P.n?Math.min(P.n,nq):nq} ερωτήσεις από την ύλη σου.</p></fieldset><fieldset class="quiz-setting"><legend>Ασκήσεις για το τετράδιο</legend><div class="seg">${opt('pw',P.wx,[[0,'Καμία'],[2,'2'],[3,'3']])}</div><p class="pnote">${nex?`Διαθέσιμες ασκήσεις: ${nex}. Θα προστεθούν έως ${Math.min(P.wx,nex)}.`:'Δεν υπάρχουν ασκήσεις για το τετράδιο σε αυτή την ύλη.'}</p></fieldset><button class="btn" data-px="start">Ξεκίνα το δοκιμαστικό (${P.n?Math.min(P.n,nq):nq} ερωτήσεις)</button><details class="quiz-review-option"><summary>Θέλεις πρώτα να διαβάσεις τη θεωρία;</summary><p class="pnote">Ξαναδές την περίληψη της ύλης σου σε ${ncards} κάρτες.</p><button class="btn ghost" data-px="rev"${ncards?'':' disabled'}>Ξεκίνα επανάληψη θεωρίας</button></details></section>`;
+    }
   } else {
     const all = mistakeItems(), by = {};
     all.forEach(({key}) => by[key] = (by[key] || 0) + 1);
-    body = `<div class="hero"><span class="ref">Εξάσκηση</span><h2 class="ct">Τα λάθη μου</h2><p>Οι ερωτήσεις που απάντησες λάθος. Μόλις απαντήσεις μια ερώτηση σωστά, φεύγει από εδώ.</p></div>
+    body = `<div class="hero"><span class="ref">Δημιουργία quiz</span><h2 class="ct">Τα λάθη μου</h2><p>Οι ερωτήσεις που απάντησες λάθος. Μόλις απαντήσεις μια ερώτηση σωστά, φεύγει από εδώ.</p></div>
       ${all.length ? `<button class="btn" data-mk="*">Όλα τα λάθη μαζί (${all.length})</button>
         <section class="toc" style="margin-top:20px"><h3>Ανά ενότητα</h3><div class="brk">${Object.entries(by).map(([key, n]) => `<button data-mk="${key}"><span>${unitName(key)} · ${unitTitle(key)}</span><b class="low">${n}</b></button>`).join("")}</div></section>`
         : `<div class="sheet center empty-art"><svg viewBox="0 0 160 110" aria-hidden="true"><circle cx="80" cy="56" r="34" stroke-width="3" style="fill:color-mix(in srgb,var(--c-lime) 16%,transparent);stroke:var(--c-lime)"/><path d="M64 57l11 11 22-24" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--c-lime)"/><path d="M24 26l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" style="fill:var(--c-amber)"/><path d="M134 18l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" style="fill:var(--c-pink)"/><circle cx="138" cy="84" r="4" style="fill:var(--c-cyan)"/><circle cx="22" cy="86" r="3" style="fill:var(--c-violet)"/></svg><p style="margin:0">Δεν έχεις λάθη. Λύσε τις ερωτήσεις μιας ενότητας ή ένα δοκιμαστικό, και όσα σου ξεφύγουν θα έρθουν εδώ.</p></div>`}`;
@@ -1063,11 +1076,35 @@ function renderPractice(sub){
     top,
     restart: () => { if(P.quiz.mode === "exam") startExam(P.keys); else P.quiz = newQuiz(mistakeItems(P.mkey), "mist"); }
   });
+  function refreshPracticeSelection(){
+    const y=window.scrollY, key=document.activeElement?.dataset.sel;
+    renderPractice(sub);
+    if(key) [...el.querySelectorAll('[data-sel]')].find(input=>input.dataset.sel===key)?.focus({preventScroll:true});
+    window.scrollTo({top:y,behavior:'instant'});
+  }
+  const gradeSelect=el.querySelector('[data-quiz-grade]');
+  if(gradeSelect)gradeSelect.onchange=()=>{selectGrade(gradeSelect.value);renderGradeNav();P.search='';renderPractice(sub);};
+  const subjectSelect=el.querySelector('[data-quiz-subject]');
+  if(subjectSelect)subjectSelect.onchange=()=>{P.subj=subjectSelect.value;P.search='';store.set('diab-exam-subj',P.subj);renderPractice(sub);};
+  const filterUnits=()=>{
+    const query=normalizeSearch(P.search);let found=0;
+    el.querySelectorAll('[data-quiz-chapter]').forEach(chapter=>{
+      let matches=0;
+      chapter.querySelectorAll('[data-unit-title]').forEach(label=>{const show=label.dataset.unitTitle.includes(query);label.hidden=!show;if(show)matches++;});
+      chapter.hidden=!matches;found+=matches;if(query&&matches)chapter.open=true;
+    });
+    const notice=el.querySelector('[data-quiz-no-results]');if(notice)notice.hidden=found>0;
+  };
+  const search=el.querySelector('[data-quiz-search]');
+  if(search){search.oninput=()=>{P.search=search.value;filterUnits();};filterUnits();}
+  el.querySelectorAll('[data-quiz-chapter]').forEach(chapter=>chapter.ontoggle=()=>{if(!P.search)P.chapters[subj.id+'/'+chapter.dataset.quizChapter]=chapter.open;});
+  el.querySelectorAll('[data-scope]').forEach(button=>button.onclick=()=>{keys.forEach(key=>button.dataset.scope==='all'?P.sel.add(key):P.sel.delete(key));save();refreshPracticeSelection();});
+
   el.querySelectorAll("[data-subj]").forEach(b => b.onclick = () => { P.subj = b.dataset.subj; store.set("diab-exam-subj", P.subj); renderPractice(sub); });
-  el.querySelectorAll("[data-sel]").forEach(b => b.onclick = () => { const k = b.dataset.sel; P.sel.has(k) ? P.sel.delete(k) : P.sel.add(k); save(); renderPractice(sub); });
+  el.querySelectorAll("[data-sel]").forEach(b => b.onclick = () => { const k = b.dataset.sel; P.sel.has(k) ? P.sel.delete(k) : P.sel.add(k); save(); refreshPracticeSelection(); });
   el.querySelectorAll("[data-chap]").forEach(b => b.onclick = () => {
     const ks = subj.chapters[+b.dataset.chap].keys, on = !ks.every(x => P.sel.has(x));
-    ks.forEach(x => on ? P.sel.add(x) : P.sel.delete(x)); save(); renderPractice(sub);
+    ks.forEach(x => on ? P.sel.add(x) : P.sel.delete(x)); save(); refreshPracticeSelection();
   });
   el.querySelectorAll("[data-pn]").forEach(b => b.onclick = () => { P.n = +b.dataset.pn; renderPractice(sub); });
   el.querySelectorAll("[data-pw]").forEach(b => b.onclick = () => { P.wx = +b.dataset.pw; renderPractice(sub); });
@@ -1121,7 +1158,7 @@ function weekView(s, day){
 }
 function renderSchedule(parts){
   const el = $("#schedule");
-  const nav = `<nav class="seg pseg four" aria-label="Εξάσκηση"><a href="#practice">Διαγώνισμα</a><a href="#practice/mistakes">Τα λάθη μου</a><a href="#timer">Χρονόμετρο</a><a href="#schedule" aria-current="page">Πρόγραμμα</a></nav>`;
+  const nav = `<nav class="seg pseg four" aria-label="Δημιουργία quiz"><a href="#practice">Διαγώνισμα</a><a href="#practice/mistakes">Τα λάθη μου</a><a href="#timer">Χρονόμετρο</a><a href="#schedule" aria-current="page">Πρόγραμμα</a></nav>`;
   const today = new Date().getDay();
   if(SCH.day === null) SCH.day = today >= 1 && today <= 5 ? today - 1 : 0;
   const saved = loadSchedule();
@@ -1148,7 +1185,7 @@ function renderSchedule(parts){
       ${SCH.msg ? `<p class="pnote" role="status">${esc(SCH.msg)}</p>` : ""}
       <p class="pnote">Ο σύνδεσμος περιέχει μόνο το πρόγραμμα. Δεν ανεβαίνει πουθενά: όποιος τον ανοίξει το βλέπει και διαλέγει αν θα το κρατήσει.</p>`;
   } else {
-    body = `<div class="hero"><span class="ref">Εξάσκηση</span><h2 class="ct">Το πρόγραμμά μου</h2><p>Γράψε το εβδομαδιαίο πρόγραμμα της τάξης σου. Μένει μόνο σε αυτή τη συσκευή. Αν σου έστειλαν σύνδεσμο με το πρόγραμμα, άνοιξέ τον και θα το βρεις έτοιμο.</p></div>
+    body = `<div class="hero"><span class="ref">Οργάνωση μελέτης</span><h2 class="ct">Το πρόγραμμά μου</h2><p>Γράψε το εβδομαδιαίο πρόγραμμα της τάξης σου. Μένει μόνο σε αυτή τη συσκευή. Αν σου έστειλαν σύνδεσμο με το πρόγραμμα, άνοιξέ τον και θα το βρεις έτοιμο.</p></div>
       <button class="btn" data-sch="edit">Γράψε το πρόγραμμα</button>`;
   }
   el.innerHTML = nav + body;
@@ -1243,114 +1280,6 @@ $("#gsheet").addEventListener("cancel", e => { e.preventDefault(); closeGrammar(
 $("#gsheet").addEventListener("click", e => { if(e.target === e.currentTarget) closeGrammar(); });
 window.addEventListener("popstate", () => { const d = $("#gsheet"); if(d.open) d.close(); });
 
-/* Notes upload */
-let tsWidget = null, tsToken = "", photoBlob = null;
-/* Τα μαθήματα της Β΄ με βιβλίο, και οι ενότητες του βιβλίου τους. Η τιμή κάθε ενότητας είναι το κλειδί της, π.χ. "B/math/0/2". */
-const sendSubjects = () => getGrade("B").subjects.filter(s => s.books.length && !INFO_ONLY[s.id]);
-function sectionOptions(sid, sel){
-  const s = gradeSubject("B", sid);
-  return (s.bookOrder || s.books.map((_, i) => i)).map(bi => [s.books[bi], bi]).map(([b, bi]) => `<optgroup label="${esc(b.title)}">${b.sections.map((x, si) => { const key = `B/${sid}/${bi}/${si}`; if(b.reference || x.kind) return ""; return `<option value="${key}"${key === sel ? " selected" : ""}>${esc(x.title)}</option>`; }).join("")}</optgroup>`).join("");
-}
-function renderSend(key){
-  const el = $("#send"), subjects = sendSubjects();
-  let sid = key.split("/")[1];
-  if(!subjects.some(s => s.id === sid)) sid = subjects[0].id;
-  const intro = `<div class="chap"><span class="ref">Βοήθησε να γίνει η σελίδα καλύτερη</span><h2 class="ct">Στείλε τις σημειώσεις σου</h2>
-    <p class="muted">Έχεις γράψει καλές σημειώσεις ή έχεις λύσει μια άσκηση με έξυπνο τρόπο; Βγάλε φωτογραφία και στείλ' την. Θα τη δει ο εκπρόσωπος της τάξης και θα τη χρησιμοποιήσει για να βελτιώσει τις περιλήψεις και τις κάρτες. Οι φωτογραφίες δεν δημοσιεύονται.</p></div>`;
-  if(!UPLOAD.endpoint || !UPLOAD.sitekey){
-    el.innerHTML = intro + `<div class="sheet center"><p style="margin:0">Η αποστολή σημειώσεων ενεργοποιείται σύντομα.</p></div>`;
-    return;
-  }
-  el.innerHTML = intro + `<div class="sheet form">
-    <div class="rules"><p><b>Πριν στείλεις:</b></p>
-      <p>Φωτογράφισε μόνο τις σημειώσεις σου, όχι σελίδες του βιβλίου.</p>
-      <p>Να μη φαίνονται πρόσωπα, ονόματα ή άλλα προσωπικά στοιχεία.</p>
-      <p>Δεν χρειάζεται να γράψεις το όνομά σου.</p></div>
-    <label for="sub">Μάθημα</label>
-    <select id="sub">${subjects.map(x => `<option value="${x.id}"${x.id === sid ? " selected" : ""}>${esc(x.name)}</option>`).join("")}</select>
-    <label for="sec">Ενότητα</label>
-    <select id="sec">${sectionOptions(sid, key)}</select>
-    <label for="note">Σχόλιο (προαιρετικό)</label>
-    <textarea id="note" maxlength="140" placeholder="π.χ. «Έτσι το καταλαβαίνω εγώ το Hooke»"></textarea>
-    <label>Φωτογραφία</label>
-    <label class="pick" id="pickLabel"><input type="file" id="file" accept="image/*"><span id="pickText">Πάτα για φωτογραφία ή επιλογή από τη συλλογή</span></label>
-    <img class="preview" id="prev" alt="Προεπισκόπηση φωτογραφίας" hidden>
-    <div id="ts"></div>
-    <button class="btn" id="sendBtn" disabled>Αποστολή</button>
-    <p class="status" id="status" aria-live="polite"></p>
-  </div>`;
-  photoBlob = null; tsToken = ""; tsWidget = null;
-  $("#sub").onchange = e => { $("#sec").innerHTML = sectionOptions(e.target.value, ""); };
-  $("#file").onchange = onPick;
-  $("#sendBtn").onclick = onSend;
-  loadTurnstile();
-}
-function canSend(){ $("#sendBtn").disabled = !(photoBlob && tsToken); }
-function loadTurnstile(){
-  const render = () => {
-    tsWidget = window.turnstile.render("#ts", { sitekey: UPLOAD.sitekey, action: "upload",
-      callback: t => { tsToken = t; canSend(); }, "expired-callback": () => { tsToken = ""; canSend(); } });
-  };
-  if(window.turnstile){ render(); return; }
-  if(document.getElementById("ts-script")) return;
-  const sc = document.createElement("script");
-  sc.id = "ts-script"; sc.async = true;
-  sc.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
-  sc.onload = render;
-  document.head.appendChild(sc);
-}
-async function toJpeg(file){
-  /* Ξαναζωγραφίζουμε την εικόνα σε canvas: μικραίνει, και χάνονται τα EXIF (π.χ. τοποθεσία GPS) και ό,τι άλλο κρυμμένο έχει το αρχείο. */
-  let src;
-  try { src = await createImageBitmap(file, {imageOrientation:"from-image"}); }
-  catch(e){ src = await new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = rej; im.src = URL.createObjectURL(file); }); }
-  const w = src.width, h = src.height, k = Math.min(1, 1600 / Math.max(w, h));
-  const cv = document.createElement("canvas");
-  cv.width = Math.max(1, Math.round(w * k)); cv.height = Math.max(1, Math.round(h * k));
-  cv.getContext("2d").drawImage(src, 0, 0, cv.width, cv.height);
-  return await new Promise(r => cv.toBlob(r, "image/jpeg", 0.82));
-}
-async function onPick(e){
-  const f = e.target.files && e.target.files[0];
-  const status = $("#status"); status.textContent = ""; status.className = "status";
-  photoBlob = null; canSend();
-  if(!f) return;
-  if(!f.type.startsWith("image/") || f.size > 25 * 1024 * 1024){ status.textContent = "Διάλεξε μια φωτογραφία (μέχρι 25 MB)."; status.className = "status no"; return; }
-  try {
-    photoBlob = await toJpeg(f);
-    if(!photoBlob || photoBlob.size > 3000000){ photoBlob = null; throw new Error("size"); }
-    const p = $("#prev"); p.src = URL.createObjectURL(photoBlob); p.hidden = false;
-    $("#pickText").textContent = "Άλλαξε φωτογραφία";
-  } catch(err){ status.textContent = "Δεν μπόρεσα να διαβάσω τη φωτογραφία. Δοκίμασε άλλη."; status.className = "status no"; }
-  canSend();
-}
-async function onSend(){
-  const btn = $("#sendBtn"), status = $("#status");
-  btn.disabled = true; status.className = "status"; status.textContent = "Αποστολή…";
-  const fd = new FormData();
-  fd.append("subject", $("#sub").value);
-  fd.append("section", $("#sec").value);
-  fd.append("note", $("#note").value.slice(0, 140));
-  fd.append("photo", photoBlob, "notes.jpg");
-  fd.append("cf-turnstile-response", tsToken);
-  try {
-    const r = await fetch(UPLOAD.endpoint, { method:"POST", body: fd });
-    if(r.ok){
-      status.textContent = "Ευχαριστούμε! Οι σημειώσεις σου στάλθηκαν."; status.className = "status ok";
-      photoBlob = null; $("#prev").hidden = true; $("#file").value = ""; $("#note").value = ""; $("#pickText").textContent = "Πάτα για φωτογραφία ή επιλογή από τη συλλογή";
-    } else if(r.status === 429){
-      status.textContent = "Έστειλες πολλές για σήμερα. Δοκίμασε ξανά αύριο."; status.className = "status no";
-    } else {
-      status.textContent = "Κάτι πήγε στραβά. Δοκίμασε ξανά σε λίγο."; status.className = "status no";
-    }
-  } catch(e){
-    status.textContent = "Δεν υπάρχει σύνδεση. Δοκίμασε ξανά σε λίγο."; status.className = "status no";
-  }
-  tsToken = "";
-  if(window.turnstile && tsWidget !== null) window.turnstile.reset(tsWidget);
-  canSend();
-}
-
 /* Timer */
 const MODES = { study:{min:25, label:"Μελέτη"}, rest:{min:5, label:"Διάλειμμα"} };
 /* Πόσοι γύροι μελέτης τελείωσαν σήμερα. Μένει μόνο σε αυτή τη συσκευή, δεν στέλνεται πουθενά. */
@@ -1419,7 +1348,7 @@ $("#themebtn").onclick = () => {
 drawTheme();
 
 /* Λειτουργία χωρίς internet και «Προσθήκη στην αρχική οθόνη» (βλ. sw.js) */
-if("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")){
+if("serviceWorker" in navigator && window.isSecureContext){
   navigator.serviceWorker.register("sw.js").catch(() => {});
 }
 

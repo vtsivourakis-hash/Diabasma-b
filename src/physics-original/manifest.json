@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-30",
+  "subject": "physics",
+  "grades": [
+    "A",
+    "B",
+    "C"
+  ],
+  "scope": "All remaining teaching lessons in the current Gymnasium catalogue; existing full lessons unchanged.",
+  "counts": {
+    "lessons": 15,
+    "cards": 114,
+    "vocabulary": 82,
+    "quizzes": 166,
+    "worked": 81
+  },
+  "coverage": {
+    "A": 16,
+    "B": 39,
+    "C": 11
+  },
+  "sources": [
+    {
+      "key": "B/physics/0/1",
+      "title": "1.1 Οι φυσικές επιστήμες και η μεθοδολογία τους",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index1_1.html",
+      "sourceFile": "B-physics-0-1.txt",
+      "sha256": "28ca96c9507b985dd6bd8653cbdcc3838a84e0438b6768126e0e1d028e1d5959"
+    },
+    {
+      "key": "B/physics/0/2",
+      "title": "1.2 Η επιστημονική μέθοδος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index1_2.html",
+      "sourceFile": "B-physics-0-2.txt",
+      "sha256": "99a8b6a8f6d4699e3c8f4f6cbe8c2a860e6c81fb874447307afa1a489cd61d82"
+    },
+    {
+      "key": "B/physics/0/6",
+      "title": "2.3 Κίνηση με σταθερή ταχύτητα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index2_3.html",
+      "sourceFile": "B-physics-0-6.txt",
+      "sha256": "ff87fd9b90d61ce9eab74561d5438f49a08731b26cbbc71fdb5b5d6431160f64"
+    },
+    {
+      "key": "B/physics/0/7",
+      "title": "2.4 Κίνηση με μεταβαλλόμενη ταχύτητα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index2_4.html",
+      "sourceFile": "B-physics-0-7.txt",
+      "sha256": "f825a736e8834119fa02d71871501e23435f22432092d6b9441637f25e45886d"
+    },
+    {
+      "key": "B/physics/0/20",
+      "title": "4.6 Πλεύση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index4_6.html",
+      "sourceFile": "B-physics-0-20.txt",
+      "sha256": "f6a9f1d91d101c445ac66f0e73e13d1a871554f0a78b610a46f04f23564e7869"
+    },
+    {
+      "key": "B/physics/0/26",
+      "title": "5.6 Πηγές ενέργειας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index5_6.html",
+      "sourceFile": "B-physics-0-26.txt",
+      "sha256": "c8a22d78a0f0f0a8e5e90472696f7f5c1b54512bd344228acd7a4391e7b7c695"
+    },
+    {
+      "key": "B/physics/0/34",
+      "title": "7.1 Αλλαγές κατάστασης και θερμότητα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index7_1.html",
+      "sourceFile": "B-physics-0-34.txt",
+      "sha256": "2cd8ffdb0cd3f5a52d1789aed6f582356c275b595a8d62af6cd98e7afba2aa24"
+    },
+    {
+      "key": "B/physics/0/35",
+      "title": "7.2 Μικροσκοπική μελέτη των αλλαγών κατάστασης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index7_2.html",
+      "sourceFile": "B-physics-0-35.txt",
+      "sha256": "cc07475796585348dd13bb7662a2bc86935e583615e2afa941cf7d93c5e8c015"
+    },
+    {
+      "key": "B/physics/0/36",
+      "title": "7.3 Εξάτμιση και συμπύκνωση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index7_3.html",
+      "sourceFile": "B-physics-0-36.txt",
+      "sha256": "5a03406dd87931aa6bab26502358962bc492f594ad988a0951f6e7312ccc1d5e"
+    },
+    {
+      "key": "B/physics/0/37",
+      "title": "8.1 Διάδοση θερμότητας με αγωγή",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index8_1.html",
+      "sourceFile": "B-physics-0-37.txt",
+      "sha256": "d2ebfff6476149681e21480e36bc1d98e3ebdc1229f8e9869493d5aba038dc7c"
+    },
+    {
+      "key": "B/physics/0/38",
+      "title": "8.2 Διάδοση θερμότητας με ρεύματα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index8_2.html",
+      "sourceFile": "B-physics-0-38.txt",
+      "sha256": "08235a5663b6c3ec2714f3aa5acc893bd8b82ada3115f57e1482ab0f23dbfcd5"
+    },
+    {
+      "key": "B/physics/0/39",
+      "title": "8.3 Διάδοση θερμότητας με ακτινοβολία",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2204/Fysiki_B-Gymnasiou_html-empl/index8_3.html",
+      "sourceFile": "B-physics-0-39.txt",
+      "sha256": "8f74a9315c76ee7766461d7367e66cf5002148ec09875da811158ef399185287"
+    },
+    {
+      "key": "C/physics/0/9",
+      "title": "Ενότητα 9: Φακοί και οπτικά όργανα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2226/Fysiki_G-Gymnasiou_html-empl/index9.html",
+      "sourceFile": "C-physics-0-9.txt",
+      "sha256": "55722dc7f06aa2ba06d30e822a45b38d9835c026e174631c9d0ef00e5d1d7b98"
+    },
+    {
+      "key": "C/physics/0/10",
+      "title": "Ενότητα 10: Ο ατομικός πυρήνας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2226/Fysiki_G-Gymnasiou_html-empl/index10.html",
+      "sourceFile": "C-physics-0-10.txt",
+      "sha256": "b120af94720440293e5004a1899e0d45a0d1925bd539a61893abc602b98fe0ec"
+    },
+    {
+      "key": "C/physics/0/11",
+      "title": "Ενότητα 11: Πυρηνικές αντιδράσεις",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2226/Fysiki_G-Gymnasiou_html-empl/index11.html",
+      "sourceFile": "C-physics-0-11.txt",
+      "sha256": "1e035bb24a718a437b194a30e45e9b17254e7d4a7f53b25ca43020f98bebdb5a"
+    }
+  ],
+  "protocol": [
+    "Official books used for scope, facts and terminology. Independently authored explanations, examples, questions and worked solutions. No textbook illustrations reused.",
+    "Exact normalized 12-word prose-overlap screen against corresponding downloaded official sections returned zero matches; this does not establish a comprehensive originality or legal audit.",
+    "Independent numerical and conceptual reviews completed. Existing full lessons and book-help preserved."
+  ],
+  "reviewNotes": [
+    "C9 textbook inconsistencies about image size and hyperopia are noted in teacher-check fields; ray geometry and correct eye-image positions are taught. Compound microscope terminology distinguishes a two-lens instrument from a magnifier.",
+    "C10 radiation effects depend on dose and internal/external exposure; penetration alone does not determine risk.",
+    "B26 energy-carrier/source distinction and old depletion forecasts identified in teacher-check note; no current shares or depletion dates asserted.",
+    "C11 binding-energy sign explicitly uses reactants minus products for released energy; nuclear applications are conceptual only."
+  ],
+  "supplementarySources": [
+    "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/farsightedness-hyperopia",
+    "https://www.energy.gov/cmei/fuels/articles/hydrogen-flexible-energy-carrier"
+  ],
+  "referencePages": [
+    "A/physics/0/13",
+    "B/physics/0/0",
+    "C/physics/0/0"
+  ]
+}

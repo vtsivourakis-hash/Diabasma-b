@@ -23,6 +23,102 @@
 @media(max-width:639px){.app-toolbar{padding:3px 0;margin-bottom:10px}.app-tool{min-height:40px;padding-top:6px;padding-bottom:6px}}
 @media(max-width:420px){.app-tool{padding:8px 10px}.app-location{display:none}.app-toolbar{justify-content:space-between}.app-download{align-items:flex-start}}
 
+/* 2026 interface refresh */
+body{background:
+  radial-gradient(circle at 92% 6%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 28rem),
+  radial-gradient(circle at 8% 46%,color-mix(in srgb,#ec4899 7%,transparent),transparent 24rem),var(--paper)}
+.wrap{max-width:1080px}
+header{min-height:58px;padding:4px 0 14px;border-bottom:1px solid color-mix(in srgb,var(--line) 70%,transparent);margin-bottom:0}
+.brand-mark{display:block;text-decoration:none}.logo{box-shadow:0 9px 28px var(--glow),inset 0 0 0 1px rgba(255,255,255,.16)!important}
+header .ttl h1{font-size:19px;letter-spacing:-.025em}.lede{font-size:11px!important;letter-spacing:.025em}
+.app-toolbar{top:0;margin:0 0 20px;padding:10px 0;background:color-mix(in srgb,var(--paper) 90%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.app-tool{border-color:color-mix(in srgb,var(--line) 82%,transparent);background:color-mix(in srgb,var(--card) 88%,transparent);box-shadow:0 5px 16px rgba(21,17,31,.035);transition:transform .15s,border-color .15s}
+.app-tool:hover{border-color:var(--accent);transform:translateY(-1px)}
+.app-download{padding:12px 14px;border-style:dashed;background:color-mix(in srgb,var(--card) 82%,transparent)}
+.app-download strong{font-size:13px}.app-download p{font-size:11px}
+.app-resume{border:0;background:linear-gradient(100deg,color-mix(in srgb,var(--accent) 13%,var(--card)),var(--card));box-shadow:inset 3px 0 0 var(--accent)}
+.hero,.chap{box-shadow:0 22px 55px color-mix(in srgb,var(--accent) 14%,transparent)}
+.subject-card,.book-card,.sheet{box-shadow:0 10px 30px rgba(21,17,31,.035)}
+
+.eyebrow{display:block;margin-bottom:10px;color:var(--accent);font-size:10px;font-weight:900;letter-spacing:.11em;text-transform:uppercase}
+.section-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}.section-heading h3,.quick-card h3{margin:0;font-size:19px}.section-heading>a{font-size:11px;font-weight:800}
+.quick-card p{color:var(--muted);font-size:12px;line-height:1.6}.quick-card .btn{margin:12px 0}.quick-card>small{display:block;margin-top:20px;color:var(--muted);font-size:9px;word-break:break-all}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form-wide{grid-column:1/-1}
+.form-grid label{display:block}.form-grid label>span{display:block;margin-bottom:6px;color:var(--muted);font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+.form-grid input,.form-grid select{width:100%;min-height:46px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:var(--paper);color:var(--text);font:inherit;font-size:14px;box-sizing:border-box}
+.local-note{display:flex;align-items:center;gap:7px;padding:10px 12px;border-radius:10px;background:var(--ok-soft);color:var(--ok)!important;font-size:10px!important}.text-action{display:block;margin:18px auto 0;border:0;background:none;color:var(--muted);font:inherit;font-size:11px;text-decoration:underline;cursor:pointer}.text-action.danger{color:var(--red)}
+
+@media(min-width:1000px){
+  body{padding-left:230px}.wrap{max-width:1120px;padding:28px 38px}
+  nav.tabs{width:230px;padding:118px 20px 24px;background:color-mix(in srgb,var(--nav) 96%,transparent)}
+  .tab{padding:13px 15px}.tab[aria-current="page"]{background:linear-gradient(100deg,var(--glow),transparent);color:var(--accent)}
+}
+@media(max-width:760px){
+}
+@media(max-width:520px){
+  header .lede{display:none}
+  .app-toolbar{display:grid;grid-template-columns:44px 1fr 1fr 54px}.app-toolbar .app-location{display:none}.app-toolbar #app-voice{display:none}.app-toolbar .app-tool{padding:7px 8px}
+  .form-grid{grid-template-columns:1fr}.form-wide{grid-column:auto}
+}
+
+/* Local professional polish: restrained surfaces, clearer Greek typography, simpler controls. */
+:root{
+  --paper:#f6f7fb;--grid:#eef0f5;--card:#fff;--card2:#f2f4f8;--line:#e1e5ed;
+  --text:#171a22;--muted:#687083;--accent:#4f46e5;--ink:#4338ca;--hi:#4f46e5;
+  --glow:rgba(79,70,229,.1);--grad:#4f46e5;--grad-glow:rgba(79,70,229,.18);
+  --hero:linear-gradient(135deg,#312e81,#4338ca);--nav:rgba(255,255,255,.93);--nav-text:#687083;
+  --shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.035)
+}
+:root[data-theme="dark"]{
+  --paper:#0f1117;--grid:#151821;--card:#171a22;--card2:#1e222c;--line:#2b303c;
+  --text:#f3f4f7;--muted:#a3aaba;--accent:#9698ff;--ink:#b4b5ff;--hi:#b4b5ff;
+  --glow:rgba(150,152,255,.12);--grad:#7375ee;--grad-glow:rgba(115,117,238,.2);
+  --hero:linear-gradient(135deg,#242454,#343479);--nav:rgba(15,17,23,.94);--nav-text:#a3aaba;
+  --shadow:0 1px 2px rgba(0,0,0,.2)
+}
+body{background:var(--paper);font-family:"Segoe UI Variable Text","Segoe UI",Inter,system-ui,sans-serif;font-size:16px;line-height:1.62;letter-spacing:0}
+h1,h2,h3,.ct,.big,.tab .lb,.btn,.seg button{font-family:inherit;letter-spacing:-.018em}
+.wrap{max-width:1100px}
+header{min-height:64px;padding:8px 0 12px;border-color:var(--line)}
+header .logo{width:36px;height:36px;border-radius:10px;background:var(--accent);font-family:inherit;font-size:16px;box-shadow:none!important}
+header .ttl h1{font-size:18px;letter-spacing:-.015em}.lede{font-size:12px!important;letter-spacing:0}
+.themebtn{width:38px;height:38px;border-radius:10px}
+.app-toolbar{top:0;gap:7px;margin:0 0 18px;padding:9px 0;background:color-mix(in srgb,var(--paper) 94%,transparent);border-color:var(--line)}
+.app-tool{gap:7px;min-height:40px;padding:7px 11px;border-radius:9px;background:var(--card);font-size:12px;font-weight:650;box-shadow:none;transition:border-color .15s,background .15s}
+.app-tool:hover{transform:none;border-color:color-mix(in srgb,var(--accent) 55%,var(--line));background:var(--card2)}
+.app-tool svg{width:17px;height:17px}.icon-tool{width:40px;padding:7px}.timer-tool{font-variant-numeric:tabular-nums}
+.app-download{margin-bottom:16px;padding:11px 13px;border-style:solid;border-radius:12px;background:var(--card)}
+.app-download[hidden],#grade-nav[hidden]{display:none}
+.app-resume{margin-bottom:14px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--card);box-shadow:none;font-size:13px;font-weight:600}
+.hero,.chap,.subject-card,.book-card,.sheet{box-shadow:none}
+.hero{border-radius:16px;background:var(--hero)}.hero::after{display:none}
+.hero .ct{font-size:28px;letter-spacing:-.025em}.hero p{font-size:14px}
+.ref,.eyebrow{text-transform:none;letter-spacing:.015em;font-weight:650}
+.eyebrow{margin-bottom:8px;font-size:11px}.ref{font-size:12px}
+.ct{font-size:26px;letter-spacing:-.022em}
+.btn{padding:13px 17px;border-radius:10px;background:var(--accent);font-size:14px;font-weight:700;letter-spacing:0;box-shadow:none}
+.btn:hover{filter:none;background:color-mix(in srgb,var(--accent) 90%,#000)}
+.btn.ghost{background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.seg{padding:3px;border-radius:11px}.seg button{padding:9px 7px;border-radius:8px;font-size:13px;font-weight:650}
+.item,.sheet,.blk,.qcard,.subject-card,.book-card{border-radius:14px;box-shadow:none}
+.item{padding:13px}.item .tt{font-size:15px;font-weight:600}.toc h3{letter-spacing:.02em;text-transform:none}
+.blk h3,.qcard h3{font-weight:700;letter-spacing:-.018em}
+.opt{border-radius:10px;font-size:15px}.opt .l{border-radius:7px}
+.app-dialog{border-radius:16px;box-shadow:0 24px 80px rgba(0,0,0,.28)}.app-dialog h2{font-family:inherit;font-weight:750;letter-spacing:-.025em}.local-note{border-radius:9px}
+@media(min-width:1000px){
+  body{padding-left:216px}.wrap{max-width:1120px;padding:24px 34px}
+  nav.tabs{width:216px;padding:92px 14px 22px;background:var(--nav);gap:5px}
+  .tab{min-height:44px;padding:10px 12px;border-radius:9px;font-size:14px;font-weight:600}
+  .tab[aria-current="page"]{background:var(--card2);color:var(--text);box-shadow:inset 3px 0 0 var(--accent)}
+}
+@media(max-width:760px){
+}
+@media(max-width:520px){
+  .app-toolbar{grid-template-columns:40px 1fr 1fr 50px}.app-toolbar #app-home{display:none}
+  .app-tool{padding:7px 9px}.app-tool span{font-size:11px}
+}
+
+
 /* «Άκουσε»: όσο διαβάζει, η πάνω μπάρα γίνεται χειριστήριο. Η πρόταση που ακούγεται φωτίζεται. */
 .app-player{position:fixed;top:0;left:0;right:0;z-index:50;max-width:600px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:5px;padding:calc(8px + env(safe-area-inset-top,0px)) 8px 8px;background:var(--paper);border-bottom:1px solid var(--line)}
 .app-player[hidden]{display:none}

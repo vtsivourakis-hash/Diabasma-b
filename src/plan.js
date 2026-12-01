@@ -130,6 +130,7 @@ function resumeHtml(){
   if(!last) return "";
   const sid = last.hash.split("/")[2];
   return `<a class="pl-row pl-resume" href="${esc(last.hash)}">${subjectIcon(sid)}<span class="pl-t"><small>Συνέχισε</small><b>${esc(last.title)}</b></span><span class="pl-go" aria-hidden="true">›</span></a>`;
+
 }
 
 /* Η αρχική: τι έχεις την επόμενη σχολική μέρα και ποια διαγωνίσματα έρχονται */
@@ -140,7 +141,8 @@ function renderTomorrow(){
   const row = (sid, skip = true) => {
     const s = gradeSubject(selectedGrade, sid), keys = unitsOf(sid), sug = keys.length ? suggestUnit(sid) : null, test = day.tests.includes(sid);
     const sub = sug ? `${lastUnit(sid) ? "Συνέχεια" : "Ξεκίνα"}: ${unitLabel(sug)}` : "Άνοιξε το βιβλίο του μαθήματος";
-    return `<li class="pl-item"><a class="pl-row" href="${keys.length ? "#plan/" + sid : courseHref(selectedGrade, sid)}">${subjectIcon(sid)}<span class="pl-t"><b>${esc(s.name)}${test ? ` <span class="pl-badge">Διαγώνισμα</span>` : ""}</b><small>${sub}</small></span><span class="pl-go" aria-hidden="true">›</span></a>${skip ? `<button class="pl-x" data-pl-skip="${sid}" aria-label="Δεν το έχουμε ${soon ? "αύριο" : WEEK_ACC[wd]}: ${esc(s.name)}">✕</button>` : ""}</li>`;
+    return `<li class="pl-item"><a class="pl-row" href="${keys.length ? "#plan/" + sid : courseHref(selectedGrade, sid)}">${subjectIcon(sid)}<span class="pl-t"><b>${esc(s.name)}${test ? ` <span class="pl-badge">Διαγώνισμα</span>` : ""}</b><small>${sub}</small></span><span class="pl-go" aria-hidden="true">${UI_ICONS.next}</span></a>${skip ? `<button class="pl-x" data-pl-skip="${sid}" aria-label="Δεν το έχουμε ${soon ? "αύριο" : WEEK_ACC[wd]}: ${esc(s.name)}">✕</button>` : ""}</li>`;
+
   };
   const n = day.ids.length;
   /* Χωρίς πρόγραμμα και χωρίς τίποτα για αύριο (π.χ. πρώτη επίσκεψη): τα μαθήματα της τάξης που έχουν κάρτες, με τη σειρά των βιβλίων */
@@ -148,28 +150,38 @@ function renderTomorrow(){
   const lead = n ? `Έχεις ${n === 1 ? "1 μάθημα" : n + " μαθήματα"}. Διάλεξε από πού θα ξεκινήσεις. Λίγο κάθε μέρα φτάνει.`
     : sched ? "Δεν έχεις μαθήματα στο πρόγραμμα για αυτή τη μέρα. Πρόσθεσε κάτι αν χρειάζεται." : "Διάλεξε ένα μάθημα και ξεκίνα. Αν γράψεις το πρόγραμμα της τάξης σου, εδώ θα βλέπεις κάθε μέρα τι έχεις.";
   const subjects = getGrade(selectedGrade).subjects.filter(s => !INFO_ONLY[s.id] || s.books.some(b => b.own));
-  const form = PL.add ? `<form class="sheet pl-form" id="pl-form">
+  const form = !subjects.length ? `<p class="pnote">Τα μαθήματα της τάξης σου ετοιμάζονται. Μπορείς να γράψεις το πρόγραμμά σου με την επιλογή «Άλλο…».</p>` : PL.add ? `<form class="sheet pl-form" id="pl-form">
       <h3 class="pl-h">Κάτι άλλο</h3>
       <div class="seg" role="group" aria-label="Τι έχεις"><button type="button" data-pl-kind="study" aria-pressed="${PL.add.kind === "study"}">Διάβασμα</button><button type="button" data-pl-kind="test" aria-pressed="${PL.add.kind === "test"}">Διαγώνισμα</button></div>
       <label class="pl-field"><span>Μάθημα</span><select id="pl-sid">${subjects.map(s => `<option value="${s.id}"${s.id === PL.add.sid ? " selected" : ""}>${esc(s.name)}</option>`).join("")}</select></label>
       <label class="pl-field"><span>Πότε</span><input type="date" id="pl-date" min="${ymd(new Date())}" value="${PL.add.date}" required></label>
       <div class="row"><button class="btn" type="submit">Πρόσθεσε</button><button class="btn ghost" type="button" data-pl-cancel>Άκυρο</button></div>
-    </form>` : `<button class="pl-add" data-pl-add>+ Κάτι άλλο: διάβασμα ή διαγώνισμα</button>`;
-  el.innerHTML = `<div class="hero"><span class="ref">${dayName(date)}</span><h2 class="ct">${soon ? "Για αύριο" : "Για " + WEEK_ACC[wd]}</h2><p>${lead}</p></div>
+    </form>` : `<button class="pl-add" data-pl-add>+ Προσθήκη μαθήματος ή διαγωνίσματος</button>`;
+  const icon = (paths,cls='') => `<svg class="i ${cls}" viewBox="0 0 24 24" aria-hidden="true">${paths}</svg>`;
+  const bookIcon = icon('<path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/>');
+  el.innerHTML = `<div class="home-heading"><div><h2>Το διάβασμα, σε τάξη.</h2><p>Μικρά βήματα. Καθαρό μυαλό. Ο δικός σου ρυθμός.</p></div><span class="date-pill">${dayName(date)}</span></div>
+    <div class="home-layout"><div class="home-main">
+    <section class="home-focus"><span class="eyebrow">${soon ? 'Το πλάνο για αύριο' : 'Το επόμενο σχολικό σου βήμα'}</span>${icon('<path d="m12 3 2.6 5.3 5.9.9-4.3 4.2 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.3-4.2 5.9-.9Z"/>','focus-symbol')}
+      <h3>${n ? 'Έτοιμος για ' + (soon?'αύριο;':WEEK_ACC[wd]+';') : sched ? 'Χώρος για μια ανάσα.' : 'Κάθε καλή αρχή<br>θέλει ένα πλάνο.'}</h3><p>${lead}</p>
+      <a class="btn" href="${n ? (unitsOf(day.ids[0]).length ? '#plan/'+day.ids[0] : courseHref(selectedGrade,day.ids[0])) : sched ? '#class/'+selectedGrade : '#schedule'}">${n?'Ξεκίνα το διάβασμα':sched?'Βρες ένα μάθημα':'Φτιάξε το πρόγραμμά σου'}</a>
+    </section>
     ${upcomingTests().map(t => `<ul class="pl-list"><li class="pl-item"><a class="pl-row" href="#test/${t.id}">${subjectIcon(t.sid)}<span class="pl-t"><b>${esc(gradeSubject(t.g, t.sid).name)} <span class="pl-badge">Διαγώνισμα</span></b><small>${esc(t.title)} · ${dayName(t.date)} · ${whenText(t.date)}</small></span><span class="pl-go" aria-hidden="true">›</span></a></li></ul>`).join("")}
     ${resumeHtml()}
     ${lookBackHtml()}
-    ${n ? `<ul class="pl-list">${day.ids.map(sid => row(sid)).join("")}</ul>` : ""}
+    <div class="home-section-head"><h3>${soon ? 'Τα μαθήματα για αύριο' : 'Τα επόμενα μαθήματα'}</h3><span>${n ? n+' μαθήματα' : 'Το δικό σου πλάνο'}</span></div>
+    ${n ? `<ul class="pl-list">${day.ids.map(sid => row(sid)).join("")}</ul>` : `<div class="home-empty">${bookIcon}<h3>${sched?'Δεν έχεις προσθέσει μαθήματα.':'Τα μαθήματά σου θα εμφανίζονται εδώ.'}</h3><p>${sched?'Πρόσθεσε ένα μάθημα ή διάλεξε κάτι για επανάληψη.':'Συμπλήρωσε το εβδομαδιαίο πρόγραμμα ή πρόσθεσε ένα μάθημα παρακάτω.'}</p></div>`}
     ${all.length ? `<h3 class="pl-h">Μαθήματα της ${getGrade(selectedGrade).label.split(" ")[0]}</h3><ul class="pl-list">${all.map(sid => row(sid, false)).join("")}</ul>` : ""}
+
     ${day.skipped.length ? `<p class="pnote">Κρυμμένα για αυτή τη μέρα: ${day.skipped.map(id => esc(gradeSubject(selectedGrade, id).name)).join(", ")}. <button class="linkbtn" data-pl-unskip>Φέρ' τα πίσω</button></p>` : ""}
     ${form}
-    ${tests.length ? `<h3 class="pl-h">Έρχεται</h3><ul class="pl-list">${tests.map(e => {
+    </div><aside class="home-aside"><section class="aside-card"><h3>Συγκέντρωση για 25′</h3><p>Ένα μάθημα τη φορά. Βάλε χρονόμετρο και κράτα λίγο χρόνο για διάλειμμα.</p><a class="btn ghost" href="#timer">Άνοιγμα χρονομέτρου</a></section>
+    <section class="aside-card"><h3>Με ένα πάτημα</h3><div class="quick-links"><a href="#class/${selectedGrade}">${bookIcon}Όλα τα μαθήματα</a><a href="#practice">${icon('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/>')}Δημιουργία quiz</a><a href="#calendar">${icon('<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4m8-4v4M4 10h16"/>')}Ημερολόγιο</a><a href="#schedule">${icon('<path d="M8 5h12M8 12h12M8 19h12M3 5h1M3 12h1M3 19h1"/>')}Το πρόγραμμά μου</a></div></section>
+    ${tests.length ? `<section class="aside-card"><h3>Επόμενα διαγωνίσματα</h3><ul class="pl-list">${tests.map(e => {
       const s = gradeSubject(selectedGrade, e.sid), has = unitsOf(e.sid).length;
       return `<li class="pl-item"><a class="pl-row" href="${has ? "#plan/" + e.sid : courseHref(selectedGrade, e.sid)}">${subjectIcon(e.sid)}<span class="pl-t"><b>${esc(s.name)}</b><small>Διαγώνισμα · ${dayName(e.date)} · ${whenText(e.date)}</small></span><span class="pl-when">${Math.max(0, daysTo(e.date))}<small>${daysTo(e.date) === 1 ? "μέρα" : "μέρες"}</small></span></a><button class="pl-x" data-pl-del="${e.sid}|${e.date}" aria-label="Αφαίρεση του διαγωνίσματος: ${esc(s.name)}">✕</button></li>`;
-    }).join("")}</ul>` : ""}
-    ${sched ? `<div class="row"><a class="btn ghost" href="#schedule">Το πρόγραμμά μου</a><a class="btn ghost" href="#calendar">Το ημερολόγιό μου</a></div><a class="btn ghost" href="#day">Η μέρα μου</a>` : `<a class="btn${first ? " ghost" : ""}" href="#schedule">Γράψε το πρόγραμμά σου</a>${first ? `<p class="pnote">Με το πρόγραμμα, το Αύριο δείχνει μόνο τα μαθήματα της επόμενης μέρας.</p>` : ""}<a class="btn ghost" href="#day">Η μέρα μου</a>`}
-    <p class="pnote center">Το πρόγραμμα και ό,τι προσθέτεις μένουν μόνο σε αυτή τη συσκευή.</p>
-    <p class="pnote center">Πώς δουλεύει η σελίδα; <button class="linkbtn" type="button" data-tour-start>Ξενάγηση</button></p>`;
+    }).join("")}</ul></section>` : ""}
+    <a class="btn ghost" href="#day">Η μέρα μου</a></aside></div><div class="home-footnote"><span>Το πλάνο σου αποθηκεύεται σε αυτή τη συσκευή.</span><button class="linkbtn" type="button" data-tour-start>Πώς λειτουργεί;</button></div>`;
+
 
   bindLookBack(el);
   const plan = loadPlan();
@@ -382,7 +394,7 @@ function renderChooser(sid){
     : `Ξεκίνα από την <b>${unitLabel(sug)}</b> ή τσέκαρε ό,τι κάνατε στην τάξη.`;
   const n = sel.size, studyBtn = `<button class="btn${test ? " ghost" : ""}" data-pl-study${n ? "" : " disabled"}>${n > 1 ? `Διάβασμα για αύριο (${n} ενότητες)` : "Διάβασμα για αύριο"}</button>`;
   const prepBtn = `<button class="btn${test ? "" : " ghost"}" data-pl-prep${n ? "" : " disabled"}>Προετοιμασία για διαγώνισμα</button>`;
-  el.innerHTML = `<a class="back" href="#tomorrow">← Αύριο</a>
+  el.innerHTML = `<a class="back" href="#tomorrow">${UI_ICONS.back}Αύριο</a>
     <div class="pl-head">${subjectIcon(sid)}<div><h2 class="ct">${esc(g.name)}</h2><p class="pl-sub">${test ? `Διαγώνισμα ${dayName(test.date)} · ${whenText(test.date)}` : "Τι κάνατε στην τάξη;"}</p></div></div>
     ${allItems(sid).length ? `<div class="sheet fd-list"><h3 class="pl-h">Τα μαθήματά σου</h3>${lessonsOf(sid).map(l => `<a class="fd-row" href="#les/${l.id}"><span class="pl-t"><b>${esc(l.name)}</b><small>${l.items.length} κομμάτια</small></span><span aria-hidden="true">›</span></a>`).join("")}<a class="btn${lessonsOf(sid).length ? " ghost" : ""}" href="#build/${sid}">+ Φτιάξε το μάθημά σου</a><p class="pnote">Διάλεξε κείμενο, λεξιλογικά, γραμματική και συντακτικό από όποια ενότητα, όπως τα κάνατε στην τάξη.</p></div>` : ""}
     ${upcomingTests().filter(t => t.sid === sid).map(t => `<a class="pl-note" href="#test/${t.id}">Για το <b>${esc(t.title.toLowerCase())}</b> (${dayName(t.date)}) υπάρχει έτοιμη σελίδα με την ύλη του →</a>`).join("")}
@@ -419,7 +431,8 @@ function touchHint(flag, at, text){
   if(PL[flag] === undefined) PL[flag] = at;
   return PL[flag] === at ? `<p class="fc-hint">${text}</p>` : "";
 }
-const PART_NAME = {think:"Σκέψου πρώτα", idea:"Η ιδέα", life:"Στη ζωή", fig:"Στο σχήμα", try:"Δοκίμασε", check:"Το κατάλαβες;", def:"Για το διαγώνισμα", voc:"Λέξεις"};
+const PART_NAME = {think:"Σκέψου πρώτα", idea:"Εξήγηση", life:"Παράδειγμα", fig:"Σχήμα", try:"Άσκηση", check:"Ερώτηση", def:"Να θυμάσαι", voc:"Λεξιλόγιο"};
+
 const deckCache = {};
 function deckOf(key){
   if(deckCache[key]) return deckCache[key];
@@ -450,12 +463,26 @@ function hookList(key, b){
   const list = [...(b.hooks || []).map((t, j) => ({t, id:"b" + j, pin:v.pin.includes(j)})), ...v.own.map((o, j) => ({t:esc(o.t), own:true, id:"o" + j, pin:!!o.pin}))];
   return [...list.filter(x => x.pin), ...list.filter(x => !x.pin)];
 }
-const cardTitle = (key, c) => c.b ? (C[key] ? c.b.h : esc(c.b.h)) : c.voc ? "Λέξεις" : "Όλη η ενότητα";
+const cardTitle = (key, c) => c.b ? (C[key] ? c.b.h : esc(c.b.h)) : c.voc ? "Λεξιλόγιο" : "Τελική εξάσκηση";
 const cardMarks = key => store.get("diab-cards", {})[key] || {};
 function markCard(key, i, v){ const all = store.get("diab-cards", {}), m = all[key] || (all[key] = {}); if(m[i] !== v){ m[i] = v; store.set("diab-cards", all); } }
 function cardProgress(key){ const m = cardMarks(key), n = deckOf(key).length; return { n, ok:Object.keys(m).filter(i => i < n && m[i] === 1).length, seen:Object.keys(m).filter(i => i < n).length }; }
 /* Η κατάσταση της ενότητας σε αυτή την επίσκεψη: μέρος ανά κάρτα, παραδείγματα και βοήθειες που άνοιξαν, απαντήσεις */
-const unitState = key => PL.u[key] || (PL.u[key] = { part:{}, life:{}, ti:{}, hints:{}, ans:{}, quiz:{}, alt:{}, think:{}, pred:{}, mode:{}, step:{}, seq:{}, review:null, anim:"" });
+function savedCardPosition(key){
+  const value=store.get('diab-card-position',{})[key], deck=deckOf(key);
+  return value&&Number.isInteger(value.card)&&deck[value.card]&&Number.isInteger(value.part)&&
+    value.part>=0&&value.part<deck[value.card].parts.length ? {...value,page:Number.isInteger(value.page)&&value.page>=0?value.page:0} : null;
+}
+function saveCardPosition(key,card,part,page=0){
+  const all=store.get('diab-card-position',{});all[key]={card,part,page};store.set('diab-card-position',all);
+}
+const unitState = key => {
+  if(!PL.u[key]){
+    const saved=savedCardPosition(key);
+    PL.u[key]={part:saved?{[saved.card]:saved.part}:{},pg:saved?{[saved.card+':'+deckOf(key)[saved.card].parts[saved.part]]:saved.page||0}:{},life:{},ti:{},hints:{},ans:{},quiz:{},alt:{},think:{},pred:{},mode:{},step:{},seq:{},review:null,anim:""};
+  }
+  return PL.u[key];
+};
 /* «Δοκίμασε» σε τρεις τρόπους: «Δες πώς» (η λύση βήμα βήμα), «Με τη σειρά» (ο μαθητής βάζει τα βήματα στη σειρά)
    και «Μόνος σου» (στο τετράδιο, με βοήθειες). Η πρώτη άσκηση της κάρτας ανοίγει στο «Δες πώς», η δεύτερη στο «Με τη σειρά»
    όπου γίνεται, οι επόμενες στο «Μόνος σου». Η σειρά γίνεται με 3+ βήματα, στα Μαθηματικά και στη Φυσική ή με "seq": true. */
@@ -466,10 +493,11 @@ function defaultMode(key, k, e){
   return "own";
 }
 
+
 function renderStudy(key, parts){
   if(ALIAS[key]){ location.replace("#study/" + ALIAS[key]); return; }
   const u = unitData(key);
-  if(!u || !u.quiz?.length || !SHOWN_GRADES.includes(key[0])){ location.replace("#tomorrow"); return; }
+  if(!u || !u.quiz?.length || !SHOWN_GRADES.includes(key.split('/')[0])){ location.replace("#tomorrow"); return; }
   const sid = key.split("/")[1], last = store.get("diab-last-unit", {});
   if(last[sid] !== key){ last[sid] = key; store.set("diab-last-unit", last); }
   noteDay(key);
@@ -488,25 +516,31 @@ function renderStudy(key, parts){
 function unitFeed(key){
   const el = $("#plan"), sid = key.split("/")[1], deck = deckOf(key), m = cardMarks(key), p = cardProgress(key), s = unitState(key);
   s.review = null;
-  const now = deck.findIndex((c, i) => m[i] !== 1), T = t => unitText(key, t);
+  const now = deck.findIndex((c, i) => m[i] !== 1), resume=savedCardPosition(key), start=resume?resume.card:now<0?0:now, T = t => unitText(key, t);
   const meta = c => [c.parts.includes("fig") && "Σχήμα", c.ex.length && (c.ex.length === 1 ? "1 άσκηση" : c.ex.length + " ασκήσεις"), c.qs.length && (c.qs.length === 1 ? "1 ερώτηση" : c.qs.length + " ερωτήσεις")].filter(Boolean).join(" · ");
   const oldFeed = () => `${unitData(key).text || unitData(key).explain ? `<ul class="pl-list">${unitData(key).text ? `<li class="pl-item"><a class="pl-row" href="#study/${key}/text">${subjectIcon(sid)}<span class="pl-t"><b>Το κείμενο, λέξη λέξη</b><small>${unitData(key).text.parts.length} κομμάτια, με τη μετάφραση</small></span><span class="pl-go" aria-hidden="true">›</span></a></li>` : ""}${unitData(key).text?.tqi ? `<li class="pl-item"><a class="pl-row" href="#study/${key}/tq/0">${subjectIcon(sid)}<span class="pl-t"><b>Κατάλαβες το κείμενο;</b><small>${unitData(key).text.tqi.length} ερωτήσεις κατανόησης</small></span><span class="pl-go" aria-hidden="true">›</span></a></li>` : ""}${(unitData(key).explain || []).map(e => `<li class="pl-item"><a class="pl-row" href="#study/${key}/x/${e.id}">${subjectIcon(sid)}<span class="pl-t"><b>${esc(e.h)}</b><small>${KIND_NAME[e.kind]} · βήμα βήμα, ${e.steps.length} οθόνες και ${e.qi.length} ερωτήσεις</small></span><span class="pl-go" aria-hidden="true">›</span></a></li>`).join("")}</ul>` : ""}
     <div class="fd-grid">${deck.map((c, i) => {
       const st = m[i] === 1 ? `<span class="fd-st ok" aria-label="Το κατάλαβες">✓</span>` : m[i] === 2 ? `<span class="fd-st again" aria-label="Θέλει μια ματιά ακόμα">↻</span>` : "";
       const teaser = c.b ? (c.b.think ? `<span class="fd-t fd-q">${C[key] ? strip(c.b.think.q) : esc(c.b.think.q)}</span>` : c.b.f ? `<span class="fd-f">${c.b.f}</span>` : `<span class="fd-t">${C[key] ? strip(c.b.t) : esc(c.b.t)}</span>`) : `<span class="fd-t">${c.voc ? "Οι λέξεις της ενότητας" : "Ασκήσεις και ερωτήσεις από όλη την ενότητα"}</span>`;
-      return `<a class="fd-tile${i === now ? " now" : ""}${c.b && c.b.warn ? " warn" : ""}" href="#study/${key}/c/${i}"><span class="fd-h"><span class="fd-n">${i + 1}${i === now ? " · Εδώ είσαι" : c.b && c.b.warn ? " · Προσοχή" : ""}</span>${st}</span>${teaser}<b>${cardTitle(key, c)}</b>${meta(c) ? `<small>${meta(c)}</small>` : ""}</a>`;
+      return `<a class="fd-tile${i === now ? " now" : ""}${c.b && c.b.warn ? " warn" : ""}" href="#study/${key}/c/${i}" data-reader-start="${i}"><span class="fd-h"><span class="fd-n">${i + 1}${i === now ? " · Εδώ είσαι" : c.b && c.b.warn ? " · Προσοχή" : ""}</span>${st}</span>${teaser}<b>${cardTitle(key, c)}</b>${meta(c) ? `<small>${meta(c)}</small>` : ""}</a>`;
     }).join("")}<a class="fd-tile fd-end" href="#study/${key}/end"><span class="fd-h"><span class="fd-n">Τέλος</span></span><b>Τι κατάλαβα και τι θέλει μια ματιά ακόμα</b></a></div>`;
   const test = PL.testFrom && testOf(PL.testFrom);
-  el.innerHTML = `<a class="back" href="${test ? "#test/" + test.id : unitsOf(sid).length ? "#plan/" + sid : "#tomorrow"}">← ${test ? esc(test.title) : unitName(key)}</a>
+  el.innerHTML = `<a class="back" href="${test ? "#test/" + test.id : unitsOf(sid).length ? "#plan/" + sid : "#tomorrow"}">${UI_ICONS.back}${test ? esc(test.title) : unitName(key)}</a>
     <div class="pl-title"><span class="ref">${unitName(key)}${unitNum(key) ? " · " + unitNum(key).replace(" · ", "") : ""}</span><h2 class="ct">${unitTitle(key)}</h2></div>
     ${unitStatus(key, p)}
     <div class="fd-prog"><div class="bar" role="img" aria-label="${p.ok} από ${p.n} κάρτες"><i style="width:${Math.round(p.ok / p.n * 100)}%"></i></div><span>${p.ok} από ${p.n} τα κατάλαβες</span></div>
     ${unitNo(key) ? tocFeedHtml(key, now) : oldFeed()}
-    <a class="btn" href="#study/${key}/c/${now < 0 ? 0 : now}">${now < 0 ? "Ξανά από την αρχή" : now === 0 && !p.seen ? "Ξεκίνα" : `Συνέχισε από την κάρτα ${now + 1}`}</a>
+    <a class="btn" href="#study/${key}/c/${start}"${resume?'':` data-reader-start="${start}"`}>${now < 0 ? "Ξανά από την αρχή" : now === 0 && !p.seen ? "Ξεκίνα" : `Συνέχισε από την κάρτα ${now + 1}`}</a>
+
     ${bookButton(key)}
     <p class="pnote center">Πάτα μια κάρτα για να ανοίξει σε όλη την οθόνη. <a href="${unitHref(key)}">Όλη η ενότητα σε μία σελίδα</a></p>`;
   bindBookButton(el, key);
   bindUnitStatus(el, key);
+  el.querySelectorAll('[data-reader-start]').forEach(a=>a.onclick=()=>{
+    const i=+a.dataset.readerStart;s.part[i]=0;
+    if(s.pg)delete s.pg[i+':'+deck[i].parts[0]];
+    if(s.alt[i])s.alt[i].open=false;
+  });
   PL.fromFeed = key;
 }
 
@@ -554,18 +588,17 @@ function bindBookButton(el, key){
     location.hash = unitHref(key);
   };
 }
-/* Μία κάρτα σε όλη την οθόνη. ← → τα μέρη της, ↑ ↓ η επόμενη ή η προηγούμενη κάρτα. */
+/* One reading sequence: back/next navigate text, activities, parts and then cards. */
 function cardView(key, i){
   const el = $("#plan"), deck = deckOf(key), c = deck[i], s = unitState(key), u = unitData(key), T = t => unitText(key, t), H = t => C[key] ? t : esc(t), inRun = runAt(`${key}|c|${i}`);
   /* Στο «Ας τα ξαναδούμε» η κάρτα ανοίγει στην ιδέα: το «Σκέψου πρώτα» έχει νόημα μόνο την πρώτη φορά */
   if(s.review && c.parts[0] === "think" && !(s.part[i] > 0)) s.part[i] = 1;
   const parts = c.parts, alt = s.alt[i] && s.alt[i].open, pi = Math.min(s.part[i] || 0, parts.length - 1), part = alt ? "alt" : parts[pi], last = pi === parts.length - 1;
   const order = s.review || deck.map((x, j) => j), at = order.indexOf(i), nextCard = order[at + 1], prevCard = at > 0 ? order[at - 1] : null;
-  if(!alt && last && !c.qs.length && !cardMarks(key)[i]) markCard(key, i, 1);
   /* neutral: επιλογές χωρίς σωστό/λάθος χρώμα («Σκέψου πρώτα», «Με τη σειρά») */
   let body = "", sec = "", prim = "", neutral = part === "think", gated = false;
   const exId = i + "/" + Math.min(s.ti[i] || 0, c.ex.length - 1);
-  const nextLabel = nextCard !== undefined ? "Επόμενη κάρτα ↑" : "Τέλος ενότητας ↑";
+  const nextLabel = nextCard !== undefined ? "Επόμενη κάρτα" : "Ολοκλήρωση ενότητας";
   if(part === "think"){
     const th = c.b.think, p = s.think[i] && s.think[i].picked, has = p !== undefined;
     const ack = has && th.opts && Number.isInteger(th.ok) ? (p === th.ok ? "Καλά το σκέφτηκες." : "Λογικό να το σκεφτείς έτσι. Δες γιατί δεν είναι.") : "";
@@ -574,6 +607,7 @@ function cardView(key, i){
       <div aria-live="polite">${has ? `<div class="fc-then">${ack ? `<p class="fc-ack">${ack}</p>` : ""}<p>${T(th.then)}</p></div>` : ""}</div>`;
     if(!has) prim = th.opts ? `<span class="fc-wait">Διάλεξε μια απάντηση</span>` : `<button class="btn" data-fc="thought">Το σκέφτηκα — δείξε μου</button>`;
   } else if(part === "idea"){
+
     const b = c.b;
     body = `<span class="fc-k k-idea${b.warn ? " warn" : ""}">${b.warn ? "Προσοχή" : PART_NAME.idea}</span><h2>${H(b.h)}</h2>${b.quote ? `<p class="quote" lang="grc">${b.quote}</p>` : ""}<p class="fc-big">${T(b.t)}</p>${b.f ? `<p class="f formula">${b.f}</p>` : ""}`;
     /* Στα Αρχαία: αν το ίδιο τμήμα του βιβλίου έχει εξήγηση «βήμα βήμα», η κάρτα δείχνει τον δρόμο προς αυτήν */
@@ -596,7 +630,8 @@ function cardView(key, i){
     body = `<span class="fc-k k-life">${PART_NAME.life}${list.length > 1 ? ` · ${shown} από ${list.length}` : ""}</span><h2>${H(c.b.h)}</h2>${list.slice(0, shown).map(box).join("")}`;
     neutral = list.slice(0, shown).some(x => typeof x !== "string");
     gated = typeof list[shown - 1] !== "string" && pr[shown - 1] === undefined;
-    if(shown < list.length && !gated) sec = `<button class="fc-sec" data-fc="more">Κι άλλο παράδειγμα</button>`;
+    if(shown < list.length && !gated) prim = `<button class="btn" data-fc="more">Επόμενο παράδειγμα ${shown+1}/${list.length}</button>`;
+
   } else if(part === "fig"){
     body = `<span class="fc-k k-fig">${PART_NAME.fig}</span><h2>${H(c.b.h)}</h2>${figure(c.b.fig)}`;
   } else if(part === "try"){
@@ -629,18 +664,18 @@ function cardView(key, i){
       ${left && !ans ? `<button class="btn ghost" data-fc="hint">${shown ? "Κι άλλη βοήθεια" : "Χρειάζομαι βοήθεια"} (${left} ακόμη)</button>` : ""}
       ${ans ? answer : `<button class="btn ghost" data-fc="ans">Έλεγξε την απάντησή σου</button>`}`;
     }
-    if(k < c.ex.length - 1) sec = `<button class="fc-sec" data-fc="nextex">Άλλη μία άσκηση</button>`;
+    if(k < c.ex.length - 1) prim = `<button class="btn" data-fc="nextex">Επόμενη άσκηση ${k+2}/${c.ex.length}</button>`;
+
   } else if(part === "check"){
     const z = s.quiz[i] || (s.quiz[i] = Object.assign(newQuiz(c.qs.map(oi => ({key, oi})), "card"), {wrong:0})), q = z.qs[z.qi], p = z.picked[z.qi], has = p !== undefined;
     const done = Object.keys(z.picked).length === z.qs.length, a = c.b && c.b.alt;
     body = `<span class="fc-k k-check">${PART_NAME.check}${z.qs.length > 1 ? ` · ${z.qi + 1} από ${z.qs.length}` : ""}</span><h2 class="fc-qh">${rich(q.q)}</h2>
       ${q.opts.map((o, j) => `<button class="opt${!has ? "" : o.ok ? " right" + (j === p ? " picked" : "") : j === p ? " wrong picked" : " dim"}" data-fc-opt="${j}"${has ? " disabled" : ""}><span class="l" aria-hidden="true">${has && o.ok ? "✓" : has && j === p ? "✕" : LETTERS[j]}</span><span>${plain(o.t)}</span></button>`).join("")}
       <div aria-live="polite">${has ? `<div class="why">${q.opts[p].ok ? `<b class="y">Σωστά</b>` : `<b class="n">Όχι ακριβώς</b>`}${rich(q.why)}</div>` : ""}</div>
-      ${done ? `<p class="fc-verdict">${z.wrong ? (cardMarks(key)[i] === 1 ? "Με τη δεύτερη ματιά το βρήκες!" : `Δεν πειράζει. Αυτή η κάρτα θα ξανάρθει στο τέλος.${a && !s.alt[i] ? " Ή δες το τώρα αλλιώς." : ""}`) : "Τα βρήκες όλα!"}</p>` : ""}`;
-    if(has && !q.opts[p].ok && a && !s.alt[i]) prim = `<button class="btn" data-fc="alt">Πες το μου αλλιώς</button>`;
-    if(has && z.qi < z.qs.length - 1){ const b = `<button class="${prim ? "fc-sec plain" : "btn"}" data-fc="nextq">Επόμενη ερώτηση</button>`; if(prim) sec = b; else prim = b; }
-    else if(!has) prim = `<span class="fc-wait">Διάλεξε μια απάντηση</span>`;
-    else if(prim) sec = `<button class="fc-sec plain" data-fc="${last ? "down" : "right"}">${last ? "Επόμενη κάρτα" : PART_NAME[parts[pi + 1]]}</button>`;
+      ${done ? `<p class="fc-verdict">${z.wrong ? (cardMarks(key)[i] === 1 ? "Με τη δεύτερη ματιά το βρήκες!" : "Σημειώθηκε για επανάληψη στο τέλος.") : "Τα βρήκες όλα!"}</p>` : ""}`;
+    if(has && !q.opts[p].ok && a) sec = `<button class="fc-sec" data-fc="alt">Δες άλλη εξήγηση</button>`;
+    if(has && z.qi < z.qs.length - 1) prim = `<button class="btn" data-fc="nextq">Επόμενη ερώτηση ${z.qi+2}/${z.qs.length}</button>`;
+    else if(!has) prim = `<button class="btn" type="button" disabled>Διάλεξε μια απάντηση</button>`;
   } else if(part === "def"){
     const hooks = hookList(key, c.b), edit = s.hookEdit === i;
     body = `<span class="fc-k k-def">${PART_NAME.def}</span><h2>${H(c.b.h)}</h2><div class="box defb"><b>${esc(c.b.defLabel || "Στο διαγώνισμα γράφεις")}</b><p class="fc-big">${T(c.b.def)}</p></div>
@@ -650,7 +685,7 @@ function cardView(key, i){
       ${edit ? `<form class="hook-form" data-hook-form><label for="hook-new">Το δικό σου κόλπο</label><textarea id="hook-new" maxlength="200" rows="2" placeholder="Πώς το θυμάσαι εσύ;"></textarea><div class="hook-row"><button class="btn" type="submit">Αποθήκευση</button><button class="fc-sec plain" type="button" data-hook-cancel>Άκυρο</button></div></form>` : `<button class="hook-add" data-hook-add>+ ${hooks.length ? "Πρόσθεσε δικό σου" : "Έχεις δικό σου τρόπο να το θυμάσαι; Γράψ' τον"}</button>`}
       ${hooks.length ? `<p class="hook-note">Καρφίτσωσε όσα σε βοηθούν: μπαίνουν πρώτα και στο τέλος της ενότητας. Μένουν μόνο σε αυτή τη συσκευή.</p>` : ""}</div>`;
   } else if(part === "voc"){
-    body = `<span class="fc-k k-life">${PART_NAME.voc}</span><h2>Οι λέξεις της ενότητας</h2><dl class="fc-voc">${u.vocab.map(v => `<div><dt${C[key] ? ' lang="grc"' : ""}>${H(v[0])}</dt><dd>${H(v[1])}${v[2] ? `<small>${H(v[2])}</small>` : ""}</dd></div>`).join("")}</dl>`;
+    body = `<span class="fc-k k-life">${PART_NAME.voc}</span><h2>${Number.isInteger(u.analysisVocabStart)?"Λέξεις, όροι και χαρακτηρισμοί":"Οι λέξεις της ενότητας"}</h2><dl class="fc-voc">${u.vocab.map(v => `<div><dt${C[key] ? ' lang="grc"' : ""}>${H(v[0])}</dt><dd>${H(v[1])}${v[2] ? `<small>${H(v[2])}</small>` : ""}</dd></div>`).join("")}</dl>`;
   } else if(part === "alt"){
     const a = c.b.alt, st = s.alt[i], f = C[key] ? t => t : esc;
     const aq = a.q && (st.q || (st.q = {opts:shuffle([{t:f(a.q.c), ok:true}, ...a.q.w.map(t => ({t:f(t), ok:false}))])})), p = st.picked, has = p !== undefined;
@@ -660,16 +695,17 @@ function cardView(key, i){
       ${aq ? `<div class="fc-again"><span class="fc-k k-check">Δοκίμασε ξανά</span><h3 class="fc-qh">${T(a.q.q)}</h3>${aq.opts.map((o, j) => `<button class="opt${!has ? "" : o.ok ? " right" : j === p ? " wrong picked" : " dim"}" data-fc-aopt="${j}"${has ? " disabled" : ""}><span class="l" aria-hidden="true">${has && o.ok ? "✓" : has && j === p ? "✕" : LETTERS[j]}</span><span>${plain(o.t)}</span></button>`).join("")}<div aria-live="polite">${has ? `<div class="why">${aq.opts[p].ok ? `<b class="y">Σωστά</b>` : `<b class="n">Όχι ακριβώς</b>`}${T(a.q.why)}</div>${aq.opts[p].ok ? "" : `<p class="fc-verdict">Δεν πειράζει. Αυτή η κάρτα θα ξανάρθει στο τέλος.</p>`}` : ""}</div></div>` : ""}`;
     prim = `<button class="btn" data-fc="back">Πίσω στην κάρτα</button>`;
   }
-  if(!prim) prim = last ? `<button class="btn" data-fc="down">${nextLabel}</button>` : `<button class="btn" data-fc="right">${PART_NAME[parts[pi + 1]]} →</button>`;
-  if(!sec && !alt && !gated && c.b && !["think", "check", "def"].includes(part) && (c.b.alt || (c.b.more || []).length)) sec = `<button class="fc-sec" data-fc="lost">Δεν το κατάλαβα</button>`;
+  if(!prim) prim = last ? `<button class="btn" data-fc="down">${nextLabel}${UI_ICONS.next}</button>` : `<button class="btn" data-fc="right">Συνέχεια: ${PART_NAME[parts[pi + 1]]}${UI_ICONS.next}</button>`;
+  if(!sec && !alt && !gated && c.b && !["think","check","def"].includes(part) && (c.b.alt || (c.b.more || []).length)) sec = `<button class="fc-sec" data-fc="lost">Χρειάζομαι άλλη εξήγηση</button>`;
   const anim = CALM.matches ? "" : s.anim;
   s.anim = "";
   el.innerHTML = `<div class="fc" role="dialog" aria-modal="true" aria-label="${esc(strip(cardTitle(key, c)))}">
-    <div class="pl-segs" style="--n:${parts.length}" role="img" aria-label="Μέρος ${pi + 1} από ${parts.length}">${parts.map((x, j) => `<span class="${j <= pi ? "on" : ""}"></span>`).join("")}</div>
-    <div class="pl-bar"><h2 class="pl-where">${inRun ? `${inRun.at + 1} από ${inRun.list.length} · ${unitShort(key)}` : `Κάρτα ${i + 1} από ${deck.length}`}${s.review ? " · ξανά" : ""}</h2><span class="pl-tools"><button class="pl-round" data-pl-voice aria-label="Διάβασέ το μου φωναχτά"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg></button><button class="pl-round" data-fc="close" aria-label="Πίσω στις κάρτες"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span></div>
-    <section class="fc-body fc-read p-${part}${neutral ? " fc-neutral" : ""}${anim ? " " + anim : ""}"><div class="fc-in">${body}</div></section>
-    <div class="fc-actions">${sec}${prim}</div>
-    ${HAS_KEYS ? `<p class="fc-hint">← → τα μέρη της κάρτας · ↓ η επόμενη κάρτα</p>` : touchHint("swipeHint", key + "/" + i, "Σύρε αριστερά για το επόμενο μέρος, πάνω για την επόμενη κάρτα")}
+    <div class="pl-bar"><button class="fc-close" data-fc="close" type="button">${UI_ICONS.back}Κλείσιμο</button><h2 class="pl-where">${inRun ? `${inRun.at + 1} από ${inRun.list.length} · ${unitShort(key)}` : `Κάρτα ${i + 1} / ${deck.length}`}${s.review ? " · ξανά" : ""}</h2><button class="pl-round" data-pl-voice aria-label="Διάβασέ το μου φωναχτά"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg></button></div>
+    <div class="fc-stepbar"><span id="fc-step-title">${alt?'Άλλη εξήγηση':PART_NAME[part]}</span><span>${alt?'Βοήθεια':`Βήμα ${pi+1} από ${parts.length}`}</span></div>
+    <div class="pl-segs" style="--n:${parts.length}" role="img" aria-label="Βήμα ${pi + 1} από ${parts.length}: ${PART_NAME[part]||'Βοήθεια'}">${parts.map((x, j) => `<span class="${j <= pi ? "on" : ""}" title="${PART_NAME[x]}"></span>`).join("")}</div>
+    <section class="fc-body fc-read p-${part}${neutral ? " fc-neutral" : ""}${anim ? " " + anim : ""}" tabindex="-1" aria-labelledby="fc-step-title"><div class="fc-in">${body}${sec?`<div class="fc-support">${sec}</div>`:''}</div></section>
+    <div class="fc-actions"><button class="fc-previous" type="button" data-fc="previous"${!alt&&pi===0&&prevCard===null?' disabled':''}>${UI_ICONS.back}Πίσω</button>${prim}</div>
+
     <div class="fc-rotate" aria-hidden="true"><p><span>📱</span>Γύρισε το κινητό όρθιο για να διαβάσεις την κάρτα.</p></div>
   </div>`;
 
@@ -682,25 +718,34 @@ function cardView(key, i){
   };
   const card = d => {
     if(inRun){ PL.swipeHint = null; s.anim = d > 0 ? "in-up" : "in-down"; return runStep(d); }
+    if(d>0&&!alt&&last&&!c.qs.length&&!cardMarks(key)[i]) markCard(key,i,1);
     const j = d > 0 ? nextCard : prevCard;
     if(d > 0 && j === undefined){ location.replace("#study/" + key + "/end"); return true; }
     if(j === null || j === undefined) return false;
-    PL.swipeHint = null; s.anim = d > 0 ? "in-up" : "in-down";
+    if(d>0){s.part[j]=0;pg[j+':'+deck[j].parts[0]]=0;}
+    s.anim = d > 0 ? "in-up" : "in-down";
+
     if(s.alt[i]) s.alt[i].open = false;
     location.replace("#study/" + key + "/c/" + j);
     return true;
   };
-  PL.fc = { go, card };
-  keyNav = go;
   const act = {
     right:() => go(1), down:() => card(1),
     more:() => { s.life[i] = (s.life[i] || 0) + 1; cardView(key, i); fcReveal(".fc-new"); },
-    nextex:() => { s.ti[i] = (s.ti[i] || 0) + 1; s.anim = "in-next"; cardView(key, i); },
+    nextex:() => { s.ti[i] = (s.ti[i] || 0) + 1; pg[pgKey]=0;s.anim = "in-next"; cardView(key, i); },
     hint:() => { const id = i + "/" + Math.min(s.ti[i] || 0, c.ex.length - 1); s.hints[id] = (s.hints[id] || 0) + 1; cardView(key, i); fcReveal(".pl-sol li:last-child"); },
     ans:() => { s.ans[i + "/" + Math.min(s.ti[i] || 0, c.ex.length - 1)] = 1; cardView(key, i); fcReveal(".ans"); },
-    nextq:() => { s.quiz[i].qi++; s.anim = "in-next"; cardView(key, i); },
+    nextq:() => { s.quiz[i].qi++;pg[pgKey]=0; s.anim = "in-next"; cardView(key, i); },
     alt:() => { s.alt[i] = { open:true }; s.anim = "in-next"; cardView(key, i); },
     back:() => { s.alt[i].open = false; s.anim = "in-prev"; cardView(key, i); },
+    previous:() => {
+      if(alt){act.back();return;}
+      if((PL.fit?.page||0)>0){go(-1);return;}
+      if(part==='check'&&s.quiz[i]?.qi>0){s.quiz[i].qi--;cardView(key,i);return;}
+      if(part==='try'&&(s.ti[i]||0)>0){s.ti[i]--;pg[pgKey]=0;cardView(key,i);return;}
+      if(go(-1))return;
+      if(prevCard!==null){s.part[prevCard]=deck[prevCard].parts.length-1;card(-1);}
+    },
     /* «Δεν το κατάλαβα»: η άλλη ματιά, αν υπάρχει· αλλιώς ένα ακόμα παράδειγμα */
     step:() => { s.step[exId] = (s.step[exId] || 1) + 1; cardView(key, i); fcReveal(".pl-sol li:last-child"); },
     pshow:b => { (s.pred[i] || (s.pred[i] = {}))[+b.dataset.j] = -1; cardView(key, i); fcReveal(".fc-then"); },
@@ -711,7 +756,12 @@ function cardView(key, i){
     },
     close:() => { if(inRun) location.replace(inRun.base); else if(PL.fromFeed === key) history.back(); else location.replace("#study/" + key); }
   };
-  el.querySelectorAll("[data-fc]").forEach(b => b.onclick = () => act[b.dataset.fc](b));
+  el.querySelectorAll("[data-fc]").forEach(b => b.onclick = () => {
+    act[b.dataset.fc](b);
+    if(['previous','right','down','nextq','nextex','more','back','alt','lost'].includes(b.dataset.fc))
+      requestAnimationFrame(()=>$("#plan .fc-body")?.focus({preventScroll:true}));
+  });
+
   el.querySelectorAll("[data-pl-voice]").forEach(b => b.onclick = () => $("#app-voice").click());
   el.querySelectorAll("[data-fc-opt]").forEach(b => b.onclick = () => {
     const z = s.quiz[i], q = z.qs[z.qi], j = +b.dataset.fcOpt, ok = q.opts[j].ok;
@@ -775,8 +825,17 @@ function cardView(key, i){
   PL.fit = fitCard(el, pg, pgKey, !["check", "alt"].includes(part));
   if(PL.fit && PL.fit.page < PL.fit.pages - 1){
     const b = $(".fc-actions .btn", el);
-    if(b){ b.textContent = "Συνέχεια →"; b.dataset.fc = "right"; b.onclick = () => go(1); }
+    if(b){ b.textContent = `Συνέχεια κειμένου ${PL.fit.page+2}/${PL.fit.pages}`; b.disabled=false;b.dataset.fc = "right"; b.onclick = () => {go(1);requestAnimationFrame(()=>$("#plan .fc-body")?.focus({preventScroll:true}));}; }
   }
+  // Buttons, arrow keys and horizontal swipes all follow the same sequence and question gate.
+  const navigate=d=>{
+    if(d<0){act.previous();return true;}
+    const b=$(".fc-actions .btn",el);if(!b||b.disabled)return false;b.click();return true;
+  };
+  PL.fc={go:navigate,card};keyNav=navigate;
+  if(!alt)saveCardPosition(key,i,pi,PL.fit?.page||0);
+  const previous=$("[data-fc=previous]",el);
+  if(previous&&PL.fit?.page>0)previous.disabled=false;
 }
 /* Η κάρτα χωράει στην οθόνη, χωρίς κύλιση μέσα της. Πρώτα λίγο μικρότερα γράμματα (ως 88%). Αν πάλι δεν χωράει,
    χωρίζεται σε σελίδες σε όρια παραγράφων ή κουτιών (και οι μεγάλες παράγραφοι σε όρια προτάσεων), με «1/2» πάνω δεξιά.
@@ -921,57 +980,56 @@ window.addEventListener("resize", () => { clearTimeout(fitTimer); fitTimer = set
 /* Η «Περίληψη» στη σελίδα της ενότητας: τα θέματα ως λίστα που ανοίγει τις ίδιες κάρτες σε όλη την οθόνη.
    Το ✕ και το «πίσω» του κινητού γυρίζουν στη σελίδα της ενότητας, στο ίδιο σημείο (st.retY). */
 function cardLauncher(key, titles, next){
-  return `<div class="sum-launch"><p class="pnote">${titles.length} κάρτες. Η καθεμιά χωράει στην οθόνη: σύρε δεξιά-αριστερά για τα μέρη της, πάνω για την επόμενη κάρτα.</p>
-    <a class="btn" href="#study/${key}/c/0" data-cards-from="0">Ξεκίνα τις κάρτες</a>
-    <div class="sum-list">${titles.map((t, i) => `<a class="fd-row" href="#study/${key}/c/${i}" data-cards-from="${i}"><span class="fd-num">${i + 1}</span><span class="pl-t"><b>${t}</b></span><span aria-hidden="true">›</span></a>`).join("")}</div>${next || ""}</div>`;
+  titles=deckOf(key).map(c=>cardTitle(key,c));
+  const saved=savedCardPosition(key), start=saved?saved.card:0;
+  return `<div class="sum-launch"><p class="pnote">${titles.length} κάρτες, μία ιδέα τη φορά. Με τα «Πίσω» και «Συνέχεια» προχωράς στις εξηγήσεις, στα παραδείγματα και στις ερωτήσεις.</p>
+    <a class="btn" href="#study/${key}/c/${start}" data-cards-from="${start}"${saved?' data-cards-resume':''}>${saved?`Συνέχισε · κάρτα ${start+1}`:'Ξεκίνα την ανάγνωση'}</a>
+    ${saved?`<div class="card-resume-note"><span>Συνέχεια από: ${PART_NAME[deckOf(key)[start].parts[saved.part]]}</span><button class="linkbtn" type="button" data-cards-restart>Από την αρχή</button></div>`:''}
+    <div class="sum-list">${titles.map((t, i) => `<a class="fd-row" href="#study/${key}/c/${i}" data-cards-from="${i}"><span class="fd-num">${i + 1}</span><span class="pl-t"><b>${t}</b></span><span aria-hidden="true">${UI_ICONS.next}</span></a>`).join("")}</div>${next || ""}</div>`;
 }
 function bindCardLauncher(el, key, st){
-  el.querySelectorAll("[data-cards-from]").forEach(a => a.onclick = e => { e.preventDefault(); openCardsFrom(key, +a.dataset.cardsFrom, st); });
+  el.querySelectorAll("[data-cards-from]").forEach(a => a.onclick = e => {
+    e.preventDefault();const i=+a.dataset.cardsFrom;
+    if(!a.hasAttribute('data-cards-resume')){const s=unitState(key);s.part[i]=0;if(s.pg)delete s.pg[i+':'+deckOf(key)[i].parts[0]];}
+    openCardsFrom(key,i,st);
+  });
+  const restart=el.querySelector('[data-cards-restart]');
+  if(restart)restart.onclick=()=>{const all=store.get('diab-card-position',{});delete all[key];store.set('diab-card-position',all);delete PL.u[key];openCardsFrom(key,0,st);};
 }
 function openCardsFrom(key, t, st){
   st.retY = window.scrollY; PL.fromFeed = key;
   location.hash = "#study/" + key + "/c/" + (t || 0);
+  route();
 }
 function restoreScroll(st){
   if(st && st.retY != null){ const y = st.retY; st.retY = null; requestAnimationFrame(() => window.scrollTo(0, y)); }
 }
-/* Σύρσιμο στην κάρτα: οριζόντια τα μέρη, κάθετα οι κάρτες. Το κάθετο σύρσιμο αλλάζει κάρτα μόνο
-   όταν το κείμενο της κάρτας έχει φτάσει στο τέλος (ή στην αρχή), αλλιώς απλώς κυλάει το κείμενο. */
+/* Horizontal swipes follow the same back/next controls. Vertical gestures only scroll. */
 function bindCardGestures(fc){
-  const body = $(".fc-body", fc);
-  let x0 = null, y0 = 0, atTop = true, atEnd = true;
+  let x0 = null, y0 = 0;
   fc.addEventListener("touchstart", e => {
-    if(e.touches.length !== 1){ x0 = null; return; }
+    if(e.touches.length !== 1||e.target.closest('button,a,input,textarea,select,[contenteditable],.fig-map')){ x0 = null; return; }
     x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
-    atTop = body.scrollTop <= 2; atEnd = body.scrollTop + body.clientHeight >= body.scrollHeight - 2;
   }, {passive:true});
   fc.addEventListener("touchend", e => {
     if(x0 === null) return;
     const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
     x0 = null;
     if(Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3) PL.fc.go(dx < 0 ? 1 : -1);
-    else if(Math.abs(dy) > 60 && Math.abs(dy) > Math.abs(dx) * 1.3){
-      if(dy < 0 && atEnd) PL.fc.card(1);
-      else if(dy > 0 && atTop) PL.fc.card(-1);
-    }
   });
 }
-/* ↑ ↓ στο πληκτρολόγιο: η προηγούμενη και η επόμενη κάρτα */
-document.addEventListener("keydown", e => {
-  if(!PL.fc || !$("#plan .fc") || $("#plan").hidden || (e.target.closest && e.target.closest("input,textarea,select"))) return;
-  if(e.key === "ArrowDown"){ e.preventDefault(); PL.fc.card(1); }
-  else if(e.key === "ArrowUp"){ e.preventDefault(); PL.fc.card(-1); }
-});
 
 /* Τέλος ενότητας: τι κατάλαβες, τι θέλει μια ματιά ακόμα, και όλοι οι ορισμοί για το διαγώνισμα */
 function unitEnd(key){
   const el = $("#plan"), deck = deckOf(key), m = cardMarks(key), p = cardProgress(key), sid = key.split("/")[1], s = unitState(key), T = t => unitText(key, t);
   PL.fromFeed = null;
+  const positions=store.get('diab-card-position',{});delete positions[key];store.set('diab-card-position',positions);
   const again = deck.map((c, i) => i).filter(i => m[i] === 2), unseen = deck.map((c, i) => i).filter(i => !m[i]);
   const qi = PL.queue.indexOf(key), nextUnit = qi >= 0 ? PL.queue[qi + 1] : null;
   const ids = dayPlan(nextSchoolDay()).ids.filter(id => unitsOf(id).length), nextSid = ids.find(id => id !== sid);
-  const row = i => `<a class="fd-row" href="#study/${key}/c/${i}"><span class="fd-num">${i + 1}</span><span class="pl-t"><b>${cardTitle(key, deck[i])}</b></span><span aria-hidden="true">›</span></a>`;
+  const row = i => `<a class="fd-row" href="#study/${key}/c/${i}"><span class="fd-num">${i + 1}</span><span class="pl-t"><b>${cardTitle(key, deck[i])}</b></span><span aria-hidden="true">${UI_ICONS.next}</span></a>`;
   const defs = deck.filter(c => c.b && c.b.def), lead = again.length || defs.length;
+
   el.innerHTML = `<div class="pl-done">
       <svg class="pl-confetti" viewBox="0 0 260 90" aria-hidden="true"><path d="M22 20l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" style="fill:var(--c-pink)"/><circle cx="236" cy="18" r="5" style="fill:var(--c-cyan)"/><rect x="214" y="62" width="10" height="10" rx="2" transform="rotate(20 219 67)" style="fill:var(--c-amber)"/><circle cx="40" cy="76" r="4" style="fill:var(--c-lime)"/><circle cx="130" cy="45" r="36" stroke-width="3" style="fill:color-mix(in srgb,var(--c-lime) 16%,transparent);stroke:var(--c-lime)"/><path d="M114 46l11 11 22-24" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--c-lime)"/></svg>
       <h2 class="ct">${p.ok === p.n ? "Τα κατάλαβες όλα!" : p.ok ? `${p.ok} από ${p.n} τα κατάλαβες!` : "Τέλος ενότητας"}</h2>
@@ -1540,7 +1598,7 @@ function bindUnitStatus(el, key){
 function renderCheck(key){
   if(ALIAS[key]){ location.replace("#check/" + ALIAS[key]); return; }
   const u = unitData(key);
-  if(!u || !u.quiz?.length || !SHOWN_GRADES.includes(key[0])){ location.replace("#tomorrow"); return; }
+  if(!u || !u.quiz?.length || !SHOWN_GRADES.includes(key.split('/')[0])){ location.replace("#tomorrow"); return; }
   noteDay(key);
   const el = $("#plan"), sid = key.split("/")[1];
   if(!PL.check || PL.check.key !== key) PL.check = { key, z:newQuiz(unitItems(key), "unit"), before:levelOf(scoreOf(key)) };
@@ -1557,7 +1615,7 @@ function renderCheck(key){
         <p class="pl-sub">Αυτή τη φορά: ${right} σωστές από ${n}</p>
         <ul class="lv-steps">${steps.map(([name, rule], j) => `<li${best > j ? ` class="on"` : ""}><span>${name} · ${rule}</span><b>${best > j ? "✓" : best === j ? "επόμενο" : ""}</b></li>`).join("")}</ul></div>
       ${isReady(key) ? `<div class="sheet lv-badge">${READY_SVG}<span class="pl-t"><b>${unitLabel(key)}: έτοιμος</b><small>Μένει, ό,τι κι αν γίνει μετά.</small></span></div>` : ""}
-      ${best < 3 && miss.length ? `<div class="sheet fd-list"><h3 class="pl-h">${best >= 2 ? "Για το Κορυφαίο" : "Ας τα ξαναδούμε"}</h3><p class="pnote">Δες τις κάρτες όσων σου ξέφυγαν και ξαναδοκίμασε. Οι ερωτήσεις ανακατεύονται κάθε φορά.</p>${miss.map(t => `<a class="fd-row" href="#study/${key}/c/${t}"><span class="fd-num">${t + 1}</span><span class="pl-t"><b>${cardTitle(key, deck[t])}</b></span><span aria-hidden="true">›</span></a>`).join("")}</div>` : ""}
+      ${best < 3 && miss.length ? `<div class="sheet fd-list"><h3 class="pl-h">${best >= 2 ? "Για το Κορυφαίο" : "Ας τα ξαναδούμε"}</h3><p class="pnote">Δες τις κάρτες όσων σου ξέφυγαν και ξαναδοκίμασε. Οι ερωτήσεις ανακατεύονται κάθε φορά.</p>${miss.map(t => `<a class="fd-row" href="#study/${key}/c/${t}"><span class="fd-num">${t + 1}</span><span class="pl-t"><b>${cardTitle(key, deck[t])}</b></span><span aria-hidden="true">${UI_ICONS.next}</span></a>`).join("")}</div>` : ""}
       <div class="pl-actions"><button class="btn" data-lv-again>Ξανά ο έλεγχος</button><button class="btn ghost" data-lv-review>Δες τις απαντήσεις</button><a class="btn ghost" href="#study/${key}">Στις κάρτες της ενότητας</a></div>`;
     $("[data-lv-again]", el).onclick = () => { PL.check = null; rr(); top(); };
     $("[data-lv-review]", el).onclick = () => { z.done = false; z.qi = 0; rr(); top(); };
@@ -1593,13 +1651,13 @@ function renderCalendar(ym){
   const cell = s => { const list = calendarDay(s, sched, days);
     return `<button class="cal-d${s === today ? " today" : ""}${s === sel ? " sel" : ""}" data-cal="${s}" aria-pressed="${s === sel}" aria-label="${dayName(s)}${list.length ? `, ${list.length === 1 ? "1 μάθημα" : list.length + " μαθήματα"}` : ""}"><span class="cal-n">${dayAt(s).getDate()}</span><span class="cal-rings">${list.map(x => ringSvg(x.key ? scoreOf(x.key) : 0, subjectColor(x.sid), 14)).join("")}</span></button>`; };
   const detail = calendarDay(sel, sched, days);
-  el.innerHTML = `<a class="back" href="#tomorrow">← Αύριο</a>
+  el.innerHTML = `<a class="back" href="#tomorrow">${UI_ICONS.back}Αύριο</a>
     <div class="cal-head"><a class="pl-round" href="${prev}" aria-label="Προηγούμενος μήνας"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a><h2 class="ct">${MONTHS_NOM[m - 1]} ${y}</h2><a class="pl-round" href="${next}" aria-label="Επόμενος μήνας"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></a></div>
     <div class="cal-grid cal-wd" aria-hidden="true"><span>ΔΕ</span><span>ΤΡ</span><span>ΤΕ</span><span>ΠΕ</span><span>ΠΑ</span></div>
     <div class="cal-grid">${"<span></span>".repeat(Math.max(0, lead))}${dates.map(cell).join("")}</div>
     <div class="sheet cal-detail"><h3 class="pl-h">${dayName(sel)}</h3>
       ${detail.length ? detail.map(x => { const s = gradeSubject(selectedGrade, x.sid), has = unitsOf(x.sid).length;
-        return `<a class="cal-row" href="${x.key ? "#study/" + x.key : has ? "#plan/" + x.sid : courseHref(selectedGrade, x.sid)}">${ringSvg(x.key ? scoreOf(x.key) : 0, subjectColor(x.sid), 34)}<span class="pl-t"><b>${esc(s.name)}${x.key ? readyBadge(x.key) : ""}</b><small>${x.key ? `${unitLabel(x.key)} · ${levelName(x.key)}` : !has ? "Χωρίς ερωτήσεις στη σελίδα" : sel >= today ? "Διάλεξε ενότητα" : "Δεν διάβασες ενότητα εδώ γι' αυτή τη μέρα"}</small></span><span aria-hidden="true">›</span></a>`; }).join("")
+        return `<a class="cal-row" href="${x.key ? "#study/" + x.key : has ? "#plan/" + x.sid : courseHref(selectedGrade, x.sid)}">${ringSvg(x.key ? scoreOf(x.key) : 0, subjectColor(x.sid), 34)}<span class="pl-t"><b>${esc(s.name)}${x.key ? readyBadge(x.key) : ""}</b><small>${x.key ? `${unitLabel(x.key)} · ${levelName(x.key)}` : !has ? "Χωρίς ερωτήσεις στη σελίδα" : sel >= today ? "Διάλεξε ενότητα" : "Δεν διάβασες ενότητα εδώ γι' αυτή τη μέρα"}</small></span><span aria-hidden="true">${UI_ICONS.next}</span></a>`; }).join("")
         : `<p class="pnote">${sched ? "Δεν έχεις μαθήματα στο πρόγραμμα για αυτή τη μέρα." : `Γράψε το πρόγραμμά σου και εδώ θα βλέπεις τα μαθήματα κάθε μέρας. <a href="#schedule">Το πρόγραμμά μου</a>`}</p>`}</div>
     <p class="pnote center">Κάθε κύκλος είναι ένα μάθημα της μέρας. Γεμίζει με τον έλεγχο της ενότητας που διάβασες γι' αυτή τη μέρα. Όλα μένουν μόνο σε αυτή τη συσκευή.</p>`;
   el.querySelectorAll("[data-cal]").forEach(b => b.onclick = () => { PL.calDay = b.dataset.cal; renderCalendar(`${y}-${String(m).padStart(2, "0")}`); });

@@ -1,14 +1,14 @@
 {
-  "name": "Διάβασμα · Γυμνάσιο",
+  "name": "Διάβασμα · Γυμνάσιο, ΓΕΛ & ΕΠΑΛ",
   "short_name": "Διάβασμα",
-  "description": "Μαθήματα, επίσημα βιβλία και ενότητες για Α΄, Β΄ και Γ΄ Γυμνασίου.",
+  "description": "Μελέτη για το Γυμνάσιο, με νέες τάξεις ΓΕΛ και ΕΠΑΛ υπό προετοιμασία.",
   "lang": "el",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0B0A12",
-  "theme_color": "#0B0A12",
+  "background_color": "#11131b",
+  "theme_color": "#11131b",
   "icons": [
     {
       "src": "icons/icon-192.png",
@@ -34,7 +34,7 @@
       "url": "./#class/B"
     },
     {
-      "name": "Εξάσκηση",
+      "name": "Δημιουργία quiz",
       "url": "./#practice"
     },
     {

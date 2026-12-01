@@ -3505,6 +3505,33 @@
                   "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2314/Fysiki_A-Gymnasiou_html-empl/parartima.html"
                 }
               ]
+            },
+            {
+              "id": "8547/316",
+              "title": "Εργαστηριακός οδηγός Φυσικής · Όγκος και πυκνότητα",
+              "source": "https://ebooks.edu.gr/ebooks/handle/8547/316",
+              "formats": [
+                {
+                  "kind": "pdf",
+                  "url": "https://ebooks.edu.gr/ebooks/d/8547/822/21-0102-02_Fysiki_B-Gymnasiou_Ergastiriakos-Odigos.pdf",
+                  "id": "8547/822",
+                  "label": "pdf για web"
+                }
+              ],
+              "sections": [
+                {
+                  "title": "Μέτρηση όγκου",
+                  "url": "https://ebooks.edu.gr/ebooks/d/8547/822/21-0102-02_Fysiki_B-Gymnasiou_Ergastiriakos-Odigos.pdf#page=23"
+                },
+                {
+                  "title": "Μέτρηση πυκνότητας υγρού",
+                  "url": "https://ebooks.edu.gr/ebooks/d/8547/822/21-0102-02_Fysiki_B-Gymnasiou_Ergastiriakos-Odigos.pdf#page=26"
+                },
+                {
+                  "title": "Μέτρηση πυκνότητας στερεού",
+                  "url": "https://ebooks.edu.gr/ebooks/d/8547/822/21-0102-02_Fysiki_B-Gymnasiou_Ergastiriakos-Odigos.pdf#page=30"
+                }
+              ]
             }
           ]
         },
