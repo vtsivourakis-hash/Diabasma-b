@@ -1,26 +1,8 @@
-/* Local app and installation controls. */
-let installPrompt = null;
-const appDialog = document.querySelector('#app-download');
-const installButton = document.querySelector('#app-install');
-const installed = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
-function updateInstall(){
-  installButton.hidden = !installPrompt || installed() || location.protocol === 'file:';
-  document.querySelector('.app-download').hidden = location.protocol === 'file:';
-}
-window.addEventListener('beforeinstallprompt', e => {e.preventDefault();installPrompt = e;updateInstall();});
-window.addEventListener('appinstalled', () => {installPrompt = null;updateInstall();appDialog.close();});
-installButton.onclick = async () => {
-  if(!installPrompt) return;
-  const prompt = installPrompt;installPrompt = null;updateInstall();
-  try {await prompt.prompt();await prompt.userChoice;} catch(e) {document.querySelector('#app-install-status').textContent = 'Δοκίμασε από το μενού του browser: Εγκατάσταση εφαρμογής.';}
-};
-document.querySelector('#app-open').onclick = () => {document.querySelector('.utility-menu').open=false;updateInstall();appDialog.showModal();};
+/* Website navigation and reading controls. */
 const utilityMenu=document.querySelector('.utility-menu');
 document.addEventListener('click',event=>{if(!utilityMenu.contains(event.target))utilityMenu.open=false;});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&utilityMenu.open){utilityMenu.open=false;utilityMenu.querySelector('summary').focus();}});
 window.addEventListener('hashchange',()=>{utilityMenu.open=false;});
-document.querySelector('#app-close').onclick = () => appDialog.close();
-appDialog.addEventListener('click', e => {if(e.target === appDialog) appDialog.close();});
 document.querySelector('#app-back').onclick = () => {
   if(appTrail.length > 1) history.back();else location.hash = 'tomorrow';
 };
@@ -41,7 +23,7 @@ function updateAppNavigation(){
   if(isLesson && heading) store.set('diab-last-lesson', {hash,title:heading.textContent});
   const last = store.get('diab-last-lesson', null), resume = document.querySelector('#app-resume');
   const valid = last && typeof last.hash === 'string' && /^#lesson\/(?:[ABC]|(?:GEL|EPAL)-[ABC])\/[a-z][a-z0-9-]*\/\d+\/\d+$/.test(last.hash) && typeof last.title === 'string';
-  resume.hidden = !valid || last.hash === hash;
+  resume.hidden = !valid || last.hash === hash || hash === "#tomorrow";
   if(valid){resume.href = last.hash;resume.textContent = 'Συνέχισε: ' + last.title;}
 }
 // Το τελευταίο μάθημα (#lesson/…) που άνοιξε ο μαθητής, για το «Συνέχισε» στο «Αύριο». Μόνο έγκυρες διαδρομές.
@@ -51,7 +33,6 @@ function lastLesson(){
 
 }
 window.addEventListener('hashchange', updateAppNavigation);
-updateInstall();
 
 // Read only the currently displayed content, including revealed quiz feedback.
 // Πρόταση πρόταση: η πρόταση που ακούγεται φωτίζεται (CSS Highlight, χωρίς αλλαγή στη σελίδα).

@@ -34,12 +34,20 @@ function selectGrade(id){
   store.set('diab-grade', id);
 }
 function renderGradeNav(activeLevel){
-  $('#grade-nav').innerHTML = CATALOGUE.levels.map(level => {
+  const nav = $('#grade-nav');
+  nav.dataset.expanded = 'false';
+  nav.innerHTML = `<button class="mobile-grade-toggle" type="button" aria-expanded="false" aria-controls="grade-options"><span><small>Η τάξη σου</small><strong>${esc(activeLevel?.label || getGrade(selectedGrade).label)}</strong></span><span class="grade-toggle-label">Αλλαγή <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button><div id="grade-options" class="grade-options">` + CATALOGUE.levels.map(level => {
     const current = level.id === activeLevel?.id ? ' aria-current="page"' : '';
     const years = shownGrades().filter(g => g.level === level.id);
     const links = years.map(g => `<a href="#class/${g.id}"${!activeLevel && g.id === selectedGrade ? ' aria-current="page"' : ''}>${esc(g.label)}</a>`).join('');
     return `<div class="grade-level" role="group" aria-label="${esc(level.label)}"><a class="grade-level-label" href="${levelHref(level.id)}"${current}>${esc(level.label)} <span aria-hidden="true">→</span></a><div class="grade-level-links">${links}</div></div>`;
-  }).join('');
+  }).join('') + '</div>';
+  nav.querySelector('.mobile-grade-toggle').onclick = event => {
+    const expanded = nav.dataset.expanded !== 'true';
+    nav.dataset.expanded = String(expanded);
+    event.currentTarget.setAttribute('aria-expanded', String(expanded));
+  };
+  nav.onkeydown = event => {if(event.key === 'Escape'){nav.dataset.expanded='false';const button=nav.querySelector('.mobile-grade-toggle');button.setAttribute('aria-expanded','false');button.focus();}};
   $('#classes-tab').href = activeLevel ? levelHref(activeLevel.id) : `#class/${selectedGrade}`;
   $('.brand-mark').setAttribute('aria-label',`Διάβασμα · ${getGrade(selectedGrade).label} · Αρχική`);
 }

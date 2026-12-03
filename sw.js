@@ -1,7 +1,7 @@
 // Service worker: η σελίδα ανοίγει και χωρίς internet.
 // Κρατά ένα αντίγραφο μόνο σε αυτή τη συσκευή. Δεν στέλνει τίποτα πουθενά.
-const CACHE = "diabasma-public-2026-12-02-ad5ee8978362";
-const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-180.png"];
+const CACHE = "diabasma-website-2026-12-03-c13d1f50c15a";
+const CORE = ["./", "./index.html", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-180.png"];
 const APP_URL = new URL("./index.html", self.location.href).href;
 const PUBLIC_URLS = new Set(CORE.map(path => new URL(path, self.location.href).href));
 

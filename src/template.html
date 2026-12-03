@@ -5,11 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Διάβασμα · Γυμνάσιο, ΓΕΛ & ΕΠΑΛ</title>
 <meta name="description" content="Μελέτη για το Γυμνάσιο, με νέες τάξεις Γενικού και Επαγγελματικού Λυκείου υπό προετοιμασία.">
-<link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#11131b">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
-<meta name="apple-mobile-web-app-title" content="Διάβασμα">
 <script>/* Σκούρο θέμα από προεπιλογή. Αν ο χρήστης διάλεξε φωτεινό, το θυμόμαστε μόνο σε αυτή τη συσκευή. */
 try { if(localStorage.getItem("diab-theme") === "light") document.documentElement.dataset.theme = "light"; } catch(e){}
 try { if(localStorage.getItem("diab-christmas") === "on") document.documentElement.dataset.christmas = "on"; } catch(e){}</script>
@@ -466,7 +464,7 @@ footer p{margin:0 0 6px}
     <p class="lede">Οργάνωση, μελέτη και εξάσκηση</p></div>
     <button class="themebtn" id="themebtn" aria-label="Φωτεινό θέμα"></button>
     <button class="themebtn" id="christmasbtn" type="button" aria-label="Ενεργοποίηση χριστουγεννιάτικου θέματος" aria-pressed="false"><svg viewBox="0 0 24 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2 4h-4l2-4Zm0 4-6 7h3l-5 7h6v5h4v-5h6l-5-7h3L12 6Z"/><path d="m8 14 7 3M9 10l5 2"/></svg></button>
-    <details class="utility-menu"><summary aria-label="Περισσότερα εργαλεία"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></summary><div class="utility-popover"><span>Εργαλεία</span><a href="#calendar">Ημερολόγιο</a><a href="#schedule">Εβδομαδιαίο πρόγραμμα</a><a href="#school">Βοήθεια & ξενάγηση</a><button id="app-open" type="button">Εγκατάσταση εφαρμογής</button></div></details>
+    <details class="utility-menu"><summary aria-label="Περισσότερα εργαλεία"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></summary><div class="utility-popover"><span>Εργαλεία</span><a href="#calendar">Ημερολόγιο</a><a href="#schedule">Εβδομαδιαίο πρόγραμμα</a><a href="#school">Βοήθεια & ξενάγηση</a></div></details>
   </header>
   <div class="christmas-greeting" aria-label="Χριστουγεννιάτικο θέμα"><svg viewBox="0 0 24 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2 4h-4l2-4Zm0 4-6 7h3l-5 7h6v5h4v-5h6l-5-7h3L12 6Z"/><path d="m8 14 7 3M9 10l5 2"/></svg><span>Καλές γιορτές · Λίγη μελέτη, πολλή μαγεία.</span><svg viewBox="0 0 24 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2 4h-4l2-4Zm0 4-6 7h3l-5 7h6v5h4v-5h6l-5-7h3L12 6Z"/><path d="m8 14 7 3M9 10l5 2"/></svg></div>
 
@@ -483,8 +481,6 @@ footer p{margin:0 0 6px}
 
 <nav class="app-toolbar" aria-label="Γρήγορη πλοήγηση"><button class="app-tool icon-tool" id="app-back" type="button" aria-label="Πίσω"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><a class="app-tool" id="app-home" href="#tomorrow">Αρχική</a><span class="app-location" id="app-location"></span><button class="app-tool" id="app-voice" type="button" aria-pressed="false" aria-label="Διάβασε το τρέχον περιεχόμενο δυνατά"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10v4h3l4 3V7l-4 3H5zM16 9c1 1 1 5 0 6M19 7c2 3 2 7 0 10"/></svg><span>Ακρόαση</span></button><button class="app-tool" id="app-search" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg><span>Αναζήτηση</span></button><a class="app-tool timer-tool" href="#timer" aria-label="Χρονόμετρο μελέτης"><span>25′</span></a></nav>
   <a id="app-resume" class="app-resume" hidden></a>
-  <div class="app-download" hidden></div>
-  <dialog class="app-dialog" id="app-download" aria-labelledby="app-dialog-title"><button class="app-tool app-dialog-close" id="app-close" type="button" aria-label="Κλείσιμο">✕</button><h2 id="app-dialog-title">Το διάβασμά σου, σε δικό του παράθυρο.</h2><p>Αρχική, πίσω, αναζήτηση και χρονόμετρο με ένα πάτημα. Συνέχισε από την τελευταία ενότητα που άνοιξες.</p><button class="btn ghost" id="app-install" type="button" hidden>Εγκατάσταση σε αυτή τη συσκευή</button><p id="app-install-status" role="status"></p><details><summary>Κινητό ή άλλος υπολογιστής</summary><p>Άνοιξε το site και διάλεξε «Εγκατάσταση εφαρμογής» από το μενού του browser. Σε iPhone/iPad: Safari → Κοινή χρήση → Προσθήκη στην οθόνη Αφετηρίας.</p></details><p>Η πρόοδος αποθηκεύεται στη συσκευή σου.</p></dialog>
 
   <nav class="seg grade-nav" id="grade-nav" aria-label="Επιλογή βαθμίδας ή τάξης"></nav>
 
