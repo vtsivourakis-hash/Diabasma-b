@@ -1,0 +1,87 @@
+{
+  "_": "Η σχολική χρονιά για την προσομοίωση (scripts/persona-year.js). Το ημερολόγιο και τα διαγωνίσματα είναι παραδοχές· διόρθωσέ τα με το ημερολόγιο του σχολείου. Το taught είναι η διδακτέα ύλη ανά μάθημα ως κλειδιά ενοτήτων, με τη σειρά του βιβλίου. Οδηγίες: personas/README.md.",
+  "calendar": {
+    "_": "start, end: πρώτη και τελευταία μέρα μαθημάτων. termEnd: τελευταία μέρα του α΄ τετραμήνου. holidays: μέρες ή διαστήματα χωρίς μάθημα (Σαββατοκύριακα εκτός).",
+    "start": "2026-09-11",
+    "end": "2027-05-28",
+    "termEnd": "2027-01-20",
+    "holidays": ["2026-10-28", "2026-11-17", ["2026-12-24", "2027-01-07"], "2027-03-15", "2027-03-25", ["2027-04-26", "2027-05-07"]]
+  },
+  "timetable": {
+    "_": "Οι ώρες κάθε μαθήματος είναι στο src/curriculum-config.json. skip: μαθήματα που ο μαθητής δεν έχει (η άλλη ξένη γλώσσα, η εναλλακτική των Θρησκευτικών). Η θέση των ωρών μέσα στη βδομάδα βγαίνει τυχαία, ίδια σε κάθε εκτέλεση (seeds).",
+    "skip": ["french", "italian", "ethics"],
+    "seeds": 20
+  },
+  "tests": {
+    "_": "Ένα διαγώνισμα το τετράμηνο σε κάθε μάθημα που έχει ύλη εδώ, κάπου στο τελευταίο 40% του τετραμήνου, με ύλη ό,τι διδάχτηκε από το προηγούμενο.",
+    "perTerm": 1,
+    "lastShare": 0.4
+  },
+  "site": {
+    "_": "Οι κανόνες της σελίδας που μιμείται η προσομοίωση. lookBack: «Μια ματιά πίσω» (src/plan.js, pickLookBack): ενότητα που διαβάστηκε πριν από from–to μέρες, perDay τη μέρα, minutes λεπτά. Αν αλλάξει εκεί, αλλάζει κι εδώ.",
+    "lookBack": { "from": 2, "to": 10, "perDay": 1, "minutes": 1 }
+  },
+  "taught": {
+    "B": {
+      "math": {
+        "source": "explanations.json (core, modified)· ύλη ΙΕΠ 2026–2027",
+        "keys": ["B/math/0/2", "B/math/0/3", "B/math/0/5", "B/math/0/9", "B/math/0/10", "B/math/0/14", "B/math/0/15", "B/math/0/16", "B/math/0/17", "B/math/0/18", "B/math/0/21", "B/math/0/22", "B/math/0/25", "B/math/0/28", "B/math/0/29", "B/math/0/30", "B/math/0/31", "B/math/0/34", "B/math/0/35", "B/math/0/43", "B/math/0/44", "B/math/0/45", "B/math/0/47", "B/math/0/52", "B/math/0/53"],
+        "optional": ["B/math/0/11", "B/math/0/54", "B/math/0/56"]
+      },
+      "physics": {
+        "source": "ύλη ΙΕΠ 2026–2027, όπως στο README· χωρίς όσες έχουν κάρτα «δεν διδάσκεται φέτος»",
+        "keys": ["B/physics/0/3", "B/physics/0/4", "B/physics/0/5", "B/physics/0/8", "B/physics/0/9", "B/physics/0/10", "B/physics/0/11", "B/physics/0/12", "B/physics/0/13", "B/physics/0/14", "B/physics/0/15", "B/physics/0/16", "B/physics/0/17", "B/physics/0/18", "B/physics/0/19", "B/physics/0/21", "B/physics/0/22", "B/physics/0/23", "B/physics/0/24", "B/physics/0/25", "B/physics/0/27", "B/physics/0/28", "B/physics/0/29", "B/physics/0/30", "B/physics/0/31", "B/physics/0/32", "B/physics/0/33"],
+        "optional": []
+      },
+      "chemistry": {
+        "source": "ύλη ΙΕΠ 2026–2027: όλο το βιβλίο εκτός από την 4.1",
+        "keys": ["B/chemistry/0/2", "B/chemistry/0/3", "B/chemistry/0/4", "B/chemistry/0/6", "B/chemistry/0/7", "B/chemistry/0/8", "B/chemistry/0/9", "B/chemistry/0/10", "B/chemistry/0/11", "B/chemistry/0/12", "B/chemistry/0/13", "B/chemistry/0/14", "B/chemistry/0/15", "B/chemistry/0/16", "B/chemistry/0/17", "B/chemistry/0/18", "B/chemistry/0/19", "B/chemistry/0/20", "B/chemistry/0/22", "B/chemistry/0/23", "B/chemistry/0/24", "B/chemistry/0/25", "B/chemistry/0/28"],
+        "optional": []
+      },
+      "history": {
+        "source": "ύλη ΙΕΠ 2026–2027, οι τέσσερις θεματικές (README)",
+        "keys": ["B/history/0/2", "B/history/0/5", "B/history/0/6", "B/history/0/8", "B/history/0/9", "B/history/0/10", "B/history/0/11", "B/history/0/13", "B/history/0/14", "B/history/0/15", "B/history/0/16", "B/history/0/17", "B/history/0/18", "B/history/0/19", "B/history/0/20", "B/history/0/21", "B/history/0/23", "B/history/0/24", "B/history/0/25", "B/history/0/26", "B/history/0/27", "B/history/0/28", "B/history/0/29", "B/history/0/31", "B/history/0/34", "B/history/0/37", "B/history/0/38", "B/history/0/44", "B/history/0/45", "B/history/0/46", "B/history/0/47", "B/history/0/49"],
+        "optional": []
+      },
+      "geography": {
+        "source": "οδηγίες ΙΕΠ 2026–2027: χωρίς τα μαθήματα 4 και 5· 13 προαιρετικά",
+        "keys": ["B/geography/0/2", "B/geography/0/3", "B/geography/0/4", "B/geography/0/8", "B/geography/0/9", "B/geography/0/10", "B/geography/0/11", "B/geography/0/12", "B/geography/0/13", "B/geography/0/14", "B/geography/0/15", "B/geography/0/16", "B/geography/0/17", "B/geography/0/18", "B/geography/0/20", "B/geography/0/21", "B/geography/0/22", "B/geography/0/23", "B/geography/0/24", "B/geography/0/25", "B/geography/0/28", "B/geography/0/29", "B/geography/0/30", "B/geography/0/31", "B/geography/0/32", "B/geography/0/33", "B/geography/0/34", "B/geography/0/35", "B/geography/0/37", "B/geography/0/38", "B/geography/0/39", "B/geography/0/47", "B/geography/0/48"],
+        "optional": ["B/geography/0/19", "B/geography/0/26", "B/geography/0/36", "B/geography/0/41", "B/geography/0/42", "B/geography/0/43", "B/geography/0/44", "B/geography/0/45", "B/geography/0/46", "B/geography/0/49", "B/geography/0/50", "B/geography/0/51", "B/geography/0/52"]
+      },
+      "biology": {
+        "source": "ύλη ΙΕΠ 2026–2027 (README): κεφ. 5 και 6 του βιβλίου της Α΄, μετά 4.1–4.4",
+        "keys": ["B/biology/1/17", "B/biology/1/18", "B/biology/1/19", "B/biology/1/20", "B/biology/1/21", "B/biology/1/22", "B/biology/1/23", "B/biology/1/24", "B/biology/0/10", "B/biology/0/11", "B/biology/0/12", "B/biology/0/13"],
+        "optional": ["B/biology/0/2"]
+      },
+      "ancient": {
+        "source": "οδηγίες ΙΕΠ 2026–2027: ενότητες 2–9, 11, 12, 13, 16",
+        "keys": ["B/ancient/0/2", "B/ancient/0/3", "B/ancient/0/4", "B/ancient/0/5", "B/ancient/0/6", "B/ancient/0/7", "B/ancient/0/8", "B/ancient/0/9", "B/ancient/0/11", "B/ancient/0/12", "B/ancient/0/13", "B/ancient/0/16"],
+        "optional": []
+      },
+      "translated": {
+        "source": "οδηγίες ΙΕΠ 2026–2027 για την Ιλιάδα (README)",
+        "partial": "Μόνο η Ιλιάδα (Σεπτέμβριος–Φεβρουάριος). Λείπει η ύλη Μαρτίου–Μαΐου (Ανθολόγιο).",
+        "keys": ["B/translated/0/1", "B/translated/0/2", "B/translated/0/3", "B/translated/0/4", "B/translated/0/5", "B/translated/0/6", "B/translated/0/10", "B/translated/0/12", "B/translated/0/13", "B/translated/0/14", "B/translated/0/15", "B/translated/0/16", "B/translated/0/18", "B/translated/0/19", "B/translated/0/20", "B/translated/0/21"],
+        "optional": []
+      },
+      "language": {
+        "source": "οδηγίες ΙΕΠ 2026–2027 (README)",
+        "partial": "Μόνο τα γραμματικά φαινόμενα. Οι θεματικές ενότητες (τουλάχιστον 5 από τις 9) είναι επιλογή του καθηγητή.",
+        "keys": ["B/language/2/3", "B/language/2/10", "B/language/2/17", "B/language/2/23", "B/language/2/42", "B/language/2/43", "B/language/2/49"],
+        "optional": ["B/language/2/29", "B/language/2/36"]
+      },
+      "literature": {
+        "source": "τα κείμενα που διδάχτηκαν (README)",
+        "partial": "Τα κείμενα τα διαλέγει ο καθηγητής· εδώ μόνο τα δύο που έχουν γραφτεί.",
+        "keys": ["B/literature/1/44", "B/literature/1/58"],
+        "optional": []
+      },
+      "german": {
+        "source": "src/own-books.json",
+        "partial": "Η τάξη δουλεύει με άλλο βιβλίο· εδώ μόνο οι δικές μας ενότητες.",
+        "keys": ["B/german/1/0", "B/german/1/1", "B/german/1/2", "B/german/1/3", "B/german/1/4", "B/german/1/5"],
+        "optional": []
+      }
+    }
+  }
+}
